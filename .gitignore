@@ -1,1 +1,7 @@
 in/
+# 成品字节不进库：清单（asset.json/freeze.json）进 git，字节挂 Release（docs/1009）
+# 取件：python fetch.py --asset X（GitHub Release）；装箱：python pack_stage.py --mode deliver --upload
+*.glb
+*.blend
+*.fbx
+*.zip

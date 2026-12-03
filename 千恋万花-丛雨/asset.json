@@ -1,0 +1,887 @@
+{
+ "asset": "congyu_tripo",
+ "kind": "character",
+ "source": "",
+ "generated": "2026-11-29T13:34:40+08:00",
+ "files": {
+  "blend": "千恋万花-丛雨/和服/绑定工作区（tripo-p2.0）/congyu_sym_animated.blend",
+  "glb": "千恋万花-丛雨/和服/绑定工作区（tripo-p2.0）/congyu_sym_animated.glb",
+  "blend_mb": 2.9,
+  "glb_mb": 3.2,
+  "blend_sha": "c7d339ff334f9e0a443874e515b44ca699c4b67ba31a28d4e5e2ea7cdfbfa997",
+  "glb_sha": "ed005377a8b0ede71adac70740df4fbb5fa75f6f017cd3f98c4b06c903d2dc30",
+  "sha_src": "stamped",
+  "sha_stamped": "2026-12-01T07:59:14+08:00",
+  "primary_outfit": "常服",
+  "outfits": {
+   "校服": {
+    "blend": "千恋万花-丛雨/校服/绑定工作区（tripo-p2.0）/congyu_school_v4.blend",
+    "glb": "千恋万花-丛雨/校服/绑定工作区（tripo-p2.0）/congyu_school_v4.glb",
+    "blend_mb": 2.0,
+    "glb_mb": 18.5,
+    "blend_sha": "31c0b75f9a82420956cfc0a79fae3137667ebc2749d943cc6972061fc6941a7c",
+    "glb_sha": "e7da0bb9c3e9e0970992f80639d0758c433b2a412eb4ad8001206495a254ea85",
+    "sha_src": "freeze",
+    "bind": "ok",
+    "status": "PASS_WITH_LIMITS",
+    "generated": "2026-12-02T01:33:42+08:00",
+    "checks": {
+     "glb_gate": {
+      "verdict": "WARN",
+      "findings": [
+       {
+        "level": "WARN",
+        "code": "MULTI_SKIN_ANATOMY",
+        "msg": "2 个 skin：权重解剖只按第一个 skin 的 joint 调色板记名，其余 skin 的权重会被漏记或错记到同名索引"
+       }
+      ]
+     },
+     "deform_probe": {
+      "armature": "TRipo_Rig",
+      "poses_run": 438,
+      "failed_poses": 210,
+      "over_total": 23627,
+      "over_poses_listed": 438,
+      "peak_mm": 73.0,
+      "peak_bone": "DEF-thigh.R",
+      "peak_axis": "Z",
+      "peak_deg": -45.0,
+      "peak_gt_edge": 290,
+      "src_report": "千恋万花-丛雨_校服_deform.json",
+      "probe_generated": "2026-12-02T01:33:40+08:00",
+      "poses_blocked": 0,
+      "blocked_bones": [],
+      "gate_mm": 9.0,
+      "height_m": 0.9995,
+      "worst": [
+       {
+        "bone": "DEF-spine",
+        "axis": "Z",
+        "deg": 45.0,
+        "max_mm": 59.72,
+        "p99_mm": 10.36,
+        "gt_edge": 1018,
+        "gt_2x": 295
+       },
+       {
+        "bone": "DEF-spine",
+        "axis": "X",
+        "deg": -45.0,
+        "max_mm": 53.9,
+        "p99_mm": 9.86,
+        "gt_edge": 942,
+        "gt_2x": 290
+       },
+       {
+        "bone": "DEF-spine",
+        "axis": "X",
+        "deg": 45.0,
+        "max_mm": 54.91,
+        "p99_mm": 9.73,
+        "gt_edge": 906,
+        "gt_2x": 264
+       },
+       {
+        "bone": "DEF-spine",
+        "axis": "Z",
+        "deg": -45.0,
+        "max_mm": 63.89,
+        "p99_mm": 9.3,
+        "gt_edge": 869,
+        "gt_2x": 275
+       },
+       {
+        "bone": "DEF-spine.001",
+        "axis": "Z",
+        "deg": 45.0,
+        "max_mm": 45.09,
+        "p99_mm": 7.75,
+        "gt_edge": 603,
+        "gt_2x": 121
+       }
+      ],
+      "bone_axis_outside": [
+       {
+        "bone": "DEF-shoulder.R",
+        "outside": 5,
+        "stations": 5,
+        "max_dist_mm": 443.76
+       },
+       {
+        "bone": "DEF-toe.R",
+        "outside": 5,
+        "stations": 5,
+        "max_dist_mm": 56.65
+       },
+       {
+        "bone": "DEF-toe.L",
+        "outside": 5,
+        "stations": 5,
+        "max_dist_mm": 56.49
+       },
+       {
+        "bone": "DEF-f_middle.03.L",
+        "outside": 5,
+        "stations": 5,
+        "max_dist_mm": 40.5
+       },
+       {
+        "bone": "DEF-f_middle.03.R",
+        "outside": 5,
+        "stations": 5,
+        "max_dist_mm": 38.16
+       },
+       {
+        "bone": "DEF-f_index.03.L",
+        "outside": 5,
+        "stations": 5,
+        "max_dist_mm": 32.85
+       }
+      ],
+      "roll_flags": [
+       {
+        "bone": "DEF-toe.L",
+        "parent": "DEF-foot.L",
+        "z_angle_deg": 158.7
+       },
+       {
+        "bone": "DEF-toe.R",
+        "parent": "DEF-foot.R",
+        "z_angle_deg": 164.3
+       }
+      ]
+     },
+     "deform_pose": {
+      "named_pose_runs": 42,
+      "named_pose_failed": 42,
+      "named_pose_skipped": 1,
+      "named_pose_blocked": 0,
+      "worst": [
+       {
+        "pose": "torso_twist",
+        "bones": [
+         "DEF-spine",
+         "DEF-spine.001",
+         "DEF-spine.002",
+         "DEF-spine.003",
+         "DEF-spine.004",
+         "DEF-spine.005",
+         "DEF-spine.006"
+        ],
+        "axis": "Z",
+        "deg": 45.0,
+        "max_mm": 142.17,
+        "p99_mm": 17.05,
+        "gt_edge": 2030,
+        "gt_2x": 758
+       },
+       {
+        "pose": "walk",
+        "bones": [
+         "DEF-thigh.L",
+         "DEF-thigh.L.001",
+         "DEF-thigh.R",
+         "DEF-thigh.R.001",
+         "DEF-upper_arm.L",
+         "DEF-upper_arm.L.001",
+         "DEF-upper_arm.R",
+         "DEF-upper_arm.R.001"
+        ],
+        "axis": "Z",
+        "deg": -45.0,
+        "max_mm": 99.88,
+        "p99_mm": 14.77,
+        "gt_edge": 1927,
+        "gt_2x": 589
+       },
+       {
+        "pose": "walk",
+        "bones": [
+         "DEF-thigh.L",
+         "DEF-thigh.L.001",
+         "DEF-thigh.R",
+         "DEF-thigh.R.001",
+         "DEF-upper_arm.L",
+         "DEF-upper_arm.L.001",
+         "DEF-upper_arm.R",
+         "DEF-upper_arm.R.001"
+        ],
+        "axis": "Z",
+        "deg": 45.0,
+        "max_mm": 129.29,
+        "p99_mm": 14.71,
+        "gt_edge": 1913,
+        "gt_2x": 581
+       },
+       {
+        "pose": "torso_twist",
+        "bones": [
+         "DEF-spine",
+         "DEF-spine.001",
+         "DEF-spine.002",
+         "DEF-spine.003",
+         "DEF-spine.004",
+         "DEF-spine.005",
+         "DEF-spine.006"
+        ],
+        "axis": "X",
+        "deg": -45.0,
+        "max_mm": 120.13,
+        "p99_mm": 15.49,
+        "gt_edge": 1892,
+        "gt_2x": 693
+       },
+       {
+        "pose": "torso_twist",
+        "bones": [
+         "DEF-spine",
+         "DEF-spine.001",
+         "DEF-spine.002",
+         "DEF-spine.003",
+         "DEF-spine.004",
+         "DEF-spine.005",
+         "DEF-spine.006"
+        ],
+        "axis": "Z",
+        "deg": -45.0,
+        "max_mm": 112.65,
+        "p99_mm": 16.57,
+        "gt_edge": 1858,
+        "gt_2x": 729
+       }
+      ]
+     },
+     "anim_probe": {
+      "armature": "TRipo_Rig",
+      "gate_mm": 9.0,
+      "frames_sampled": 0,
+      "by_action": {}
+     }
+    },
+    "known_limits": [
+     "校服线（智能UV+4KPBR+ARP全自动绑定）：Rigify 73 形变骨；GLB 口径峰值 73mm、全量超线边 23627、超线姿态 210/438（48%，商用 22–49% 同量级）；worst=DEF-spine 系（docs/300 几何必然）；UV 岛 1947 禁本地采样型取色；头发遮挡眉眼为生成端局限（局部重绘候选）；toe 骨 z-roll 159–164°（ARP 摆位遗留，非形变撕裂源）"
+    ],
+    "geometry": {
+     "vertices": 32430,
+     "triangles": 49614,
+     "materials": 1,
+     "images": 3,
+     "height_m": 0.9995,
+     "up_extent": [
+      0.6567,
+      0.9995,
+      0.3618
+     ]
+    },
+    "rig": {
+     "skins": 2,
+     "joints": 140,
+     "max_influences": 4,
+     "weight_sum_range": [
+      1.0,
+      1.0
+     ],
+     "unweighted_vertices": 0,
+     "animations": [],
+     "morph_targets": 0
+    },
+    "stage": "S4"
+   },
+   "神刀服": {
+    "blend": "千恋万花-丛雨/神刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.blend",
+    "glb": "千恋万花-丛雨/神刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.glb",
+    "blend_mb": 2.1,
+    "glb_mb": 7.5,
+    "blend_sha": "66e9ff6f06cbff4a5fd40a267bdba05b2d4ee34a85c9f560e51e655f3fd130c3",
+    "glb_sha": "9c6f6a397400f4f543d851810411d0ed63c0e37c175694a7b9c038b4f4dc0b84",
+    "sha_src": "freeze",
+    "bind": "ok",
+    "status": "PASS_WITH_LIMITS",
+    "generated": "2026-12-02T01:48:25+08:00",
+    "checks": {
+     "glb_gate": {
+      "verdict": "WARN",
+      "findings": [
+       {
+        "level": "WARN",
+        "code": "MULTI_SKIN_ANATOMY",
+        "msg": "2 个 skin：权重解剖只按第一个 skin 的 joint 调色板记名，其余 skin 的权重会被漏记或错记到同名索引"
+       }
+      ]
+     },
+     "deform_probe": {
+      "armature": "TRipo_Rig",
+      "poses_run": 438,
+      "failed_poses": 264,
+      "over_total": 25407,
+      "over_poses_listed": 438,
+      "peak_mm": 94.81,
+      "peak_bone": "DEF-thigh.R.001",
+      "peak_axis": "Y",
+      "peak_deg": -45.0,
+      "peak_gt_edge": 47,
+      "src_report": "千恋万花-丛雨_神刀服_deform.json",
+      "probe_generated": "2026-12-02T01:36:22+08:00",
+      "poses_blocked": 0,
+      "blocked_bones": [],
+      "gate_mm": 9.0,
+      "height_m": 0.9995,
+      "worst": [
+       {
+        "bone": "DEF-spine",
+        "axis": "X",
+        "deg": -45.0,
+        "max_mm": 81.41,
+        "p99_mm": 15.26,
+        "gt_edge": 1535,
+        "gt_2x": 637
+       },
+       {
+        "bone": "DEF-spine",
+        "axis": "X",
+        "deg": 45.0,
+        "max_mm": 69.12,
+        "p99_mm": 12.54,
+        "gt_edge": 1490,
+        "gt_2x": 396
+       },
+       {
+        "bone": "DEF-spine",
+        "axis": "Z",
+        "deg": 45.0,
+        "max_mm": 80.97,
+        "p99_mm": 12.95,
+        "gt_edge": 1429,
+        "gt_2x": 449
+       },
+       {
+        "bone": "DEF-spine",
+        "axis": "Z",
+        "deg": -45.0,
+        "max_mm": 68.45,
+        "p99_mm": 12.48,
+        "gt_edge": 1385,
+        "gt_2x": 441
+       },
+       {
+        "bone": "DEF-spine.001",
+        "axis": "X",
+        "deg": -45.0,
+        "max_mm": 63.54,
+        "p99_mm": 12.24,
+        "gt_edge": 1163,
+        "gt_2x": 384
+       }
+      ],
+      "bone_axis_outside": [
+       {
+        "bone": "DEF-shoulder.L",
+        "outside": 5,
+        "stations": 5,
+        "max_dist_mm": 334.86
+       },
+       {
+        "bone": "DEF-f_index.03.R",
+        "outside": 5,
+        "stations": 5,
+        "max_dist_mm": 63.76
+       },
+       {
+        "bone": "DEF-f_index.03.L",
+        "outside": 5,
+        "stations": 5,
+        "max_dist_mm": 61.0
+       },
+       {
+        "bone": "DEF-f_index.02.L",
+        "outside": 5,
+        "stations": 5,
+        "max_dist_mm": 60.91
+       },
+       {
+        "bone": "DEF-f_middle.03.R",
+        "outside": 5,
+        "stations": 5,
+        "max_dist_mm": 58.66
+       },
+       {
+        "bone": "DEF-f_index.02.R",
+        "outside": 5,
+        "stations": 5,
+        "max_dist_mm": 57.13
+       }
+      ],
+      "roll_flags": [
+       {
+        "bone": "DEF-palm.01.L",
+        "parent": "DEF-hand.L",
+        "z_angle_deg": 166.8
+       },
+       {
+        "bone": "DEF-palm.02.L",
+        "parent": "DEF-hand.L",
+        "z_angle_deg": 165.9
+       },
+       {
+        "bone": "DEF-palm.03.L",
+        "parent": "DEF-hand.L",
+        "z_angle_deg": 164.2
+       },
+       {
+        "bone": "DEF-palm.04.L",
+        "parent": "DEF-hand.L",
+        "z_angle_deg": 159.4
+       }
+      ]
+     },
+     "deform_pose": {
+      "named_pose_runs": 42,
+      "named_pose_failed": 42,
+      "named_pose_skipped": 1,
+      "named_pose_blocked": 0,
+      "worst": [
+       {
+        "pose": "torso_twist",
+        "bones": [
+         "DEF-spine",
+         "DEF-spine.001",
+         "DEF-spine.002",
+         "DEF-spine.003",
+         "DEF-spine.004",
+         "DEF-spine.005",
+         "DEF-spine.006"
+        ],
+        "axis": "X",
+        "deg": 45.0,
+        "max_mm": 125.57,
+        "p99_mm": 22.13,
+        "gt_edge": 3129,
+        "gt_2x": 1103
+       },
+       {
+        "pose": "torso_twist",
+        "bones": [
+         "DEF-spine",
+         "DEF-spine.001",
+         "DEF-spine.002",
+         "DEF-spine.003",
+         "DEF-spine.004",
+         "DEF-spine.005",
+         "DEF-spine.006"
+        ],
+        "axis": "Z",
+        "deg": -45.0,
+        "max_mm": 138.05,
+        "p99_mm": 23.55,
+        "gt_edge": 2837,
+        "gt_2x": 1144
+       },
+       {
+        "pose": "torso_twist",
+        "bones": [
+         "DEF-spine",
+         "DEF-spine.001",
+         "DEF-spine.002",
+         "DEF-spine.003",
+         "DEF-spine.004",
+         "DEF-spine.005",
+         "DEF-spine.006"
+        ],
+        "axis": "X",
+        "deg": -45.0,
+        "max_mm": 182.6,
+        "p99_mm": 27.69,
+        "gt_edge": 2790,
+        "gt_2x": 1270
+       },
+       {
+        "pose": "torso_twist",
+        "bones": [
+         "DEF-spine",
+         "DEF-spine.001",
+         "DEF-spine.002",
+         "DEF-spine.003",
+         "DEF-spine.004",
+         "DEF-spine.005",
+         "DEF-spine.006"
+        ],
+        "axis": "Z",
+        "deg": 45.0,
+        "max_mm": 171.97,
+        "p99_mm": 21.84,
+        "gt_edge": 2781,
+        "gt_2x": 1088
+       },
+       {
+        "pose": "walk",
+        "bones": [
+         "DEF-thigh.L",
+         "DEF-thigh.L.001",
+         "DEF-thigh.R",
+         "DEF-thigh.R.001",
+         "DEF-upper_arm.L",
+         "DEF-upper_arm.L.001",
+         "DEF-upper_arm.R",
+         "DEF-upper_arm.R.001"
+        ],
+        "axis": "X",
+        "deg": 45.0,
+        "max_mm": 136.84,
+        "p99_mm": 10.46,
+        "gt_edge": 1244,
+        "gt_2x": 251
+       }
+      ]
+     },
+     "anim_probe": {
+      "armature": "TRipo_Rig",
+      "gate_mm": 9.0,
+      "frames_sampled": 0,
+      "by_action": {}
+     }
+    },
+    "known_limits": [
+     "神刀服线（智能UV+2KPBR+ARP全自动绑定）：Rigify 73 形变骨；GLB 口径峰值 94.81mm（DEF-thigh.R.001 Y 轴，单点离群 p99 仅1.27）、全量超线边 25407、超线姿态 264/438（60%）；worst=DEF-spine 系（docs/300 几何必然）；UV 岛 1837 禁本地采样型取色；嘴部被刘海覆盖为生成端局限（局部重绘候选）；palm 骨 z-roll 159–167°（ARP 摆位遗留）；PBR 定档 2048²（2026-12-02 收口：Tripo 升级 4K 走「先生成 2K 再升 4K」路径，下载回来的贴图实测仍是 2K——生成端 bug，放弃升级按遗憾处理，不再花积分重试；4K 档只有校服线 4096² 一件）"
+    ],
+    "geometry": {
+     "vertices": 32269,
+     "triangles": 51169,
+     "materials": 1,
+     "images": 3,
+     "height_m": 0.9995,
+     "up_extent": [
+      0.7515,
+      0.9995,
+      0.3394
+     ]
+    },
+    "rig": {
+     "skins": 2,
+     "joints": 140,
+     "max_influences": 4,
+     "weight_sum_range": [
+      1.0,
+      1.0
+     ],
+     "unweighted_vertices": 0,
+     "animations": [],
+     "morph_targets": 0
+    },
+    "stage": "S4"
+   }
+  },
+  "stage": "S5",
+  "archived": {
+   "千恋万花-丛雨/和服/参考图/原始立绘/": "千恋万花-丛雨/和服/参考图/权威源立绘/",
+   "千恋万花-丛雨/和服/参考图/views/": "千恋万花-丛雨/和服/参考图/三视图输入源/",
+   "千恋万花-丛雨/居家服/参考图/原始立绘/": "千恋万花-丛雨/居家服/参考图/权威源立绘/",
+   "千恋万花-丛雨/居家服/参考图/views/": "千恋万花-丛雨/居家服/参考图/三视图输入源/",
+   "千恋万花-丛雨/校服/参考图/原始立绘/": "千恋万花-丛雨/校服/参考图/权威源立绘/",
+   "千恋万花-丛雨/校服/参考图/views/": "千恋万花-丛雨/校服/参考图/三视图输入源/",
+   "千恋万花-丛雨/神刀服/参考图/原始立绘/": "千恋万花-丛雨/神刀服/参考图/权威源立绘/",
+   "千恋万花-丛雨/神刀服/参考图/views/": "千恋万花-丛雨/神刀服/参考图/三视图输入源/",
+   "千恋万花-丛雨/和服/参考图/三视图输入源/三视图.png": "千恋万花-丛雨/和服/参考图/整件三视图/三视图.png",
+   "千恋万花-丛雨/居家服/参考图/三视图输入源/t姿标准版.png": "千恋万花-丛雨/居家服/参考图/三视图输入源/tpose.png",
+   "千恋万花-丛雨/居家服/参考图/三视图输入源/侧.png": "千恋万花-丛雨/居家服/参考图/三视图输入源/left.png",
+   "千恋万花-丛雨/居家服/参考图/三视图输入源/前.png": "千恋万花-丛雨/居家服/参考图/三视图输入源/front.png",
+   "千恋万花-丛雨/居家服/参考图/三视图输入源/背.png": "千恋万花-丛雨/居家服/参考图/三视图输入源/back.png",
+   "千恋万花-丛雨/校服/参考图/三视图输入源/t姿标准版.png": "千恋万花-丛雨/校服/参考图/三视图输入源/tpose.png",
+   "千恋万花-丛雨/校服/参考图/三视图输入源/三视图.png": "千恋万花-丛雨/校服/参考图/整件三视图/三视图.png",
+   "千恋万花-丛雨/神刀服/参考图/三视图输入源/t姿标准版.png": "千恋万花-丛雨/神刀服/参考图/三视图输入源/tpose.png",
+   "千恋万花-丛雨/神刀服/参考图/三视图输入源/三视图.png": "千恋万花-丛雨/神刀服/参考图/整件三视图/三视图.png",
+   "千恋万花-丛雨/神刀服/参考图/三视图输入源/侧.png": "千恋万花-丛雨/神刀服/参考图/三视图输入源/left.png",
+   "千恋万花-丛雨/神刀服/参考图/三视图输入源/前.png": "千恋万花-丛雨/神刀服/参考图/三视图输入源/front.png",
+   "千恋万花-丛雨/神刀服/参考图/三视图输入源/背.png": "千恋万花-丛雨/神刀服/参考图/三视图输入源/back.png",
+   "千恋万花-丛雨/绑定成品/congyu_sym_animated.glb": "千恋万花-丛雨/和服/绑定工作区（tripo-p2.0）/congyu_sym_animated.glb",
+   "千恋万花-丛雨/绑定成品/congyu_sym_animated.blend": "千恋万花-丛雨/和服/绑定工作区（tripo-p2.0）/congyu_sym_animated.blend",
+   "千恋万花-丛雨/绑定成品/congyu_school_v4.glb": "千恋万花-丛雨/校服/绑定工作区（tripo-p2.0）/congyu_school_v4.glb",
+   "千恋万花-丛雨/绑定成品/congyu_school_v4.blend": "千恋万花-丛雨/校服/绑定工作区（tripo-p2.0）/congyu_school_v4.blend",
+   "千恋万花-丛雨/绑定成品/congyu_jindoufu_v4.glb": "千恋万花-丛雨/神刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.glb",
+   "千恋万花-丛雨/绑定成品/congyu_jindoufu_v4.blend": "千恋万花-丛雨/神刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.blend"
+  }
+ },
+ "bind": "ok",
+ "known_limits": [
+  "Tripo 重做线 v1（同芦花 116 管线）：Tripo 网格 50,956 tri + 自烘 8192 贴图直用 + smart_metarig + Rigify 73 形变骨；S2 单骨最坏 85mm（四件最优）；动画 idle 120f（3.1mm）+ walk 60f（32.6mm/156 条）+ angry_01 85f 重定向（39.7mm/160 条）；遗留：翻面冲突边 185/负体积块 9、46 拆件 2483 边界边",
+  "2026-11-29 ARP侧偏特征右臂深度崩→镜像左臂修（sym骨架，rest对称，idle 8.01mm真驱动）；sym骨架 DEF-upper_arm 单骨±45°最坏95mm 超线边几百条=商用同量级"
+ ],
+ "geometry": {
+  "vertices": 31878,
+  "triangles": 49777,
+  "materials": 1,
+  "images": 1,
+  "height_m": 1.0123,
+  "up_extent": [
+   0.4271,
+   1.0123,
+   0.4005
+  ]
+ },
+ "rig": {
+  "skins": 1,
+  "joints": 73,
+  "max_influences": 4,
+  "weight_sum_range": [
+   1.0,
+   1.0
+  ],
+  "unweighted_vertices": 0,
+  "animations": [
+   "afraid_retarget",
+   "agree_retarget",
+   "angry_01_retarget",
+   "idle",
+   "walk_cycle"
+  ],
+  "morph_targets": 0
+ },
+ "checks": {
+  "glb_gate": {
+   "verdict": "PASS",
+   "findings": []
+  },
+  "deform_probe": {
+   "armature": "Congyu_Rig",
+   "poses_run": 438,
+   "failed_poses": 268,
+   "poses_blocked": 0,
+   "blocked_bones": [],
+   "gate_mm": 9.11,
+   "height_m": 1.0123,
+   "worst": [
+    {
+     "bone": "DEF-upper_arm.L",
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 85.98,
+     "p99_mm": 16.32,
+     "gt_edge": 1504,
+     "gt_2x": 711
+    },
+    {
+     "bone": "DEF-upper_arm.L.001",
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 73.46,
+     "p99_mm": 13.03,
+     "gt_edge": 1193,
+     "gt_2x": 481
+    },
+    {
+     "bone": "DEF-spine",
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 59.77,
+     "p99_mm": 10.83,
+     "gt_edge": 1091,
+     "gt_2x": 385
+    },
+    {
+     "bone": "DEF-upper_arm.L",
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 95.35,
+     "p99_mm": 11.29,
+     "gt_edge": 1073,
+     "gt_2x": 381
+    },
+    {
+     "bone": "DEF-forearm.L",
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 64.22,
+     "p99_mm": 11.41,
+     "gt_edge": 1073,
+     "gt_2x": 334
+    }
+   ],
+   "bone_axis_outside": [
+    {
+     "bone": "DEF-shoulder.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 491.03
+    },
+    {
+     "bone": "DEF-breast.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 274.88
+    },
+    {
+     "bone": "DEF-pelvis.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 262.94
+    },
+    {
+     "bone": "DEF-hand.L",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 62.75
+    },
+    {
+     "bone": "DEF-toe.L",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 54.49
+    },
+    {
+     "bone": "DEF-forearm.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 47.83
+    }
+   ],
+   "roll_flags": [],
+   "over_total": 53281,
+   "over_poses_listed": 438,
+   "over_src_probe": "probe_frame_congyu_sym.json",
+   "over_src_generated": "2026-11-29T17:27:52+08:00",
+   "peak_mm": 95.35,
+   "peak_bone": "DEF-upper_arm.L",
+   "peak_axis": "X",
+   "peak_deg": -45.0,
+   "peak_gt_edge": 1073
+  },
+  "deform_pose": {
+   "named_pose_runs": 42,
+   "named_pose_failed": 41,
+   "named_pose_skipped": 1,
+   "named_pose_blocked": 0,
+   "worst": [
+    {
+     "pose": "walk",
+     "bones": [
+      "DEF-thigh.L",
+      "DEF-thigh.L.001",
+      "DEF-thigh.R",
+      "DEF-thigh.R.001",
+      "DEF-upper_arm.L",
+      "DEF-upper_arm.L.001",
+      "DEF-upper_arm.R",
+      "DEF-upper_arm.R.001"
+     ],
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 183.69,
+     "p99_mm": 34.39,
+     "gt_edge": 3872,
+     "gt_2x": 1825
+    },
+    {
+     "pose": "walk",
+     "bones": [
+      "DEF-thigh.L",
+      "DEF-thigh.L.001",
+      "DEF-thigh.R",
+      "DEF-thigh.R.001",
+      "DEF-upper_arm.L",
+      "DEF-upper_arm.L.001",
+      "DEF-upper_arm.R",
+      "DEF-upper_arm.R.001"
+     ],
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 162.13,
+     "p99_mm": 32.71,
+     "gt_edge": 3629,
+     "gt_2x": 1691
+    },
+    {
+     "pose": "walk",
+     "bones": [
+      "DEF-thigh.L",
+      "DEF-thigh.L.001",
+      "DEF-thigh.R",
+      "DEF-thigh.R.001",
+      "DEF-upper_arm.L",
+      "DEF-upper_arm.L.001",
+      "DEF-upper_arm.R",
+      "DEF-upper_arm.R.001"
+     ],
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 138.04,
+     "p99_mm": 27.27,
+     "gt_edge": 3529,
+     "gt_2x": 1501
+    },
+    {
+     "pose": "walk",
+     "bones": [
+      "DEF-thigh.L",
+      "DEF-thigh.L.001",
+      "DEF-thigh.R",
+      "DEF-thigh.R.001",
+      "DEF-upper_arm.L",
+      "DEF-upper_arm.L.001",
+      "DEF-upper_arm.R",
+      "DEF-upper_arm.R.001"
+     ],
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 150.28,
+     "p99_mm": 24.6,
+     "gt_edge": 3345,
+     "gt_2x": 1381
+    },
+    {
+     "pose": "arm_raise",
+     "bones": [
+      "DEF-upper_arm.L",
+      "DEF-upper_arm.L.001",
+      "DEF-upper_arm.R",
+      "DEF-upper_arm.R.001"
+     ],
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 148.62,
+     "p99_mm": 33.91,
+     "gt_edge": 3280,
+     "gt_2x": 1764
+    }
+   ]
+  }
+ },
+ "status": "PASS_WITH_LIMITS",
+ "refs": {
+  "character_art": "和服/参考图/权威源立绘/丛雨-和服-原始立绘.png",
+  "outfits": {
+   "和服": {
+    "character_art": "和服/参考图/权威源立绘/丛雨-和服-原始立绘.png",
+    "views": {
+     "back": "和服/参考图/三视图输入源/back.png",
+     "front": "和服/参考图/三视图输入源/front.png",
+     "left": "和服/参考图/三视图输入源/left.png"
+    }
+   },
+   "校服": {
+    "character_art": "校服/参考图/权威源立绘/丛雨-校服-原始立绘.png",
+    "views": {
+     "back": "校服/参考图/三视图输入源/back.png",
+     "front": "校服/参考图/三视图输入源/front.png",
+     "left": "校服/参考图/三视图输入源/left.png",
+     "tpose": "校服/参考图/三视图输入源/tpose.png"
+    }
+   },
+   "居家服": {
+    "character_art": "居家服/参考图/权威源立绘/丛雨-居家服-原始立绘.png",
+    "views": {
+     "tpose": "居家服/参考图/三视图输入源/tpose.png",
+     "left": "居家服/参考图/三视图输入源/left.png",
+     "front": "居家服/参考图/三视图输入源/front.png",
+     "back": "居家服/参考图/三视图输入源/back.png"
+    }
+   },
+   "神刀服": {
+    "views": {
+     "tpose": "神刀服/参考图/三视图输入源/tpose.png",
+     "left": "神刀服/参考图/三视图输入源/left.png",
+     "front": "神刀服/参考图/三视图输入源/front.png",
+     "back": "神刀服/参考图/三视图输入源/back.png"
+    }
+   }
+  }
+ }
+}

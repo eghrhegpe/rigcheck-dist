@@ -1,0 +1,339 @@
+{
+ "asset": "碧蓝航线-独角兽",
+ "kind": "character",
+ "source": "",
+ "generated": "2026-12-03T18:27:58+08:00",
+ "files": {
+  "blend": "碧蓝航线-独角兽/幸福乐章/绑定工作区（tripo-p2.0）/unicorn_animated.blend",
+  "glb": "碧蓝航线-独角兽/幸福乐章/绑定工作区（tripo-p2.0）/unicorn_animated.glb",
+  "blend_mb": 48.2,
+  "glb_mb": 42.3,
+  "sha_stamped": "2026-12-01T07:59:16+08:00",
+  "stage": "S4",
+  "archived": {
+   "碧蓝航线-独角兽/参考图/原始立绘/": "碧蓝航线-独角兽/参考图/权威源立绘/",
+   "碧蓝航线-独角兽/幸福乐章/参考图/原始立绘/": "碧蓝航线-独角兽/幸福乐章/参考图/权威源立绘/",
+   "碧蓝航线-独角兽/幸福乐章/参考图/views/": "碧蓝航线-独角兽/幸福乐章/参考图/三视图输入源/",
+   "碧蓝航线-独角兽/幸福乐章/参考图/三视图输入源/独角兽_三视图.png": "碧蓝航线-独角兽/幸福乐章/参考图/整件三视图/独角兽_三视图.png",
+   "碧蓝航线-独角兽/幸福乐章/参考图/三视图输入源/独角兽_侧视图.jpg": "碧蓝航线-独角兽/幸福乐章/参考图/三视图输入源/left.jpg",
+   "碧蓝航线-独角兽/参考图/权威源立绘/独角兽_换装8.jpg": "碧蓝航线-独角兽/幸福乐章/参考图/权威源立绘/独角兽_换装8.jpg",
+   "碧蓝航线-独角兽/参考图/权威源立绘/独角兽_换装1.jpg": "碧蓝航线-独角兽/选稿池/独角兽-官方立绘/独角兽_换装1.jpg",
+   "碧蓝航线-独角兽/参考图/权威源立绘/独角兽_换装10.jpg": "碧蓝航线-独角兽/选稿池/独角兽-官方立绘/独角兽_换装10.jpg",
+   "碧蓝航线-独角兽/参考图/权威源立绘/独角兽_换装2.jpg": "碧蓝航线-独角兽/选稿池/独角兽-官方立绘/独角兽_换装2.jpg",
+   "碧蓝航线-独角兽/参考图/权威源立绘/独角兽_换装3.jpg": "碧蓝航线-独角兽/选稿池/独角兽-官方立绘/独角兽_换装3.jpg",
+   "碧蓝航线-独角兽/参考图/权威源立绘/独角兽_换装4.jpg": "碧蓝航线-独角兽/选稿池/独角兽-官方立绘/独角兽_换装4.jpg",
+   "碧蓝航线-独角兽/参考图/权威源立绘/独角兽_换装5.jpg": "碧蓝航线-独角兽/选稿池/独角兽-官方立绘/独角兽_换装5.jpg",
+   "碧蓝航线-独角兽/参考图/权威源立绘/独角兽_换装6.jpg": "碧蓝航线-独角兽/选稿池/独角兽-官方立绘/独角兽_换装6.jpg",
+   "碧蓝航线-独角兽/参考图/权威源立绘/独角兽_换装7.jpg": "碧蓝航线-独角兽/选稿池/独角兽-官方立绘/独角兽_换装7.jpg",
+   "碧蓝航线-独角兽/参考图/权威源立绘/独角兽_换装9.jpg": "碧蓝航线-独角兽/选稿池/独角兽-官方立绘/独角兽_换装9.jpg",
+   "碧蓝航线-独角兽/参考图/权威源立绘/独角兽_改造.jpg": "碧蓝航线-独角兽/选稿池/独角兽-官方立绘/独角兽_改造.jpg",
+   "碧蓝航线-独角兽/参考图/权威源立绘/独角兽_誓约.jpg": "碧蓝航线-独角兽/选稿池/独角兽-官方立绘/独角兽_誓约.jpg",
+   "碧蓝航线-独角兽/参考图/权威源立绘/独角兽_默认立绘.jpg": "碧蓝航线-独角兽/选稿池/独角兽-官方立绘/独角兽_默认立绘.jpg",
+   "碧蓝航线-独角兽/幸福乐章/参考图/权威源立绘/独角兽_正视图.jpg": "碧蓝航线-独角兽/幸福乐章/参考图/三视图输入源/front.jpg",
+   "碧蓝航线-独角兽/幸福乐章/参考图/权威源立绘/独角兽_后视图.jpg": "碧蓝航线-独角兽/幸福乐章/参考图/三视图输入源/back.jpg",
+   "碧蓝航线-独角兽/生成源（tripo3d-h3.1）/": "碧蓝航线-独角兽/幸福乐章/生成源（tripo3d-h3.1）/",
+   "碧蓝航线-独角兽/生成源（tripo3d-p2）/": "碧蓝航线-独角兽/幸福乐章/生成源（tripo3d-p2）/",
+   "碧蓝航线-独角兽/绑定工作区（tripo-p2.0）/": "碧蓝航线-独角兽/幸福乐章/绑定工作区（tripo-p2.0）/"
+  },
+  "blend_sha": "28c4e83fca60f4e98dc4ded3fc32e3aa710c375c2c4255319d1d42c03d0cfc19",
+  "glb_sha": "5cc987106f6f8fed1544c0b004b009d2bcbbf4541bc5d864ace677b665cee03a",
+  "sha_src": "freeze",
+  "primary_outfit": "幸福乐章",
+  "deliverable_lost": "2026-12-04"
+ },
+ "bind": "ok",
+ "known_limits": [
+  "路线C: FBX 52k底模+GLB 1.49M高模烘4K diffuse/normal; ARP smart metarig+Rigify 73 deform; heat前置: 必须先删非流形面; 烘焙参数定稿 max_ray_distance=0.15/cage=0.04/margin=64(0.05漏采黑斑, 0.3混色发白); 重定向angry_01 22对全中 worst 25.4mm; known: 羽翼/发尾孤岛刚性吸附2.9k顶点, walk复合190mm",
+  "交付件字节丢失：碧蓝航线-独角兽/幸福乐章/绑定工作区（tripo-p2.0）/unicorn_animated.glb 与 .blend （2026-12-03 清仓丢失，全盘复核无存件，2026-12-04 记账；sha 为交付时冻结指纹，重出须回 S2 重跑 deliver）"
+ ],
+ "refs": {
+  "character_art": "幸福乐章/参考图/权威源立绘/独角兽_换装8.jpg",
+  "outfits": {
+   "幸福乐章": {
+    "views": {
+     "left": "幸福乐章/参考图/三视图输入源/left.jpg",
+     "front": "幸福乐章/参考图/三视图输入源/front.jpg",
+     "back": "幸福乐章/参考图/三视图输入源/back.jpg"
+    },
+    "character_art": "幸福乐章/参考图/权威源立绘/独角兽_换装8.jpg"
+   }
+  }
+ },
+ "geometry": {
+  "vertices": 34248,
+  "triangles": 51239,
+  "materials": 1,
+  "images": 2,
+  "height_m": 0.9995,
+  "up_extent": [
+   0.5874,
+   0.9995,
+   0.4966
+  ]
+ },
+ "rig": {
+  "skins": 1,
+  "joints": 73,
+  "max_influences": 4,
+  "weight_sum_range": [
+   1.0,
+   1.0
+  ],
+  "unweighted_vertices": 0,
+  "animations": [
+   "afraid_retarget",
+   "agree_retarget",
+   "angry_01_retarget",
+   "idle",
+   "walk_cycle"
+  ],
+  "morph_targets": 0
+ },
+ "checks": {
+  "glb_gate": {
+   "verdict": "PASS",
+   "findings": [],
+   "tool_rev": 1,
+   "rule_deps": {
+    "rig_families": "2026-12-03b"
+   },
+   "src_sha256": "5cc987106f6f8fed"
+  },
+  "deform_probe": {
+   "armature": "Uni_Rig",
+   "poses_run": 438,
+   "failed_poses": 204,
+   "poses_blocked": 0,
+   "blocked_bones": [],
+   "gate_mm": 9.0,
+   "height_m": 0.9995,
+   "worst": [
+    {
+     "bone": "DEF-spine",
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 48.77,
+     "p99_mm": 5.17,
+     "gt_edge": 351,
+     "gt_2x": 119
+    },
+    {
+     "bone": "DEF-spine",
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 59.16,
+     "p99_mm": 4.27,
+     "gt_edge": 336,
+     "gt_2x": 127
+    },
+    {
+     "bone": "DEF-spine",
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 62.2,
+     "p99_mm": 4.35,
+     "gt_edge": 323,
+     "gt_2x": 121
+    },
+    {
+     "bone": "DEF-spine",
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 64.19,
+     "p99_mm": 4.4,
+     "gt_edge": 320,
+     "gt_2x": 136
+    },
+    {
+     "bone": "DEF-spine.001",
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 46.85,
+     "p99_mm": 3.45,
+     "gt_edge": 215,
+     "gt_2x": 88
+    }
+   ],
+   "bone_axis_outside": [
+    {
+     "bone": "DEF-shoulder.L",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 484.35
+    },
+    {
+     "bone": "DEF-shoulder.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 365.31
+    },
+    {
+     "bone": "DEF-breast.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 259.47
+    },
+    {
+     "bone": "DEF-f_middle.03.L",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 50.88
+    },
+    {
+     "bone": "DEF-f_index.03.L",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 48.35
+    },
+    {
+     "bone": "DEF-f_ring.03.L",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 45.98
+    }
+   ],
+   "roll_flags": [
+    {
+     "bone": "DEF-toe.L",
+     "parent": "DEF-foot.L",
+     "z_angle_deg": 171.8
+    },
+    {
+     "bone": "DEF-toe.R",
+     "parent": "DEF-foot.R",
+     "z_angle_deg": 171.5
+    }
+   ],
+   "over_total": 6247,
+   "over_poses_listed": 438,
+   "over_src_probe": "unicorn_deform.json",
+   "over_src_generated": "2026-11-29T09:26:13+08:00",
+   "peak_mm": 83.38,
+   "peak_bone": "DEF-upper_arm.L",
+   "peak_axis": "Z",
+   "peak_deg": 45.0,
+   "peak_gt_edge": 85
+  },
+  "deform_pose": {
+   "named_pose_runs": 42,
+   "named_pose_failed": 40,
+   "named_pose_skipped": 1,
+   "named_pose_blocked": 0,
+   "worst": [
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-spine",
+      "DEF-spine.001",
+      "DEF-spine.002",
+      "DEF-spine.003",
+      "DEF-spine.004",
+      "DEF-spine.005",
+      "DEF-spine.006"
+     ],
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 99.14,
+     "p99_mm": 9.9,
+     "gt_edge": 1005,
+     "gt_2x": 323
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-spine",
+      "DEF-spine.001",
+      "DEF-spine.002",
+      "DEF-spine.003",
+      "DEF-spine.004",
+      "DEF-spine.005",
+      "DEF-spine.006"
+     ],
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 120.64,
+     "p99_mm": 9.82,
+     "gt_edge": 935,
+     "gt_2x": 342
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-spine",
+      "DEF-spine.001",
+      "DEF-spine.002",
+      "DEF-spine.003",
+      "DEF-spine.004",
+      "DEF-spine.005",
+      "DEF-spine.006"
+     ],
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 127.93,
+     "p99_mm": 9.29,
+     "gt_edge": 885,
+     "gt_2x": 321
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-spine",
+      "DEF-spine.001",
+      "DEF-spine.002",
+      "DEF-spine.003",
+      "DEF-spine.004",
+      "DEF-spine.005",
+      "DEF-spine.006"
+     ],
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 114.69,
+     "p99_mm": 9.06,
+     "gt_edge": 859,
+     "gt_2x": 313
+    },
+    {
+     "pose": "walk",
+     "bones": [
+      "DEF-thigh.L",
+      "DEF-thigh.L.001",
+      "DEF-thigh.R",
+      "DEF-thigh.R.001",
+      "DEF-upper_arm.L",
+      "DEF-upper_arm.L.001",
+      "DEF-upper_arm.R",
+      "DEF-upper_arm.R.001"
+     ],
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 190.87,
+     "p99_mm": 6.48,
+     "gt_edge": 520,
+     "gt_2x": 136
+    }
+   ]
+  },
+  "anim_probe": {
+   "armature": "Uni_Rig",
+   "gate_mm": 9.0,
+   "frames_sampled": 44,
+   "by_action": {
+    "Armature|angry_01.001": {
+     "max_mm": 0.0,
+     "frames": 22,
+     "worst_frame": null
+    },
+    "Armature|angry_01.001_retarget": {
+     "max_mm": 25.44,
+     "frames": 22,
+     "worst_frame": 1
+    }
+   }
+  }
+ },
+ "status": "PASS_WITH_LIMITS",
+ "reasons": [
+  "文件自带动作本身超线：angry_01_retarget 帧 1 达 25mm（gate 9.0mm）",
+  "文件自带动作超线：沿用上次 anim_probe 读数（见 checks.anim_probe）"
+ ]
+}

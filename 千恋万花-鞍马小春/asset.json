@@ -1,0 +1,310 @@
+{
+ "asset": "千恋万花-鞍马小春",
+ "kind": "character",
+ "source": "",
+ "generated": "2026-11-29T17:42:24+08:00",
+ "files": {
+  "blend": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_sym_animated.blend",
+  "glb": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_sym_animated.glb",
+  "blend_mb": 3.1,
+  "glb_mb": 9.9,
+  "blend_sha": "8ed1a103d30f9654d32eecb6259ec3bf16fc59bbc11955f96e5d43d20707842d",
+  "glb_sha": "0e2720c270127c17d089a79da0448ffce142382b7672ad6c0f6557dd2fd63f16",
+  "sha_src": "stamped",
+  "sha_stamped": "2026-12-01T07:59:15+08:00",
+  "primary_outfit": "和服",
+  "stage": "S4",
+  "archived": {
+   "千恋万花-鞍马小春/和服/参考图/原始立绘/": "千恋万花-鞍马小春/和服/参考图/权威源立绘/",
+   "千恋万花-鞍马小春/和服/参考图/views/": "千恋万花-鞍马小春/和服/参考图/三视图输入源/",
+   "千恋万花-鞍马小春/和服/参考图/三视图输入源/T姿态_侧面.png": "千恋万花-鞍马小春/和服/参考图/三视图输入源/left.png",
+   "千恋万花-鞍马小春/和服/参考图/三视图输入源/T姿态_正面.png": "千恋万花-鞍马小春/和服/参考图/三视图输入源/front.png",
+   "千恋万花-鞍马小春/和服/参考图/三视图输入源/T姿态_背面.png": "千恋万花-鞍马小春/和服/参考图/三视图输入源/back.png",
+   "千恋万花-鞍马小春/和服/参考图/三视图输入源/鞍马小春-T姿态.png": "千恋万花-鞍马小春/和服/参考图/三视图输入源/tpose.png",
+   "千恋万花-鞍马小春/和服/参考图/三视图输入源/鞍马小春_T姿态_三视图.png": "千恋万花-鞍马小春/和服/参考图/整件三视图/鞍马小春_T姿态_三视图.png",
+   "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.glb": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_sym_animated.glb",
+   "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.blend": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_sym_animated.blend"
+  }
+ },
+ "bind": "ok",
+ "known_limits": [
+  "ARP深度修复对称重绑线(koharu_sym_animated):ARP对小春整体检测失败(肩贴地z0.0186/骨盆挤头顶z0.9476,左右全错非单侧),镜像法无效;改用顶点云几何量测重建joints_geom(绕开ARP),全对称PASS;idle 0.96mm/walk 3.85mm/afraid 0.0mm 全0超线",
+  "2026-11-29 帧错位已修复(docs/503):原指针件网格相对骨架差一个反射(网格面朝+X/骨架脚趾+Y),已对平面x=y反射网格顶点并翻法线后重导;复位后手/指骨离网格347→112mm,idle 0.96mm/walk 3.85mm 全0超线,idle逐帧曲线由锯齿变呼吸正弦",
+  "复位后仍存(另活):指骨未落在手心(112mm);DEF-breast.*/DEF-pelvis.* 偏身后107-154mm;DEF-thigh.* 权重覆盖6.2万顶点;DEF-f_* 无>=0.9权重点"
+ ],
+ "geometry": {
+  "vertices": 179874,
+  "triangles": 59968,
+  "materials": 1,
+  "images": 0,
+  "height_m": 1.1673,
+  "up_extent": [
+   0.9241,
+   1.1673,
+   0.2658
+  ]
+ },
+ "rig": {
+  "skins": 1,
+  "joints": 73,
+  "max_influences": 4,
+  "weight_sum_range": [
+   1.0,
+   1.0
+  ],
+  "unweighted_vertices": 0,
+  "animations": [
+   "afraid_retarget",
+   "agree_retarget",
+   "angry_01_retarget",
+   "idle",
+   "walk_cycle"
+  ],
+  "morph_targets": 0
+ },
+ "checks": {
+  "glb_gate": {
+   "verdict": "PASS",
+   "findings": []
+  },
+  "deform_probe": {
+   "armature": "Koharu_Sym_Rig",
+   "poses_run": 438,
+   "failed_poses": 157,
+   "poses_blocked": 0,
+   "blocked_bones": [],
+   "gate_mm": 10.51,
+   "height_m": 1.1673,
+   "worst": [
+    {
+     "bone": "DEF-spine",
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 118.91,
+     "p99_mm": 22.21,
+     "gt_edge": 4976,
+     "gt_2x": 1994
+    },
+    {
+     "bone": "DEF-spine",
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 141.6,
+     "p99_mm": 18.32,
+     "gt_edge": 4062,
+     "gt_2x": 1448
+    },
+    {
+     "bone": "DEF-spine",
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 110.91,
+     "p99_mm": 19.77,
+     "gt_edge": 3996,
+     "gt_2x": 1694
+    },
+    {
+     "bone": "DEF-spine",
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 126.41,
+     "p99_mm": 19.1,
+     "gt_edge": 3992,
+     "gt_2x": 1592
+    },
+    {
+     "bone": "DEF-spine.001",
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 91.31,
+     "p99_mm": 16.44,
+     "gt_edge": 3267,
+     "gt_2x": 1278
+    }
+   ],
+   "bone_axis_outside": [
+    {
+     "bone": "DEF-breast.L",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 389.52
+    },
+    {
+     "bone": "DEF-breast.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 387.42
+    },
+    {
+     "bone": "DEF-f_middle.03.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 115.59
+    },
+    {
+     "bone": "DEF-f_middle.03.L",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 115.11
+    },
+    {
+     "bone": "DEF-f_ring.03.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 114.19
+    },
+    {
+     "bone": "DEF-f_ring.03.L",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 113.84
+    }
+   ],
+   "roll_flags": [],
+   "over_total": 86552,
+   "over_poses_listed": 438,
+   "over_src_probe": "ch_koharu_deform.json",
+   "over_src_generated": "2026-11-29T17:40:41+08:00",
+   "peak_mm": 169.43,
+   "peak_bone": "DEF-thigh.R",
+   "peak_axis": "Z",
+   "peak_deg": 45.0,
+   "peak_gt_edge": 3018
+  },
+  "deform_pose": {
+   "named_pose_runs": 42,
+   "named_pose_failed": 34,
+   "named_pose_skipped": 1,
+   "named_pose_blocked": 0,
+   "worst": [
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-spine",
+      "DEF-spine.001",
+      "DEF-spine.002",
+      "DEF-spine.003",
+      "DEF-spine.004",
+      "DEF-spine.005",
+      "DEF-spine.006"
+     ],
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 244.14,
+     "p99_mm": 44.9,
+     "gt_edge": 10349,
+     "gt_2x": 4532
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-spine",
+      "DEF-spine.001",
+      "DEF-spine.002",
+      "DEF-spine.003",
+      "DEF-spine.004",
+      "DEF-spine.005",
+      "DEF-spine.006"
+     ],
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 219.77,
+     "p99_mm": 41.04,
+     "gt_edge": 10086,
+     "gt_2x": 4186
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-spine",
+      "DEF-spine.001",
+      "DEF-spine.002",
+      "DEF-spine.003",
+      "DEF-spine.004",
+      "DEF-spine.005",
+      "DEF-spine.006"
+     ],
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 249.75,
+     "p99_mm": 37.28,
+     "gt_edge": 8869,
+     "gt_2x": 3938
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-spine",
+      "DEF-spine.001",
+      "DEF-spine.002",
+      "DEF-spine.003",
+      "DEF-spine.004",
+      "DEF-spine.005",
+      "DEF-spine.006"
+     ],
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 224.1,
+     "p99_mm": 33.97,
+     "gt_edge": 8494,
+     "gt_2x": 3492
+    },
+    {
+     "pose": "walk",
+     "bones": [
+      "DEF-thigh.L",
+      "DEF-thigh.L.001",
+      "DEF-thigh.R",
+      "DEF-thigh.R.001",
+      "DEF-upper_arm.L",
+      "DEF-upper_arm.L.001",
+      "DEF-upper_arm.R",
+      "DEF-upper_arm.R.001"
+     ],
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 378.31,
+     "p99_mm": 36.87,
+     "gt_edge": 8188,
+     "gt_2x": 4118
+    }
+   ]
+  },
+  "anim_probe": {
+   "armature": "Koharu_Sym_Rig",
+   "gate_mm": 10.51,
+   "frames_sampled": 124,
+   "by_action": {
+    "afraid_retarget": {
+     "max_mm": 0.0,
+     "frames": 32,
+     "worst_frame": null
+    },
+    "idle": {
+     "max_mm": 0.96,
+     "frames": 61,
+     "worst_frame": 88
+    },
+    "walk_cycle": {
+     "max_mm": 3.85,
+     "frames": 31,
+     "worst_frame": 22
+    }
+   }
+  }
+ },
+ "status": "PASS_WITH_LIMITS",
+ "refs": {
+  "character_art": "和服/参考图/权威源立绘/鞍马小春-原立绘.png",
+  "outfits": {
+   "和服": {
+    "views": {
+     "left": "和服/参考图/三视图输入源/left.png",
+     "front": "和服/参考图/三视图输入源/front.png",
+     "back": "和服/参考图/三视图输入源/back.png",
+     "tpose": "和服/参考图/三视图输入源/tpose.png"
+    }
+   }
+  }
+ }
+}
