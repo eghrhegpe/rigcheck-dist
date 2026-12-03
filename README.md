@@ -1,17 +1,35 @@
 # rigcheck-dist
 
-3D 角色资产**全阶段件**的分发仓。给远程开发、外部协作者和其它 AI 取用。
+3D 角色资产**冻结层**的分发仓。给远程开发、外部协作者和其它 AI 取用。
 
-本仓只放**清单**（KB 级），字节挂在 Release 附件里。原因见下。
+本仓只放清单（KB 级），字节挂在 Release 附件里。
+
+## 冻结什么、不冻结什么
+
+**冻结层＝一套服装的不变量**，只有两块：
+
+| 阶段 | 内容 | 体积（丛雨/校服） |
+|---|---|---|
+| L0-reference-art | 参考图/原始立绘 | 1 文件 0.7 MB |
+| L1-reference-views | views（front/back/left）、三视图、姿势标准版 | 5 文件 5.3 MB |
+| L2-raw-mesh | 智能网格 v1–v4 obj + basecolor/metallic/normal/roughness + mtl | 9 文件 17.0 MB |
+| L3-uv | 智能UV v4 obj + uv-layout ×4 | 6 文件 9.2 MB |
+| 合计 | | **21 文件，解压 32.1 MB（包 21.2 MB）** |
+
+**绑定成品（glb/blend）不进冻结层**，理由是三条实测：
+
+1. 它是派生件——绑定方案一变就重出，体积只会涨（丛雨 18 个成品已 66.9 MB，两个 v4 glb 占 26 MB）；
+2. 它放在**资产级**目录（与各服装平级），多套服装的 glb/blend 混在一起；
+3. 文件名前缀不足以区分归属——绑定成品里有 `congyu_school_v4.*`，也有 `congyu_jindoufu_v4.*`（金豆腐是另一套服装），还有 `congyu_rigged_v2` 这种看不出属于哪套的。
+
+> 上一版包（2026-12-03 早）就是因为整目录纳入，把金豆腐的 glb/blend 算进了「校服」，39 文件 99.1 MB。已废弃并以冻结层口径重出。
 
 ## 为什么字节不进 git
 
-- 单套服装全阶段件约 81 MB，21 套约 1.3–1.7 GB；
-- GitHub 单文件硬限 100 MB，81 MB 已经贴着上限；
-- git 历史里的二进制删不干净——删文件只删索引，blob 永久留在历史里，仓只会变大；
-- 本仓 clone 应该是秒级，任何人拿到清单就能按需取某一阶段。
-
-所以要分发的是「某套服装在某天冻结的一份可复验样本」：清单进仓（有 sha256），字节进 Release（可整条删除、不占仓体、匿名直链）。
+- 冻结层单套 21 MB，21 套约 450 MB；如果连派生件一起存，单套就 100 MB 级；
+- GitHub 单文件硬限 100 MB；
+- git 历史里的二进制删不干净——删文件只删索引，blob 永久留在历史里；
+- 本仓 clone 应该是秒级，任何人拿到清单就能按需取。
 
 ## 结构
 
@@ -26,64 +44,43 @@ fetch.py                          取回 + 校验（只依赖标准库）
 git clone https://github.com/eghrhegpe/rigcheck-dist
 cd rigcheck-dist
 
-python fetch.py --list                          # 看有哪些资产
-python fetch.py "千恋万花-丛雨/校服" --dest ./in   # 下载 + 解压 + 逐件校验
-python fetch.py "千恋万花-丛雨/校服" --dest ./in --stage L2-raw-mesh
-python fetch.py "千恋万花-丛雨/校服" --dest ./in --verify-only
+python3 fetch.py --list
+python3 fetch.py "千恋万花-丛雨/校服" --dest ./in
+python3 fetch.py "千恋万花-丛雨/校服" --dest ./in --stage L2-raw-mesh
+python3 fetch.py "千恋万花-丛雨/校服" --dest ./in --verify-only
 ```
 
 退出码：`0` 全通过 / `1` 有缺失或哈希不符 / `2` 参数错误。
 
-> 中文文件名解压注意：Linux 上 `unzip` 裸跑会把 UTF-8 名字按 cp437 解成乱码。用 `unzip -O UTF-8 x.zip`，或直接用 `fetch.py`（走 Python zipfile，不依赖系统 unzip）。
+> 中文文件名：Linux 上 unzip 裸跑会按 cp437 解成乱码。用 `unzip -O UTF-8`，或者直接用 `fetch.py`（走 Python zipfile，不依赖系统 unzip）。
 
-## 阶段口径
+## 冻结层够不够用
 
-| 阶段 | 内容 | 为什么要有 |
-|---|---|---|
-| L0-reference-art | 原始立绘 | 上游输入，判定「像不像」 |
-| L1-reference-views | front/back/left、三视图 | 目视对比的机位 |
-| L2-raw-mesh | 智能网格 v1–v4 obj + basecolor/metallic/normal/roughness + mtl | **白模判据长在 obj 上**：连通块/边界边/重合顶点、逐件 V/E/F、非流形 |
-| L3-uv | 智能UV v4 obj + uv-layout | UV 岛、重叠、拉伸 |
-| L4-rig-glb | 绑定成品 glb（多版本） | 对外交付格式 |
-| L5-rig-blend | 绑定成品 blend | 可回溯的动作/骨骼源 |
+够——白模判据全部长在 obj 上，实测在无 Blender 的机器上可直接跑：
 
-只存 glb 不够：`run.py s3gate` 虽然吃 `obj|glb`，但焊接三数（`obj_peek x.obj`）、逐件体检（`part_peek x.obj`）、两版逐件 Δ 都在 obj 上量。glb 坏了要能退回白模/UV 那一层归因，否则只剩「成品坏了」。
+```
+python3 obj_peek.py "in/.../智能网格/丛雨-校服-v4.obj"
+python3 run.py s3gate   "in/.../智能网格/丛雨-校服-v4.obj"
+```
+
+v4 白模输出：`v=40569 f=28433 quad%=76.8 comp=1947 bnd=28547 nm=0`；s3gate 判定
+`PASS_WITH_LIMITS`，5 项提醒（NEEDS_WELD / PART_WARN 12-47 / UV_GATE 1947 岛 /
+FLIP_SHEET 72 绕向冲突 / FACING -X），4.7s。glb 坏了要能退回白模/UV 这一层归因，
+这就是冻结层到 L3 为止的边界。
 
 ## 新增一套
 
-1. 主机侧（有 Blender + 资产）打包：
+1. 主机侧打包（默认只打冻结层，不含绑定件）：
    `python pack_stage.py <资产根目录> <服装> <输出zip>`
 2. 建 release，tag 用 ASCII：`<资产拼音>-<服装拼音>-YYYY-MM-DD`
 3. 生成 `assets/<资产>/<服装>/asset.json`（含 release.tag / file / bytes / sha256 + 逐件 sha256）
 4. 提交清单，不提交 zip
 
-## 现状
-
-- `千恋万花-丛雨/校服`：39 文件 / 81.1 MB，六阶段齐全，2026-12-03 冻结
-
-## 云端实测（2026-12-03，无任何凭据）
-
-在全新的 Linux 浅克隆上验证，全程不带 token / 不带 SSH key：
-
-```
-git clone https://github.com/eghrhegpe/rigcheck-dist     # .git 188 KB，工作树 48 KB
-python3 fetch.py --list                                  # 列出 1 套，六阶段
-python3 fetch.py "千恋万花-丛雨/校服" --dest ./in          # 85,015,053 B，包 sha256 对上
-校验 全部阶段：通过 39 / 缺失 0 / 哈希不符 0
-```
-
-判据也能在无 Blender 的机器上跑（只读白模，不碰绑定）：
-
-```
-git clone https://github.com/eghrhegpe/rigcheck-tools
-python3 obj_peek.py "in/.../智能网格/丛雨-校服-v4.obj"
-python3 run.py s3gate   "in/.../智能网格/丛雨-校服-v4.obj"
-```
-
-实测输出（v4 白模）：`v=40569 f=28433 quad%=76.8 comp=1947 bnd=28547 nm=0`，
-s3gate 判定 `PASS_WITH_LIMITS`，5 项提醒（NEEDS_WELD / PART_WARN 12-47 / UV_GATE 1947 岛 / FLIP_SHEET 72 绕向冲突 / FACING -X），耗时 4.7s。
-
 ## 命名约定（踩过）
 
-- **release 资产名必须 ASCII**。GitHub 会把中文名重写成 `-.-.-2026-12-03.zip` 这种乱码，所以包里文件用 `<资产拼音>-<服装拼音>-YYYY-MM-DD.zip`，中文只留在 `asset.json` 的 `id` 和 release 标题里。
+- **release 资产名必须 ASCII**。GitHub 会把中文名重写成 `-.-.-2026-12-03.zip`，所以包名用 `<资产拼音>-<服装拼音>-freeze-YYYY-MM-DD.zip`，中文只留在 `asset.json` 的 `id` 与 release 标题。
 - 仓内路径可以中文（`assets/千恋万花-丛雨/校服/asset.json`），git 用 UTF-8 存路径没问题。
+
+## 现状
+
+- `千恋万花-丛雨/校服`：冻结层 21 文件，解压 32.1 MB，2026-12-03 冻结

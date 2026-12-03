@@ -2,12 +2,14 @@
  "id": "千恋万花-丛雨/校服",
  "asset": "千恋万花-丛雨",
  "outfit": "校服",
+ "scope": "freeze",
  "frozen_at": "2026-12-03",
+ "note": "只冻结不变量（立绘/views/智能网格/智能UV）。绑定成品是派生件，会随绑定方案重出且体积增长，不进冻结层。",
  "release": {
   "tag": "congyu-school-2026-12-03",
-  "file": "congyu-school-2026-12-03.zip",
-  "bytes": 85015053,
-  "sha256": "3bff5bf0088c970433fd4b17119a9a0b7a918959f2e7775dc35680667133d0d6"
+  "file": "congyu-school-freeze-2026-12-03.zip",
+  "bytes": 22212744,
+  "sha256": "8953f70fb0d08890398c1f911c3f5eb1d9536a394b87d1a6d38c5fc6bbb7ad13"
  },
  "stages": {
   "L0-reference-art": {
@@ -25,14 +27,6 @@
   "L3-uv": {
    "count": 6,
    "bytes": 9698334
-  },
-  "L4-rig-glb": {
-   "count": 8,
-   "bytes": 42820208
-  },
-  "L5-rig-blend": {
-   "count": 10,
-   "bytes": 27376485
   }
  },
  "files": [
@@ -161,114 +155,6 @@
    "path": "千恋万花-丛雨/校服/生成源（tripo3d-p2）/智能网格/丛雨-校服-v4_roughness.jpg",
    "bytes": 2006215,
    "sha256": "515e1672f5eb8a5af0b74947947a333621d45293e4630e77a946430b06cc8daa"
-  },
-  {
-   "stage": "L5-rig-blend",
-   "path": "千恋万花-丛雨/绑定成品/ARP绑骨参考坐标.blend",
-   "bytes": 2301994,
-   "sha256": "0ff91afc48377aeb5a3d0fe2805e6bf7ac148c60076f991eabcda25e244c9fe6"
-  },
-  {
-   "stage": "L5-rig-blend",
-   "path": "千恋万花-丛雨/绑定成品/ARP绑骨成品.blend",
-   "bytes": 1995008,
-   "sha256": "e1eb904a7d961b8728003255f20cd3e7532ae23705a3dbde0e30c4f5510299b0"
-  },
-  {
-   "stage": "L5-rig-blend",
-   "path": "千恋万花-丛雨/绑定成品/congyu_animated.blend",
-   "bytes": 1866985,
-   "sha256": "f2d66a52f075ea477a040e5a9f2b2b2dbc1bd3440cbb1cc62b87024d1969ac0f"
-  },
-  {
-   "stage": "L4-rig-glb",
-   "path": "千恋万花-丛雨/绑定成品/congyu_animated.glb",
-   "bytes": 1624380,
-   "sha256": "1aeff1c68e3fc566da57e890b0e472f045945565036f5c21e021b8e0d99186df"
-  },
-  {
-   "stage": "L5-rig-blend",
-   "path": "千恋万花-丛雨/绑定成品/congyu_jindoufu_v4.blend",
-   "bytes": 2188221,
-   "sha256": "66e9ff6f06cbff4a5fd40a267bdba05b2d4ee34a85c9f560e51e655f3fd130c3"
-  },
-  {
-   "stage": "L4-rig-glb",
-   "path": "千恋万花-丛雨/绑定成品/congyu_jindoufu_v4.glb",
-   "bytes": 7883476,
-   "sha256": "9c6f6a397400f4f543d851810411d0ed63c0e37c175694a7b9c038b4f4dc0b84"
-  },
-  {
-   "stage": "L5-rig-blend",
-   "path": "千恋万花-丛雨/绑定成品/congyu_rigged_v2.blend",
-   "bytes": 1864640,
-   "sha256": "4aae843a53750f618d701187f613139cc12530176c1eb73e805aa5c41ba8fa57"
-  },
-  {
-   "stage": "L4-rig-glb",
-   "path": "千恋万花-丛雨/绑定成品/congyu_rigged_v2.glb",
-   "bytes": 1455980,
-   "sha256": "33161f641ac81d006ec13e21db8b849cf55634d7ed7fbd4e08a66673969ba7ea"
-  },
-  {
-   "stage": "L5-rig-blend",
-   "path": "千恋万花-丛雨/绑定成品/congyu_rigged_v3.blend",
-   "bytes": 1842048,
-   "sha256": "862e057a86c8077b43a333faf1936747dd4bff4a2aeda97846c80cf3578689e0"
-  },
-  {
-   "stage": "L4-rig-glb",
-   "path": "千恋万花-丛雨/绑定成品/congyu_rigged_v3.glb",
-   "bytes": 1456028,
-   "sha256": "e32db052a4861eff8aa40eed67db1088fbe6ff92fc6b1d69ace51b27006b04fa"
-  },
-  {
-   "stage": "L5-rig-blend",
-   "path": "千恋万花-丛雨/绑定成品/congyu_school_v4.blend",
-   "bytes": 2117203,
-   "sha256": "31c0b75f9a82420956cfc0a79fae3137667ebc2749d943cc6972061fc6941a7c"
-  },
-  {
-   "stage": "L4-rig-glb",
-   "path": "千恋万花-丛雨/绑定成品/congyu_school_v4.glb",
-   "bytes": 19354780,
-   "sha256": "e7da0bb9c3e9e0970992f80639d0758c433b2a412eb4ad8001206495a254ea85"
-  },
-  {
-   "stage": "L5-rig-blend",
-   "path": "千恋万花-丛雨/绑定成品/congyu_sym_animated.blend",
-   "bytes": 3047010,
-   "sha256": "c7d339ff334f9e0a443874e515b44ca699c4b67ba31a28d4e5e2ea7cdfbfa997"
-  },
-  {
-   "stage": "L4-rig-glb",
-   "path": "千恋万花-丛雨/绑定成品/congyu_sym_animated.glb",
-   "bytes": 3342236,
-   "sha256": "ed005377a8b0ede71adac70740df4fbb5fa75f6f017cd3f98c4b06c903d2dc30"
-  },
-  {
-   "stage": "L5-rig-blend",
-   "path": "千恋万花-丛雨/绑定成品/congyu_textured.blend",
-   "bytes": 4844122,
-   "sha256": "fc2d5451caf8351430889c21a042286c9ef6f8fdd6cd75626220446244d799bd"
-  },
-  {
-   "stage": "L4-rig-glb",
-   "path": "千恋万花-丛雨/绑定成品/congyu_textured.glb",
-   "bytes": 4365340,
-   "sha256": "ffe3ddacb0df21e023a82e1d08bea5cf515bf2c834516cb4a888b975ab37f1d6"
-  },
-  {
-   "stage": "L5-rig-blend",
-   "path": "千恋万花-丛雨/绑定成品/congyu_tripo_animated.blend",
-   "bytes": 5309254,
-   "sha256": "312adaaa98da6ce6858aa130223d0ee42ba254ba2a8ea889cc90aa1ee949331c"
-  },
-  {
-   "stage": "L4-rig-glb",
-   "path": "千恋万花-丛雨/绑定成品/congyu_tripo_animated.glb",
-   "bytes": 3337988,
-   "sha256": "6c464844a49be49288926102011c37619cbd8a29515d8713d68e8181cf44714a"
   }
  ]
 }
