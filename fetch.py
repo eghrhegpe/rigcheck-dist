@@ -18,6 +18,7 @@ import hashlib
 import json
 import shutil
 import sys
+import urllib.parse
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -108,7 +109,7 @@ def cmd_fetch(catalog: dict[str, dict], aid: str, dest: Path, stage: str | None,
     if zip_path.exists() and hashlib.sha256(zip_path.read_bytes()).hexdigest() == rel["sha256"]:
         print(f"本地已有完整包 {zip_path.name}，跳过下载")
     else:
-        url = f"{BASE}/{rel['tag']}/{rel['file']}"
+        url = f"{BASE}/{urllib.parse.quote(rel['tag'])}/{urllib.parse.quote(rel['file'])}"
         print(f"下载 {url}")
         got = download(url, zip_path)
         if got != rel["sha256"]:
