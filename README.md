@@ -60,3 +60,30 @@ python fetch.py "千恋万花-丛雨/校服" --dest ./in --verify-only
 ## 现状
 
 - `千恋万花-丛雨/校服`：39 文件 / 81.1 MB，六阶段齐全，2026-12-03 冻结
+
+## 云端实测（2026-12-03，无任何凭据）
+
+在全新的 Linux 浅克隆上验证，全程不带 token / 不带 SSH key：
+
+```
+git clone https://github.com/eghrhegpe/rigcheck-dist     # .git 188 KB，工作树 48 KB
+python3 fetch.py --list                                  # 列出 1 套，六阶段
+python3 fetch.py "千恋万花-丛雨/校服" --dest ./in          # 85,015,053 B，包 sha256 对上
+校验 全部阶段：通过 39 / 缺失 0 / 哈希不符 0
+```
+
+判据也能在无 Blender 的机器上跑（只读白模，不碰绑定）：
+
+```
+git clone https://github.com/eghrhegpe/rigcheck-tools
+python3 obj_peek.py "in/.../智能网格/丛雨-校服-v4.obj"
+python3 run.py s3gate   "in/.../智能网格/丛雨-校服-v4.obj"
+```
+
+实测输出（v4 白模）：`v=40569 f=28433 quad%=76.8 comp=1947 bnd=28547 nm=0`，
+s3gate 判定 `PASS_WITH_LIMITS`，5 项提醒（NEEDS_WELD / PART_WARN 12-47 / UV_GATE 1947 岛 / FLIP_SHEET 72 绕向冲突 / FACING -X），耗时 4.7s。
+
+## 命名约定（踩过）
+
+- **release 资产名必须 ASCII**。GitHub 会把中文名重写成 `-.-.-2026-12-03.zip` 这种乱码，所以包里文件用 `<资产拼音>-<服装拼音>-YYYY-MM-DD.zip`，中文只留在 `asset.json` 的 `id` 和 release 标题里。
+- 仓内路径可以中文（`assets/千恋万花-丛雨/校服/asset.json`），git 用 UTF-8 存路径没问题。
