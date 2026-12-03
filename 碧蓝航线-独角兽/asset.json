@@ -39,7 +39,8 @@
   "glb_sha": "5cc987106f6f8fed1544c0b004b009d2bcbbf4541bc5d864ace677b665cee03a",
   "sha_src": "freeze",
   "primary_outfit": "幸福乐章",
-  "deliverable_lost": "2026-12-04"
+  "deliverable_lost": "2026-12-04",
+  "stage_gen": "G4"
  },
  "bind": "ok",
  "known_limits": [

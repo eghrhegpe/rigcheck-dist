@@ -33,7 +33,8 @@
   "glb_sha": "ad315657206aace4825661c585df2fedd50e8578c771e943dfb7903b4a0b7a4f",
   "sha_src": "freeze",
   "primary_outfit": "常服",
-  "deliverable_lost": "2026-12-04"
+  "deliverable_lost": "2026-12-04",
+  "stage_gen": "G4"
  },
  "bind": "ok",
  "known_limits": [

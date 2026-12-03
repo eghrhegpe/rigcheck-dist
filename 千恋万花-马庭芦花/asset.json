@@ -22,7 +22,8 @@
    "千恋万花-马庭芦花/和服/参考图/三视图输入源/马庭芦花_T姿势_side.png": "千恋万花-马庭芦花/和服/参考图/三视图输入源/left.png",
    "千恋万花-马庭芦花/绑定成品/luhua_sym_animated.glb": "千恋万花-马庭芦花/和服/绑定工作区（tripo-p2.0）/luhua_sym_animated.glb",
    "千恋万花-马庭芦花/绑定成品/luhua_sym_animated.blend": "千恋万花-马庭芦花/和服/绑定工作区（tripo-p2.0）/luhua_sym_animated.blend"
-  }
+  },
+  "stage_gen": "G4"
  },
  "bind": "ok",
  "known_limits": [
