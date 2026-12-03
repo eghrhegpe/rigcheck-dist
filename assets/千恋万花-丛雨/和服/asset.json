@@ -1,0 +1,204 @@
+{
+ "id": "千恋万花-丛雨/和服",
+ "asset": "千恋万花-丛雨",
+ "outfit": "和服",
+ "scope": "freeze",
+ "frozen_at": "2026-12-03",
+ "note": "只冻结不变量（立绘/views/生成源）。绑定成品是派生件，会随绑定方案重出且体积增长，不进冻结层。",
+ "release": {
+  "tag": "congyu-wafuku-2026-12-03",
+  "file": "congyu-wafuku-freeze-2026-12-03.zip",
+  "bytes": 71859387,
+  "sha256": "c40c7411e94826c69434cd1540b02bd5fc6f98280230f78635b1f2a1be16b735"
+ },
+ "stages": {
+  "L0-reference-art": {
+   "count": 1,
+   "bytes": 661610
+  },
+  "L1-reference-views": {
+   "count": 4,
+   "bytes": 3125027
+  },
+  "L2-raw-mesh": {
+   "count": 24,
+   "bytes": 92965589
+  }
+ },
+ "files": [
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/和服/参考图/views/back.png",
+   "bytes": 405681,
+   "sha256": "f3e11ba3465266ddda483fc5548990b148ee55640ff1bf2fb60fc04564acf747"
+  },
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/和服/参考图/views/front.png",
+   "bytes": 437335,
+   "sha256": "eba25466ff283466c2b1628d9a84490543b2b46c190353fe05b26404c6d28541"
+  },
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/和服/参考图/views/left.png",
+   "bytes": 306952,
+   "sha256": "465f2ce77679e715bfb804c26372bae008ef8d0c9dd448cd9a16951feebeafbe"
+  },
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/和服/参考图/views/三视图.png",
+   "bytes": 1975059,
+   "sha256": "cca39021eb13001f261b4e0e628615c2d40b466c815544d5bb968e42bce5fff3"
+  },
+  {
+   "stage": "L0-reference-art",
+   "path": "千恋万花-丛雨/和服/参考图/原始立绘/丛雨-和服-原始立绘.png",
+   "bytes": 661610,
+   "sha256": "7fd0b741fdca0b244d8427c6146feb56c390b57e79ce5ceec85c87b3ee7feccf"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/智能网格/丛雨-和服-动作带贴图/tripo_rgb_ca337127-7bd5-4a6a-82c2-891c5238eb5b.jpg",
+   "bytes": 1057137,
+   "sha256": "bb18aa22b32771812cf7eadd29ab2a094c23be535fb540f3e8a194b3f98dd9fd"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/智能网格/丛雨-和服-动作带贴图.fbx",
+   "bytes": 2344220,
+   "sha256": "7c56769957db2b0afeed08df9433e25ed2cef2a863b7fea9a98ad0a938e608a1"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/智能网格/丛雨-和服1.mtl",
+   "bytes": 257,
+   "sha256": "2d44703a50cd16bdb75bf631ee86176e2884073921a30ec81641998dc02ab6fe"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/智能网格/丛雨-和服1.obj",
+   "bytes": 3445355,
+   "sha256": "0d8699725aa5e48cc8cf603b74abf7699bf2df056361c1219c199331116347f3"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/智能网格/丛雨-和服2.mtl",
+   "bytes": 263,
+   "sha256": "40d5cbc8ad4afc3b7b9ab7eaf054a129bb2e693ee1d3206ee5e7b3a91ed32228"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/智能网格/丛雨-和服2.obj",
+   "bytes": 3304936,
+   "sha256": "8934050fedf7f22415fa61d9663a603fe8d338867fdeda3b1cd202e80353052f"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/智能网格/丛雨-和服3.mtl",
+   "bytes": 263,
+   "sha256": "1b7be59dcec3f5950d79ab95ee9feb32b03932dd22be575d8c1664732a05666b"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/智能网格/丛雨-和服3.obj",
+   "bytes": 3515154,
+   "sha256": "fe170593bc5c748862c46a25f6bd056ac33cb029756decf5894f10c82795267d"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/智能网格/丛雨-和服4.mtl",
+   "bytes": 257,
+   "sha256": "56869be1384b73d39f4efd278e7017b369b6900f9e1c7f912c50b5f2f5a519f1"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/智能网格/丛雨-和服4.obj",
+   "bytes": 3513101,
+   "sha256": "f956ef9eee83322d63b7cd64819ea05cca7584420672c3f5bf5c9bbc81078386"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/贴图生成（2Kpbr）/丛雨-和服3-v1.mtl",
+   "bytes": 734,
+   "sha256": "4cb5875fcd70e42a5ee1a2f1329cb9bbce247c462d3b4ca10673647b7bf3247e"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/贴图生成（2Kpbr）/丛雨-和服3-v1.obj",
+   "bytes": 10516174,
+   "sha256": "4982a0542dea511a05cde46d4027bdc197a0414ef011d6e78ee343b5bf637b65"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/贴图生成（2Kpbr）/丛雨-和服3-v1_丛雨-和服3_basecolor.jpg",
+   "bytes": 1057137,
+   "sha256": "bb18aa22b32771812cf7eadd29ab2a094c23be535fb540f3e8a194b3f98dd9fd"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/贴图生成（2Kpbr）/丛雨-和服3-v1_丛雨-和服3_metallic.jpg",
+   "bytes": 517115,
+   "sha256": "ca4d9db9521d1d493934be6b2e18aa1371975e3ba30131fc30867434ba05f9af"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/贴图生成（2Kpbr）/丛雨-和服3-v1_丛雨-和服3_normal.jpg",
+   "bytes": 327450,
+   "sha256": "0323f77175f0a15810c5c2ca4bcb9261f0bc5a9b850198dadd328fee8e425bce"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/贴图生成（2Kpbr）/丛雨-和服3-v1_丛雨-和服3_roughness.jpg",
+   "bytes": 535324,
+   "sha256": "9984fb4e35f0524a07f9b56692221e5d8fb4bc075423f3f20d7242f32c2c1c50"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（混元3d-3.1）/原始/texture_pbr_20250901.png",
+   "bytes": 16299457,
+   "sha256": "751f9da6daa0950c0548f413566207f740d7c6529d4f32092e43a20172b66ebb"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（混元3d-3.1）/原始/texture_pbr_20250901_metallic.png",
+   "bytes": 2772979,
+   "sha256": "7eaba427646645fc2bfa8f3b4573efe01c2668f6a040550719e0c82a5bca59d1"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（混元3d-3.1）/原始/texture_pbr_20250901_normal.png",
+   "bytes": 5039741,
+   "sha256": "ea875cd05b6acdf7c0d134dff3c65f08794fa06ee7558f299d271a5d74b0c4f7"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（混元3d-3.1）/原始/texture_pbr_20250901_roughness.png",
+   "bytes": 3071309,
+   "sha256": "7c94ec2f4d32e157fab2c7dc807a5c178dcdb421d184cf7d3df1f9373174e172"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（混元3d-3.1）/原始/丛雨-和服-混元v1.glb",
+   "bytes": 31567268,
+   "sha256": "e6fa9d5a4aa828cb8bff5ba8551687763a8670aa61f20a7ac140a0679a28a6f3"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（混元3d-3.1）/原始/丛雨-和服-混元v1.mtl",
+   "bytes": 245,
+   "sha256": "9850ae5248d6dbf106daf4d0ba88a74ecfab339015525940460521a52d6c17f9"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（混元3d-3.1）/原始/丛雨-和服-混元v1.obj",
+   "bytes": 4005164,
+   "sha256": "d06de98146b7fa62bd388defee8702a76376639ff3dc2cbdd7178887161ee686"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/和服/生成源（混元3d-3.1）/原始/丛雨-和服-混元v1_预览.png",
+   "bytes": 74549,
+   "sha256": "41b453f1664981be5da56dcdbcff7baf1209385c380562ae3173d048d35ca2d1"
+  }
+ ]
+}

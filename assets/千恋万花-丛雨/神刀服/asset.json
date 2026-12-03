@@ -1,0 +1,148 @@
+{
+ "id": "千恋万花-丛雨/神刀服",
+ "asset": "千恋万花-丛雨",
+ "outfit": "神刀服",
+ "scope": "freeze",
+ "frozen_at": "2026-12-03",
+ "note": "只冻结不变量（立绘/views/生成源）。绑定成品是派生件，会随绑定方案重出且体积增长，不进冻结层。",
+ "release": {
+  "tag": "congyu-shendaofu-2026-12-03",
+  "file": "congyu-shendaofu-freeze-2026-12-03.zip",
+  "bytes": 17824675,
+  "sha256": "4fa36239902b6594a28f68361af748ec429a3a1fd60c75fb03242ee719ee9886"
+ },
+ "stages": {
+  "L0-reference-art": {
+   "count": 1,
+   "bytes": 1801375
+  },
+  "L1-reference-views": {
+   "count": 5,
+   "bytes": 6458611
+  },
+  "L2-raw-mesh": {
+   "count": 9,
+   "bytes": 12782636
+  },
+  "L3-uv": {
+   "count": 4,
+   "bytes": 4186794
+  }
+ },
+ "files": [
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/神刀服/参考图/views/t姿标准版.png",
+   "bytes": 2472216,
+   "sha256": "53c7b7ff3e58c22d348e5119438e41f6d193e7b2798a7297efe1a38c1f6ca773"
+  },
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/神刀服/参考图/views/三视图.png",
+   "bytes": 2185798,
+   "sha256": "e2a76fa296b2c466f40eddade6dfb17189c4e9eb0e1705b61930a982bf492f0f"
+  },
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/神刀服/参考图/views/侧.png",
+   "bytes": 405286,
+   "sha256": "d790b006c53306f95a8a864a14723753358e49d5cdef186e195701e778d17818"
+  },
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/神刀服/参考图/views/前.png",
+   "bytes": 729343,
+   "sha256": "608148fafb1649dd9f7215e23dc6ee6d5ccab8333979c1bf7df40ac9e733bbda"
+  },
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/神刀服/参考图/views/背.png",
+   "bytes": 665968,
+   "sha256": "8f929764bd451fe883ab1ec2a0212cea27de759db9984378362f6be748f712e9"
+  },
+  {
+   "stage": "L0-reference-art",
+   "path": "千恋万花-丛雨/神刀服/参考图/原始立绘/congyu.png",
+   "bytes": 1801375,
+   "sha256": "f1c4759e1080993ad578c970f2eb9959d25f104898583fc38da13eec431ca440"
+  },
+  {
+   "stage": "L3-uv",
+   "path": "千恋万花-丛雨/神刀服/生成源（tripo3d-p2）/智能UV/uv-layout (1).png",
+   "bytes": 1061754,
+   "sha256": "2a7bc57b8408054497f67f7123857c2d16a53e1acfd52f8656e8a00e2e0570a7"
+  },
+  {
+   "stage": "L3-uv",
+   "path": "千恋万花-丛雨/神刀服/生成源（tripo3d-p2）/智能UV/uv-layout (2).png",
+   "bytes": 1030010,
+   "sha256": "c977487a10ca7e9fb2b1d69a0e873502a4c4c8555d2c54d7b8a6be9eca2d8f1a"
+  },
+  {
+   "stage": "L3-uv",
+   "path": "千恋万花-丛雨/神刀服/生成源（tripo3d-p2）/智能UV/uv-layout (3).png",
+   "bytes": 1051753,
+   "sha256": "2f46d52a86e830d2690ffd23e11f6b8471e1feb54df6a08e61d577936faab236"
+  },
+  {
+   "stage": "L3-uv",
+   "path": "千恋万花-丛雨/神刀服/生成源（tripo3d-p2）/智能UV/uv-layout.png",
+   "bytes": 1043277,
+   "sha256": "1b1f393b51f25abc7fe48c75f418ecc0219a1e84c71ef5c598a16b9f6263b291"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/神刀服/生成源（tripo3d-p2）/智能网格/丛雨-神刀服-v1.obj",
+   "bytes": 1413864,
+   "sha256": "3bb9a59a3d58488f6b7995d43dcd55b04551a334b3e87e8bd4f9db7ef89f15ed"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/神刀服/生成源（tripo3d-p2）/智能网格/丛雨-神刀服-v2.obj",
+   "bytes": 1494937,
+   "sha256": "44b690fd08021dedcc1d10084eafee013c28942403f6718135d8eed2a23c6153"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/神刀服/生成源（tripo3d-p2）/智能网格/丛雨-神刀服-v3.obj",
+   "bytes": 1464789,
+   "sha256": "210561248b70642fcda8fe017332fcbe19d1558de5986b7ea7bfcc020d456797"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/神刀服/生成源（tripo3d-p2）/智能网格/丛雨-神刀服-v4.mtl",
+   "bytes": 641,
+   "sha256": "3bd3a20a173189bc7ef07faa94c7d6131a19720dab7bc2f49702db90d20daea8"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/神刀服/生成源（tripo3d-p2）/智能网格/丛雨-神刀服-v4.obj",
+   "bytes": 5563104,
+   "sha256": "35193c8492245de349a7771976572d5c47c847507e2ec0e32121687287381769"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/神刀服/生成源（tripo3d-p2）/智能网格/丛雨-神刀服-v4_basecolor.jpg",
+   "bytes": 995885,
+   "sha256": "00a495e8225bd0fec426aceb383c88fb3cfd38df629345b35ad6881b51153576"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/神刀服/生成源（tripo3d-p2）/智能网格/丛雨-神刀服-v4_metallic.jpg",
+   "bytes": 697435,
+   "sha256": "ec4c52c9d52e8e49907b63bb92b158a953fbbd5c01b4b79e7d30584871aa37a1"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/神刀服/生成源（tripo3d-p2）/智能网格/丛雨-神刀服-v4_normal.jpg",
+   "bytes": 353084,
+   "sha256": "985f128a026bc6271d8cdd9e19e59b38b85919b2973d62d10ad789af2962a8db"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/神刀服/生成源（tripo3d-p2）/智能网格/丛雨-神刀服-v4_roughness.jpg",
+   "bytes": 798897,
+   "sha256": "d6dbdb4399ee3b79a8deb6a04819ebbf4111027692e9fbd3831aebdbb8f16ce5"
+  }
+ ]
+}
