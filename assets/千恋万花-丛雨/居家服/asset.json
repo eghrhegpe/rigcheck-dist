@@ -1,0 +1,142 @@
+{
+ "id": "千恋万花-丛雨/居家服",
+ "asset": "千恋万花-丛雨",
+ "outfit": "居家服",
+ "scope": "freeze",
+ "frozen_at": "2026-12-03",
+ "note": "只冻结不变量（立绘/views/生成源）。绑定成品是派生件，会随绑定方案重出且体积增长，不进冻结层。",
+ "release": {
+  "tag": "congyu-jujiafu-2026-12-03",
+  "file": "congyu-jujiafu-freeze-2026-12-03.zip",
+  "bytes": 16338870,
+  "sha256": "581043731fad92d017bc73e68939a9d9ef1530a0f47c90508083d01c6925f27a"
+ },
+ "stages": {
+  "L0-reference-art": {
+   "count": 1,
+   "bytes": 754934
+  },
+  "L1-reference-views": {
+   "count": 4,
+   "bytes": 3207242
+  },
+  "L2-raw-mesh": {
+   "count": 9,
+   "bytes": 15534183
+  },
+  "L3-uv": {
+   "count": 4,
+   "bytes": 4096120
+  }
+ },
+ "files": [
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/居家服/参考图/views/t姿标准版.png",
+   "bytes": 1491698,
+   "sha256": "94be0d19bf0fd851d11ff7c7102bfcfdddba0541ee3627ac286d5e2ede79d858"
+  },
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/居家服/参考图/views/侧.png",
+   "bytes": 319984,
+   "sha256": "38d8d1c0c38fd2d69c84c1334034cff2a5766c7a4c41194e5280c87568af13b3"
+  },
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/居家服/参考图/views/前.png",
+   "bytes": 744789,
+   "sha256": "955959201eb51a6b4c9725465b9d0b75c4946b1bc0f9fbbe3f25e06118d7dc12"
+  },
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/居家服/参考图/views/背.png",
+   "bytes": 650771,
+   "sha256": "06540b8af673147641810f134e335d81a3eb465c977f82b442c92e74985a08d7"
+  },
+  {
+   "stage": "L0-reference-art",
+   "path": "千恋万花-丛雨/居家服/参考图/原始立绘/丛雨-居家服-原始立绘.png",
+   "bytes": 754934,
+   "sha256": "98560493a8304d4619c85ab78ad38602b2f646c970d8515c5ede19637b788c48"
+  },
+  {
+   "stage": "L3-uv",
+   "path": "千恋万花-丛雨/居家服/生成源（tripo3d-p2）/智能UV/uv-layout (1).png",
+   "bytes": 1018277,
+   "sha256": "f0d073c8b8940693b0d70112a8bf50d347f18051aad1f4dd8741307dc5447efb"
+  },
+  {
+   "stage": "L3-uv",
+   "path": "千恋万花-丛雨/居家服/生成源（tripo3d-p2）/智能UV/uv-layout (2).png",
+   "bytes": 1036800,
+   "sha256": "b316498027c31f4bd6911988ef7db1eda3f010e5b2aff35c949715c17102fece"
+  },
+  {
+   "stage": "L3-uv",
+   "path": "千恋万花-丛雨/居家服/生成源（tripo3d-p2）/智能UV/uv-layout (3).png",
+   "bytes": 1031270,
+   "sha256": "2e5ed5a732b41a9670f47e6a6398efa12ac9fd7af28a60300b9c5aee6c7fedbd"
+  },
+  {
+   "stage": "L3-uv",
+   "path": "千恋万花-丛雨/居家服/生成源（tripo3d-p2）/智能UV/uv-layout.png",
+   "bytes": 1009773,
+   "sha256": "db1bcef34ee6ac15423365db34800ebb3ba2a832f95f7a55cbcf0bb6622e730b"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/居家服/生成源（tripo3d-p2）/智能网格/丛雨-居家服-v1.obj",
+   "bytes": 1430064,
+   "sha256": "29fbd2551e03c4fff51fc66765c02c96ecb5e875b6146228ed72a3e56e28cde1"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/居家服/生成源（tripo3d-p2）/智能网格/丛雨-居家服-v2.obj",
+   "bytes": 1469513,
+   "sha256": "25feb52d9a02ba2e14593dd1917bb0cdb554029a87dfe111c8c72a7aebc6a0a7"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/居家服/生成源（tripo3d-p2）/智能网格/丛雨-居家服-v3.obj",
+   "bytes": 1428515,
+   "sha256": "e760b54048dc94dde4c175b7346f22dc61dc5d74dec6c343e62b0d7a03b0c82b"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/居家服/生成源（tripo3d-p2）/智能网格/丛雨-居家服-v4.mtl",
+   "bytes": 647,
+   "sha256": "67090ef90cdb57bc6044d9e8db1f8ad460029014f44430a59664007dee65c6fe"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/居家服/生成源（tripo3d-p2）/智能网格/丛雨-居家服-v4.obj",
+   "bytes": 5320420,
+   "sha256": "7d8193f6d0e450903d6b12dc6d119d7efc2c6ec84fd71ff80dd6b434c39d24b2"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/居家服/生成源（tripo3d-p2）/智能网格/丛雨-居家服-v4_basecolor.jpg",
+   "bytes": 2190116,
+   "sha256": "faffcd267a37856ea8e66ad681910fde4439d475bf24e8c1d0b52d93d6e30cc5"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/居家服/生成源（tripo3d-p2）/智能网格/丛雨-居家服-v4_metallic.jpg",
+   "bytes": 1463484,
+   "sha256": "bbf39119b4dd0e8f42f74db4fdb058846aaa6f0b8fd595827747f4495207530d"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/居家服/生成源（tripo3d-p2）/智能网格/丛雨-居家服-v4_normal.jpg",
+   "bytes": 858602,
+   "sha256": "052c20f5ab34b3f11f1019397a5114bdde60976bcf1fe4f3f8d85d19cf2818a6"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/居家服/生成源（tripo3d-p2）/智能网格/丛雨-居家服-v4_roughness.jpg",
+   "bytes": 1372822,
+   "sha256": "1f10ce156b5e352c797fe5d5b2806a180663ddd123e56906ef751b057d534043"
+  }
+ ]
+}

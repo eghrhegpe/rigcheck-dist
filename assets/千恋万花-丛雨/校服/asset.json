@@ -1,0 +1,160 @@
+{
+ "id": "千恋万花-丛雨/校服",
+ "asset": "千恋万花-丛雨",
+ "outfit": "校服",
+ "scope": "freeze",
+ "frozen_at": "2026-12-03",
+ "note": "只冻结不变量（立绘/views/智能网格/智能UV）。绑定成品是派生件，会随绑定方案重出且体积增长，不进冻结层。",
+ "release": {
+  "tag": "congyu-school-2026-12-03",
+  "file": "congyu-school-freeze-2026-12-03.zip",
+  "bytes": 22212744,
+  "sha256": "8953f70fb0d08890398c1f911c3f5eb1d9536a394b87d1a6d38c5fc6bbb7ad13"
+ },
+ "stages": {
+  "L0-reference-art": {
+   "count": 1,
+   "bytes": 714036
+  },
+  "L1-reference-views": {
+   "count": 5,
+   "bytes": 5505100
+  },
+  "L2-raw-mesh": {
+   "count": 9,
+   "bytes": 17779752
+  },
+  "L3-uv": {
+   "count": 6,
+   "bytes": 9698334
+  }
+ },
+ "files": [
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/校服/参考图/views/back.png",
+   "bytes": 572263,
+   "sha256": "f77f0ca5fa82fe2f92d6547f4288bed428ba6288ab121346e45b6437882fa795"
+  },
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/校服/参考图/views/front.png",
+   "bytes": 625934,
+   "sha256": "76683a3615b1daa8f75fcfbf1e23028976d7f6e57caeb634475e54b33ab5f876"
+  },
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/校服/参考图/views/left.png",
+   "bytes": 448287,
+   "sha256": "e23789d55f25634b9885078d25b2910a501fb3054067f8a2a15c3587b3179ee0"
+  },
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/校服/参考图/views/t姿标准版.png",
+   "bytes": 2067334,
+   "sha256": "7b253bf6f9ac509ef96a1beb20ee497cf9999266fcbb13f287521f5e43f6ff97"
+  },
+  {
+   "stage": "L1-reference-views",
+   "path": "千恋万花-丛雨/校服/参考图/views/三视图.png",
+   "bytes": 1791282,
+   "sha256": "99e35cab7461574db2fcc16c90616a1ea419dc86a48b23611fdcd06d22c5c8b9"
+  },
+  {
+   "stage": "L0-reference-art",
+   "path": "千恋万花-丛雨/校服/参考图/原始立绘/丛雨-校服-原始立绘.png",
+   "bytes": 714036,
+   "sha256": "d2c187cf89157463183c424cec4d7dcb20bbacbe1ea6f8f71d49c34faae48957"
+  },
+  {
+   "stage": "L3-uv",
+   "path": "千恋万花-丛雨/校服/生成源（tripo3d-p2）/智能UV/uv-layout (1).png",
+   "bytes": 1036894,
+   "sha256": "6b4618bf7992b1add440addab8b74648f4b4b8a73fa38ef2f818c3b7c015111c"
+  },
+  {
+   "stage": "L3-uv",
+   "path": "千恋万花-丛雨/校服/生成源（tripo3d-p2）/智能UV/uv-layout (2).png",
+   "bytes": 1042901,
+   "sha256": "05da7d9693fd4a8d1203b49b971f328e0677b83789cb33fe1bdc37bfae916f52"
+  },
+  {
+   "stage": "L3-uv",
+   "path": "千恋万花-丛雨/校服/生成源（tripo3d-p2）/智能UV/uv-layout (3).png",
+   "bytes": 1034523,
+   "sha256": "daed117b4d838322def88edbf01c21b6c3e6724e8f872d7b907db81f0295657b"
+  },
+  {
+   "stage": "L3-uv",
+   "path": "千恋万花-丛雨/校服/生成源（tripo3d-p2）/智能UV/uv-layout.png",
+   "bytes": 1038886,
+   "sha256": "0c9a793011482ab1c52740ced2e22957961c7a00ae4552a63241d922a135b7da"
+  },
+  {
+   "stage": "L3-uv",
+   "path": "千恋万花-丛雨/校服/生成源（tripo3d-p2）/智能UV/丛雨-校服-v4.mtl",
+   "bytes": 353,
+   "sha256": "3488c3bc7a905825657521dc92c3e026119d1cc4a28c1cbb2d5eb638860b2ae5"
+  },
+  {
+   "stage": "L3-uv",
+   "path": "千恋万花-丛雨/校服/生成源（tripo3d-p2）/智能UV/丛雨-校服-v4.obj",
+   "bytes": 5544777,
+   "sha256": "8400c3e7381cdba97de2d35c59770c275ea030a1a52c74f66d947cfe2fa8fd99"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/校服/生成源（tripo3d-p2）/智能网格/丛雨-校服-v1.obj",
+   "bytes": 1420064,
+   "sha256": "3d23605eed4d4dea3f747b8feca0efe272e2a540282e57593d454be119dac850"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/校服/生成源（tripo3d-p2）/智能网格/丛雨-校服-v2.obj",
+   "bytes": 1369031,
+   "sha256": "7fdce650453e26c713024b645cd7204e314fcec44d8f765320236d0724f9fd0e"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/校服/生成源（tripo3d-p2）/智能网格/丛雨-校服-v3.obj",
+   "bytes": 1418241,
+   "sha256": "78eafb3b52c4f0b85dc635072379a8a2d38af0d501487ad68ad4835e3bea6019"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/校服/生成源（tripo3d-p2）/智能网格/丛雨-校服-v4.mtl",
+   "bytes": 620,
+   "sha256": "6844de805f423cbd1c5fdccb241e2e9fb1782f39306a6754b6c6be055eeb4668"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/校服/生成源（tripo3d-p2）/智能网格/丛雨-校服-v4.obj",
+   "bytes": 5544779,
+   "sha256": "f84f6414b6b5ff9da99d5f710de8af31c414c1389ebf073462d59005b95a8d4a"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/校服/生成源（tripo3d-p2）/智能网格/丛雨-校服-v4_basecolor.jpg",
+   "bytes": 2862743,
+   "sha256": "41e97bb8fbecaebbc1c56612a57ad07150e417dae4f79af4e49ef88b2790a7d0"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/校服/生成源（tripo3d-p2）/智能网格/丛雨-校服-v4_metallic.jpg",
+   "bytes": 1937581,
+   "sha256": "723f9aaf7eeafd76db61a5267762981a19f77aaecbaa95f3c3df53bbb697e2c4"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/校服/生成源（tripo3d-p2）/智能网格/丛雨-校服-v4_normal.jpg",
+   "bytes": 1220478,
+   "sha256": "ad00fc2ec900b86e61dede49338527d1acea398d9d5a846bb6802772e3c9d076"
+  },
+  {
+   "stage": "L2-raw-mesh",
+   "path": "千恋万花-丛雨/校服/生成源（tripo3d-p2）/智能网格/丛雨-校服-v4_roughness.jpg",
+   "bytes": 2006215,
+   "sha256": "515e1672f5eb8a5af0b74947947a333621d45293e4630e77a946430b06cc8daa"
+  }
+ ]
+}
