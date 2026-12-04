@@ -1,7 +1,9 @@
 in/
-# 成品字节不进库：清单（asset.json/freeze.json）进 git，字节挂 Release（docs/1009）
-# 取件：python fetch.py --asset X（GitHub Release）；装箱：python pack_stage.py --mode deliver --upload
+# 12-04 拍板：入库绑定工程 .blend（云端开发的工程文件源，单件 2–11MB 远低于 GitHub 100MB 限）。
+# glb/obj/fbx 等是 blend 的派生产物（blend→导出→glb），不入库防双源分歧：
+# 需要时从 blend 重建，或按需挂 Release（pack_stage.py / fetch.py 保留为发布通道）。
+# 石山类大字节仍在 rigcheck-binding，本仓不含。
 *.glb
-*.blend
+*.obj
 *.fbx
 *.zip
