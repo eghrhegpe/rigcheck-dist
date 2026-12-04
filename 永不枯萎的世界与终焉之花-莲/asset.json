@@ -1,0 +1,352 @@
+{
+ "asset": "ch_lian",
+ "kind": "character",
+ "source": "",
+ "generated": "2026-12-02T17:25:24+08:00",
+ "files": {
+  "blend": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
+  "glb": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.glb",
+  "blend_mb": 11.4,
+  "glb_mb": 6.7,
+  "sha_src": "stamped",
+  "primary_outfit": "常服",
+  "stage": "S4",
+  "vrm": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_vrm.glb",
+  "vrm_mb": 6.7,
+  "blend_sha": "41a8d2a4774873b2c67d9643f84412632fc0942302a16bea041f359e327b88e1",
+  "glb_sha": "0a62e9c059514884a66716bebb8e7170f67908204d83e9c994412f7b9e3ccdfc",
+  "vrm_sha": "0d5bba9b300d5453174c7afa32fe87a4b010e0665ff16c70fcf6e2559383baf7",
+  "sha_stamped": "2026-12-02T19:44:19+08:00",
+  "archived": {
+   "永不枯萎的世界与终焉之花-莲/常服/参考图/原始立绘/": "永不枯萎的世界与终焉之花-莲/常服/参考图/权威源立绘/",
+   "永不枯萎的世界与终焉之花-莲/常服/参考图/views/": "永不枯萎的世界与终焉之花-莲/常服/参考图/三视图输入源/",
+   "永不枯萎的世界与终焉之花-莲/常服/参考图/三视图输入源/莲-水手服-T姿三视图.png": "永不枯萎的世界与终焉之花-莲/常服/参考图/整件三视图/莲-水手服-T姿三视图.png",
+   "永不枯萎的世界与终焉之花-莲/常服/参考图/三视图输入源/莲-水手服_T姿势_back.png": "永不枯萎的世界与终焉之花-莲/常服/参考图/三视图输入源/back.png",
+   "永不枯萎的世界与终焉之花-莲/常服/参考图/三视图输入源/莲-水手服_T姿势_front.png": "永不枯萎的世界与终焉之花-莲/常服/参考图/三视图输入源/front.png",
+   "永不枯萎的世界与终焉之花-莲/常服/参考图/三视图输入源/莲-水手服_T姿势_side.png": "永不枯萎的世界与终焉之花-莲/常服/参考图/三视图输入源/left.png",
+   "永不枯萎的世界与终焉之花-莲/常服/参考图/三视图输入源/莲-水手服_T姿势_全身.png": "永不枯萎的世界与终焉之花-莲/常服/参考图/三视图输入源/tpose.png",
+   "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_animated.glb": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.glb",
+   "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_animated.blend": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
+   "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_vrm.glb": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_vrm.glb"
+  },
+  "stage_gen": "G4"
+ },
+ "bind": "-",
+ "known_limits": [
+  "图集版(lian_tri_atlas, 2026-12-02 重生成): 几何/骨架/权重与 v1 逐毫一致(438姿态/peak 268.47mm/over_total 13037); 5动作全带(fear 23.86/agree 22.60/angry 24.76/idle 7.60/walk 46.87mm); 单材质单图集(draw call 103→1)",
+  "DEF-spine 系 ±45° 最坏 268mm/超线边 823 —— 全家族脊柱几何极限(docs/300)",
+  "2,377 顶点离骨>5cm 刚性吸附(包头壳头发/头饰, 岛骨链 v2 试验已证伪回退, docs/117 附)",
+  "arm_raise 80-99mm/leg_raise 63-70mm; 肘/膝/握拳 5-13mm 优秀",
+  "UV 岛 6,549 (>200, 禁采样型取色/反投, 602 闸门照卡); 顶点 54,577=glTF 拆共位(按 UV 缝拆分), 真实坐标 39,942, 面 48,248",
+  "糊点原样: 头部 texel 密度 ~378-478px/m 全资产最糊(docs/116/117); 像素预算未变, 糊点不是形变缺陷, 不进形变 known_limits",
+  "VRM 交付件（files.vrm）= humanoid-only VRM1.0（52骨映射/15必需全覆盖，docs/728）；探针与图集指针件逐毫一致（docs/731 §四）；贴图型表情三条通道判负（碎壳脸/单材质无表情格），回生成端（docs/731）"
+ ],
+ "refs": {
+  "character_art": "常服/参考图/权威源立绘/莲-水手服.png",
+  "outfits": {
+   "常服": {
+    "views": {
+     "back": "常服/参考图/三视图输入源/back.png",
+     "front": "常服/参考图/三视图输入源/front.png",
+     "left": "常服/参考图/三视图输入源/left.png",
+     "tpose": "常服/参考图/三视图输入源/tpose.png"
+    }
+   }
+  }
+ },
+ "geometry": {
+  "vertices": 54577,
+  "triangles": 48248,
+  "materials": 1,
+  "images": 1,
+  "height_m": 0.9995,
+  "up_extent": [
+   0.8052,
+   0.9995,
+   0.3638
+  ]
+ },
+ "rig": {
+  "skins": 1,
+  "joints": 73,
+  "max_influences": 4,
+  "weight_sum_range": [
+   1.0,
+   1.0
+  ],
+  "unweighted_vertices": 0,
+  "animations": [
+   "afraid_retarget",
+   "agree_retarget",
+   "angry_01_retarget",
+   "idle",
+   "walk_cycle"
+  ],
+  "morph_targets": 0
+ },
+ "checks": {
+  "glb_gate": {
+   "verdict": "PASS",
+   "findings": []
+  },
+  "deform_probe": {
+   "armature": "Lian_Rig",
+   "poses_run": 438,
+   "failed_poses": 141,
+   "over_total": 13037,
+   "over_poses_listed": 438,
+   "peak_mm": 268.47,
+   "peak_bone": "DEF-spine",
+   "peak_axis": "Z",
+   "peak_deg": -45.0,
+   "peak_gt_edge": 823,
+   "src_report": "lian_atlas_deform.json",
+   "probe_generated": "2026-12-02T17:23:29+08:00",
+   "poses_blocked": 0,
+   "blocked_bones": [],
+   "gate_mm": 9.0,
+   "height_m": 0.9995,
+   "worst": [
+    {
+     "bone": "DEF-spine",
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 268.47,
+     "p99_mm": 7.65,
+     "gt_edge": 823,
+     "gt_2x": 333
+    },
+    {
+     "bone": "DEF-spine",
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 257.45,
+     "p99_mm": 7.77,
+     "gt_edge": 794,
+     "gt_2x": 303
+    },
+    {
+     "bone": "DEF-spine",
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 254.63,
+     "p99_mm": 7.21,
+     "gt_edge": 786,
+     "gt_2x": 360
+    },
+    {
+     "bone": "DEF-spine",
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 263.76,
+     "p99_mm": 7.45,
+     "gt_edge": 762,
+     "gt_2x": 339
+    },
+    {
+     "bone": "DEF-spine.001",
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 214.13,
+     "p99_mm": 4.91,
+     "gt_edge": 483,
+     "gt_2x": 229
+    }
+   ],
+   "bone_axis_outside": [
+    {
+     "bone": "DEF-breast.L",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 300.03
+    },
+    {
+     "bone": "DEF-toe.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 40.54
+    },
+    {
+     "bone": "DEF-toe.L",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 39.72
+    },
+    {
+     "bone": "DEF-thumb.03.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 22.37
+    },
+    {
+     "bone": "DEF-thumb.03.L",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 21.28
+    },
+    {
+     "bone": "DEF-f_middle.03.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 20.07
+    }
+   ],
+   "roll_flags": [
+    {
+     "bone": "DEF-toe.R",
+     "parent": "DEF-foot.R",
+     "z_angle_deg": 158.2
+    }
+   ]
+  },
+  "deform_pose": {
+   "named_pose_runs": 42,
+   "named_pose_failed": 30,
+   "named_pose_skipped": 1,
+   "named_pose_blocked": 0,
+   "worst": [
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-spine",
+      "DEF-spine.001",
+      "DEF-spine.002",
+      "DEF-spine.003",
+      "DEF-spine.004",
+      "DEF-spine.005",
+      "DEF-spine.006"
+     ],
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 376.36,
+     "p99_mm": 17.5,
+     "gt_edge": 2707,
+     "gt_2x": 884
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-spine",
+      "DEF-spine.001",
+      "DEF-spine.002",
+      "DEF-spine.003",
+      "DEF-spine.004",
+      "DEF-spine.005",
+      "DEF-spine.006"
+     ],
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 318.26,
+     "p99_mm": 16.56,
+     "gt_edge": 2619,
+     "gt_2x": 798
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-spine",
+      "DEF-spine.001",
+      "DEF-spine.002",
+      "DEF-spine.003",
+      "DEF-spine.004",
+      "DEF-spine.005",
+      "DEF-spine.006"
+     ],
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 538.28,
+     "p99_mm": 16.56,
+     "gt_edge": 2615,
+     "gt_2x": 840
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-spine",
+      "DEF-spine.001",
+      "DEF-spine.002",
+      "DEF-spine.003",
+      "DEF-spine.004",
+      "DEF-spine.005",
+      "DEF-spine.006"
+     ],
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 399.35,
+     "p99_mm": 16.49,
+     "gt_edge": 2319,
+     "gt_2x": 820
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-spine",
+      "DEF-spine.001",
+      "DEF-spine.002",
+      "DEF-spine.003",
+      "DEF-spine.004",
+      "DEF-spine.005",
+      "DEF-spine.006"
+     ],
+     "axis": "Y",
+     "deg": 45.0,
+     "max_mm": 136.94,
+     "p99_mm": 6.96,
+     "gt_edge": 606,
+     "gt_2x": 356
+    }
+   ]
+  },
+  "anim_probe": {
+   "armature": "Lian_Rig",
+   "gate_mm": 9.0,
+   "frames_sampled": 88,
+   "by_action": {
+    "afraid_retarget": {
+     "max_mm": 23.86,
+     "frames_sampled": 13,
+     "worst_frame": 44,
+     "frames": 13,
+     "edges_over_gate": 161,
+     "edges_total": 96293
+    },
+    "agree_retarget": {
+     "max_mm": 22.6,
+     "frames_sampled": 20,
+     "worst_frame": 68,
+     "frames": 20,
+     "edges_over_gate": 132,
+     "edges_total": 96293
+    },
+    "angry_01_retarget": {
+     "max_mm": 24.76,
+     "frames_sampled": 17,
+     "worst_frame": 64,
+     "frames": 17,
+     "edges_over_gate": 186,
+     "edges_total": 96293
+    },
+    "idle": {
+     "max_mm": 7.6,
+     "frames_sampled": 25,
+     "worst_frame": 28,
+     "frames": 25,
+     "edges_over_gate": 0,
+     "edges_total": 96293
+    },
+    "walk_cycle": {
+     "max_mm": 46.87,
+     "frames_sampled": 13,
+     "worst_frame": 12,
+     "frames": 13,
+     "edges_over_gate": 242,
+     "edges_total": 96293
+    }
+   }
+  }
+ },
+ "status": "PASS_WITH_LIMITS",
+ "reasons": [
+  "文件自带动作本身超线：walk_cycle 帧 12 达 47mm（gate 9.0mm）"
+ ]
+}
