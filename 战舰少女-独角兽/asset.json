@@ -1,322 +1,323 @@
 {
- "asset": "战舰少女-独角兽",
- "kind": "character",
- "source": "",
- "generated": "2026-12-03T18:27:57+08:00",
- "files": {
-  "blend": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.blend",
-  "glb": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.glb",
-  "blend_mb": 5.8,
-  "glb_mb": 5.4,
-  "sha_stamped": "2026-12-01T07:59:15+08:00",
-  "stage": "S4",
-  "archived": {
-   "战舰少女-独角兽/绑定工作区（tripo-p2.0）/unicorn_girl_animated.blend": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_girl_animated.blend",
-   "战舰少女-独角兽/绑定工作区（tripo-p2.0）/unicorn_girl_animated.glb": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_girl_animated.glb",
-   "战舰少女-独角兽/绑定工作区（tripo-p2.0）/unicorn_girl_rigged.blend": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_girl_rigged.blend",
-   "战舰少女-独角兽/绑定工作区（tripo-p2.0）/unicorn_girl_rigged.glb": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_girl_rigged.glb",
-   "战舰少女-独角兽/绑定工作区（tripo-p2.0）/unicorn_girl_rigged_v7.blend": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_girl_rigged_v7.blend",
-   "战舰少女-独角兽/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.blend": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.blend",
-   "战舰少女-独角兽/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.glb": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.glb",
-   "战舰少女-独角兽/参考图/": "战舰少女-独角兽/常服/参考图/",
-   "战舰少女-独角兽/生成源（tripo3d-p2）/": "战舰少女-独角兽/常服/生成源（tripo3d-p2）/",
-   "战舰少女-独角兽/生成源（混元3d-3.1）/": "战舰少女-独角兽/常服/生成源（混元3d-3.1）/",
-   "战舰少女-独角兽/生成源（混元3d-图生低模 - V3.0）/": "战舰少女-独角兽/常服/生成源（混元3d-图生低模 - V3.0）/",
-   "战舰少女-独角兽/绑定工作区（tripo-p2.0）/": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/",
-   "战舰少女-独角兽/常服/参考图/原始立绘/": "战舰少女-独角兽/常服/参考图/权威源立绘/",
-   "战舰少女-独角兽/常服/参考图/views/": "战舰少女-独角兽/常服/参考图/三视图输入源/",
-   "战舰少女-独角兽/常服/参考图/三视图输入源/独角兽_back.png": "战舰少女-独角兽/常服/参考图/三视图输入源/back.png",
-   "战舰少女-独角兽/常服/参考图/三视图输入源/独角兽_front.png": "战舰少女-独角兽/常服/参考图/三视图输入源/front.png",
-   "战舰少女-独角兽/常服/参考图/三视图输入源/独角兽_side.png": "战舰少女-独角兽/常服/参考图/三视图输入源/left.png"
+  "asset": "战舰少女-独角兽",
+  "kind": "character",
+  "source": "",
+  "generated": "2026-12-03T18:27:57+08:00",
+  "files": {
+    "blend": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.blend",
+    "glb": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.glb",
+    "blend_mb": 5.8,
+    "glb_mb": 5.4,
+    "sha_stamped": "2026-12-01T07:59:15+08:00",
+    "stage": "S4",
+    "archived": {
+      "战舰少女-独角兽/绑定工作区（tripo-p2.0）/unicorn_girl_animated.blend": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_girl_animated.blend",
+      "战舰少女-独角兽/绑定工作区（tripo-p2.0）/unicorn_girl_animated.glb": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_girl_animated.glb",
+      "战舰少女-独角兽/绑定工作区（tripo-p2.0）/unicorn_girl_rigged.blend": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_girl_rigged.blend",
+      "战舰少女-独角兽/绑定工作区（tripo-p2.0）/unicorn_girl_rigged.glb": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_girl_rigged.glb",
+      "战舰少女-独角兽/绑定工作区（tripo-p2.0）/unicorn_girl_rigged_v7.blend": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_girl_rigged_v7.blend",
+      "战舰少女-独角兽/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.blend": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.blend",
+      "战舰少女-独角兽/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.glb": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.glb",
+      "战舰少女-独角兽/参考图/": "战舰少女-独角兽/常服/参考图/",
+      "战舰少女-独角兽/生成源（tripo3d-p2）/": "战舰少女-独角兽/常服/生成源（tripo3d-p2）/",
+      "战舰少女-独角兽/生成源（混元3d-3.1）/": "战舰少女-独角兽/常服/生成源（混元3d-3.1）/",
+      "战舰少女-独角兽/生成源（混元3d-图生低模 - V3.0）/": "战舰少女-独角兽/常服/生成源（混元3d-图生低模 - V3.0）/",
+      "战舰少女-独角兽/绑定工作区（tripo-p2.0）/": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/",
+      "战舰少女-独角兽/常服/参考图/原始立绘/": "战舰少女-独角兽/常服/参考图/权威源立绘/",
+      "战舰少女-独角兽/常服/参考图/views/": "战舰少女-独角兽/常服/参考图/三视图输入源/",
+      "战舰少女-独角兽/常服/参考图/三视图输入源/独角兽_back.png": "战舰少女-独角兽/常服/参考图/三视图输入源/back.png",
+      "战舰少女-独角兽/常服/参考图/三视图输入源/独角兽_front.png": "战舰少女-独角兽/常服/参考图/三视图输入源/front.png",
+      "战舰少女-独角兽/常服/参考图/三视图输入源/独角兽_side.png": "战舰少女-独角兽/常服/参考图/三视图输入源/left.png",
+      "战舰少女-独角兽/生成源（tripo3d-h3.1）/": "战舰少女-独角兽/常服/生成源（tripo3d-h3.1）/"
+    },
+    "blend_sha": "46c9f983e8c6c306526398371cc365c58fa7032987990bac0de94487a5280d5e",
+    "glb_sha": "ad315657206aace4825661c585df2fedd50e8578c771e943dfb7903b4a0b7a4f",
+    "sha_src": "freeze",
+    "primary_outfit": "常服",
+    "deliverable_lost": "2026-12-04",
+    "stage_gen": "G4"
   },
-  "blend_sha": "46c9f983e8c6c306526398371cc365c58fa7032987990bac0de94487a5280d5e",
-  "glb_sha": "ad315657206aace4825661c585df2fedd50e8578c771e943dfb7903b4a0b7a4f",
-  "sha_src": "freeze",
-  "primary_outfit": "常服",
-  "deliverable_lost": "2026-12-04",
-  "stage_gen": "G4"
- },
- "bind": "ok",
- "known_limits": [
-  "Tripo重做线: 动作zip内藏45.8k FBX底模(自带UV+4K贴图+angry_01)一直被当纯动作包; ARP smart metarig+Rigify 73 deform; heat对332碎岛须逐岛heat再join(合体全局矩阵奇异全灭,单岛全过); torso_twist 189mm落家族区间; 重定向angry_01 22对全中 worst 35mm; 旧24骨线unicorn_girl_*降为存档",
-  "交付件字节丢失：战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.glb 与 .blend （2026-12-03 清仓丢失，全盘复核无存件，2026-12-04 记账；sha 为交付时冻结指纹，重出须回 S2 重跑 deliver）"
- ],
- "refs": {
-  "character_art": "常服/参考图/权威源立绘/L_NORMAL_127.png",
-  "outfits": {
-   "常服": {
-    "views": {
-     "back": "常服/参考图/三视图输入源/back.png",
-     "front": "常服/参考图/三视图输入源/front.png",
-     "left": "常服/参考图/三视图输入源/left.png"
+  "bind": "ok",
+  "known_limits": [
+    "Tripo重做线: 动作zip内藏45.8k FBX底模(自带UV+4K贴图+angry_01)一直被当纯动作包; ARP smart metarig+Rigify 73 deform; heat对332碎岛须逐岛heat再join(合体全局矩阵奇异全灭,单岛全过); torso_twist 189mm落家族区间; 重定向angry_01 22对全中 worst 35mm; 旧24骨线unicorn_girl_*降为存档",
+    "交付件字节丢失：战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.glb 与 .blend （2026-12-03 清仓丢失，全盘复核无存件，2026-12-04 记账；sha 为交付时冻结指纹，重出须回 S2 重跑 deliver）"
+  ],
+  "refs": {
+    "character_art": "常服/参考图/权威源立绘/L_NORMAL_127.png",
+    "outfits": {
+      "常服": {
+        "views": {
+          "back": "常服/参考图/三视图输入源/back.png",
+          "front": "常服/参考图/三视图输入源/front.png",
+          "left": "常服/参考图/三视图输入源/left.png"
+        }
+      }
     }
-   }
-  }
- },
- "geometry": {
-  "vertices": 33218,
-  "triangles": 45824,
-  "materials": 1,
-  "images": 1,
-  "height_m": 0.9995,
-  "up_extent": [
-   0.5342,
-   0.9995,
-   0.3042
+  },
+  "geometry": {
+    "vertices": 33218,
+    "triangles": 45824,
+    "materials": 1,
+    "images": 1,
+    "height_m": 0.9995,
+    "up_extent": [
+      0.5342,
+      0.9995,
+      0.3042
+    ]
+  },
+  "rig": {
+    "skins": 1,
+    "joints": 73,
+    "max_influences": 4,
+    "weight_sum_range": [
+      1.0,
+      1.0
+    ],
+    "unweighted_vertices": 0,
+    "animations": [
+      "afraid_retarget",
+      "agree_retarget",
+      "angry_01_retarget",
+      "idle",
+      "walk_cycle"
+    ],
+    "morph_targets": 0
+  },
+  "checks": {
+    "glb_gate": {
+      "verdict": "PASS",
+      "findings": [],
+      "tool_rev": 1,
+      "rule_deps": {
+        "rig_families": "2026-12-03b"
+      },
+      "src_sha256": "ad315657206aace4"
+    },
+    "deform_probe": {
+      "armature": "SU_Rig",
+      "poses_run": 438,
+      "failed_poses": 276,
+      "poses_blocked": 0,
+      "blocked_bones": [],
+      "gate_mm": 9.0,
+      "height_m": 0.9995,
+      "worst": [
+        {
+          "bone": "DEF-spine",
+          "axis": "X",
+          "deg": 45.0,
+          "max_mm": 93.81,
+          "p99_mm": 10.64,
+          "gt_edge": 988,
+          "gt_2x": 340
+        },
+        {
+          "bone": "DEF-spine",
+          "axis": "X",
+          "deg": -45.0,
+          "max_mm": 94.68,
+          "p99_mm": 10.83,
+          "gt_edge": 923,
+          "gt_2x": 398
+        },
+        {
+          "bone": "DEF-spine",
+          "axis": "Z",
+          "deg": -45.0,
+          "max_mm": 107.18,
+          "p99_mm": 10.02,
+          "gt_edge": 873,
+          "gt_2x": 371
+        },
+        {
+          "bone": "DEF-spine",
+          "axis": "Z",
+          "deg": 45.0,
+          "max_mm": 79.27,
+          "p99_mm": 9.68,
+          "gt_edge": 859,
+          "gt_2x": 351
+        },
+        {
+          "bone": "DEF-spine.001",
+          "axis": "X",
+          "deg": -45.0,
+          "max_mm": 68.01,
+          "p99_mm": 8.12,
+          "gt_edge": 724,
+          "gt_2x": 270
+        }
+      ],
+      "bone_axis_outside": [
+        {
+          "bone": "DEF-shoulder.L",
+          "outside": 5,
+          "stations": 5,
+          "max_dist_mm": 543.49
+        },
+        {
+          "bone": "DEF-shoulder.R",
+          "outside": 5,
+          "stations": 5,
+          "max_dist_mm": 527.46
+        },
+        {
+          "bone": "DEF-toe.L",
+          "outside": 5,
+          "stations": 5,
+          "max_dist_mm": 64.74
+        },
+        {
+          "bone": "DEF-f_index.03.L",
+          "outside": 5,
+          "stations": 5,
+          "max_dist_mm": 37.96
+        },
+        {
+          "bone": "DEF-f_middle.03.L",
+          "outside": 5,
+          "stations": 5,
+          "max_dist_mm": 37.47
+        },
+        {
+          "bone": "DEF-f_ring.03.L",
+          "outside": 5,
+          "stations": 5,
+          "max_dist_mm": 36.56
+        }
+      ],
+      "roll_flags": [],
+      "over_total": 19515,
+      "over_poses_listed": 438,
+      "over_src_probe": "unicorn_tripo_deform.json",
+      "over_src_generated": "2026-11-29T10:20:23+08:00",
+      "peak_mm": 107.18,
+      "peak_bone": "DEF-spine",
+      "peak_axis": "Z",
+      "peak_deg": -45.0,
+      "peak_gt_edge": 873
+    },
+    "deform_pose": {
+      "named_pose_runs": 42,
+      "named_pose_failed": 41,
+      "named_pose_skipped": 1,
+      "named_pose_blocked": 0,
+      "worst": [
+        {
+          "pose": "torso_twist",
+          "bones": [
+            "DEF-spine",
+            "DEF-spine.001",
+            "DEF-spine.002",
+            "DEF-spine.003",
+            "DEF-spine.004",
+            "DEF-spine.005",
+            "DEF-spine.006"
+          ],
+          "axis": "X",
+          "deg": 45.0,
+          "max_mm": 174.76,
+          "p99_mm": 17.38,
+          "gt_edge": 1749,
+          "gt_2x": 751
+        },
+        {
+          "pose": "torso_twist",
+          "bones": [
+            "DEF-spine",
+            "DEF-spine.001",
+            "DEF-spine.002",
+            "DEF-spine.003",
+            "DEF-spine.004",
+            "DEF-spine.005",
+            "DEF-spine.006"
+          ],
+          "axis": "Z",
+          "deg": -45.0,
+          "max_mm": 189.24,
+          "p99_mm": 16.18,
+          "gt_edge": 1550,
+          "gt_2x": 667
+        },
+        {
+          "pose": "torso_twist",
+          "bones": [
+            "DEF-spine",
+            "DEF-spine.001",
+            "DEF-spine.002",
+            "DEF-spine.003",
+            "DEF-spine.004",
+            "DEF-spine.005",
+            "DEF-spine.006"
+          ],
+          "axis": "Z",
+          "deg": 45.0,
+          "max_mm": 174.65,
+          "p99_mm": 14.71,
+          "gt_edge": 1476,
+          "gt_2x": 607
+        },
+        {
+          "pose": "torso_twist",
+          "bones": [
+            "DEF-spine",
+            "DEF-spine.001",
+            "DEF-spine.002",
+            "DEF-spine.003",
+            "DEF-spine.004",
+            "DEF-spine.005",
+            "DEF-spine.006"
+          ],
+          "axis": "X",
+          "deg": -45.0,
+          "max_mm": 189.33,
+          "p99_mm": 13.63,
+          "gt_edge": 1311,
+          "gt_2x": 561
+        },
+        {
+          "pose": "walk",
+          "bones": [
+            "DEF-thigh.L",
+            "DEF-thigh.L.001",
+            "DEF-thigh.R",
+            "DEF-thigh.R.001",
+            "DEF-upper_arm.L",
+            "DEF-upper_arm.L.001",
+            "DEF-upper_arm.R",
+            "DEF-upper_arm.R.001"
+          ],
+          "axis": "X",
+          "deg": 45.0,
+          "max_mm": 73.09,
+          "p99_mm": 10.12,
+          "gt_edge": 1052,
+          "gt_2x": 226
+        }
+      ]
+    },
+    "anim_probe": {
+      "armature": "SU_Rig",
+      "gate_mm": 9.0,
+      "frames_sampled": 44,
+      "by_action": {
+        "Armature|angry_01.001": {
+          "max_mm": 0.0,
+          "frames": 22,
+          "worst_frame": null
+        },
+        "Armature|angry_01.001_retarget": {
+          "max_mm": 34.97,
+          "frames": 22,
+          "worst_frame": 49
+        }
+      }
+    }
+  },
+  "status": "PASS_WITH_LIMITS",
+  "reasons": [
+    "文件自带动作本身超线：angry_01_retarget 帧 49 达 35mm（gate 9.0mm）",
+    "文件自带动作超线：沿用上次 anim_probe 读数（见 checks.anim_probe）"
   ]
- },
- "rig": {
-  "skins": 1,
-  "joints": 73,
-  "max_influences": 4,
-  "weight_sum_range": [
-   1.0,
-   1.0
-  ],
-  "unweighted_vertices": 0,
-  "animations": [
-   "afraid_retarget",
-   "agree_retarget",
-   "angry_01_retarget",
-   "idle",
-   "walk_cycle"
-  ],
-  "morph_targets": 0
- },
- "checks": {
-  "glb_gate": {
-   "verdict": "PASS",
-   "findings": [],
-   "tool_rev": 1,
-   "rule_deps": {
-    "rig_families": "2026-12-03b"
-   },
-   "src_sha256": "ad315657206aace4"
-  },
-  "deform_probe": {
-   "armature": "SU_Rig",
-   "poses_run": 438,
-   "failed_poses": 276,
-   "poses_blocked": 0,
-   "blocked_bones": [],
-   "gate_mm": 9.0,
-   "height_m": 0.9995,
-   "worst": [
-    {
-     "bone": "DEF-spine",
-     "axis": "X",
-     "deg": 45.0,
-     "max_mm": 93.81,
-     "p99_mm": 10.64,
-     "gt_edge": 988,
-     "gt_2x": 340
-    },
-    {
-     "bone": "DEF-spine",
-     "axis": "X",
-     "deg": -45.0,
-     "max_mm": 94.68,
-     "p99_mm": 10.83,
-     "gt_edge": 923,
-     "gt_2x": 398
-    },
-    {
-     "bone": "DEF-spine",
-     "axis": "Z",
-     "deg": -45.0,
-     "max_mm": 107.18,
-     "p99_mm": 10.02,
-     "gt_edge": 873,
-     "gt_2x": 371
-    },
-    {
-     "bone": "DEF-spine",
-     "axis": "Z",
-     "deg": 45.0,
-     "max_mm": 79.27,
-     "p99_mm": 9.68,
-     "gt_edge": 859,
-     "gt_2x": 351
-    },
-    {
-     "bone": "DEF-spine.001",
-     "axis": "X",
-     "deg": -45.0,
-     "max_mm": 68.01,
-     "p99_mm": 8.12,
-     "gt_edge": 724,
-     "gt_2x": 270
-    }
-   ],
-   "bone_axis_outside": [
-    {
-     "bone": "DEF-shoulder.L",
-     "outside": 5,
-     "stations": 5,
-     "max_dist_mm": 543.49
-    },
-    {
-     "bone": "DEF-shoulder.R",
-     "outside": 5,
-     "stations": 5,
-     "max_dist_mm": 527.46
-    },
-    {
-     "bone": "DEF-toe.L",
-     "outside": 5,
-     "stations": 5,
-     "max_dist_mm": 64.74
-    },
-    {
-     "bone": "DEF-f_index.03.L",
-     "outside": 5,
-     "stations": 5,
-     "max_dist_mm": 37.96
-    },
-    {
-     "bone": "DEF-f_middle.03.L",
-     "outside": 5,
-     "stations": 5,
-     "max_dist_mm": 37.47
-    },
-    {
-     "bone": "DEF-f_ring.03.L",
-     "outside": 5,
-     "stations": 5,
-     "max_dist_mm": 36.56
-    }
-   ],
-   "roll_flags": [],
-   "over_total": 19515,
-   "over_poses_listed": 438,
-   "over_src_probe": "unicorn_tripo_deform.json",
-   "over_src_generated": "2026-11-29T10:20:23+08:00",
-   "peak_mm": 107.18,
-   "peak_bone": "DEF-spine",
-   "peak_axis": "Z",
-   "peak_deg": -45.0,
-   "peak_gt_edge": 873
-  },
-  "deform_pose": {
-   "named_pose_runs": 42,
-   "named_pose_failed": 41,
-   "named_pose_skipped": 1,
-   "named_pose_blocked": 0,
-   "worst": [
-    {
-     "pose": "torso_twist",
-     "bones": [
-      "DEF-spine",
-      "DEF-spine.001",
-      "DEF-spine.002",
-      "DEF-spine.003",
-      "DEF-spine.004",
-      "DEF-spine.005",
-      "DEF-spine.006"
-     ],
-     "axis": "X",
-     "deg": 45.0,
-     "max_mm": 174.76,
-     "p99_mm": 17.38,
-     "gt_edge": 1749,
-     "gt_2x": 751
-    },
-    {
-     "pose": "torso_twist",
-     "bones": [
-      "DEF-spine",
-      "DEF-spine.001",
-      "DEF-spine.002",
-      "DEF-spine.003",
-      "DEF-spine.004",
-      "DEF-spine.005",
-      "DEF-spine.006"
-     ],
-     "axis": "Z",
-     "deg": -45.0,
-     "max_mm": 189.24,
-     "p99_mm": 16.18,
-     "gt_edge": 1550,
-     "gt_2x": 667
-    },
-    {
-     "pose": "torso_twist",
-     "bones": [
-      "DEF-spine",
-      "DEF-spine.001",
-      "DEF-spine.002",
-      "DEF-spine.003",
-      "DEF-spine.004",
-      "DEF-spine.005",
-      "DEF-spine.006"
-     ],
-     "axis": "Z",
-     "deg": 45.0,
-     "max_mm": 174.65,
-     "p99_mm": 14.71,
-     "gt_edge": 1476,
-     "gt_2x": 607
-    },
-    {
-     "pose": "torso_twist",
-     "bones": [
-      "DEF-spine",
-      "DEF-spine.001",
-      "DEF-spine.002",
-      "DEF-spine.003",
-      "DEF-spine.004",
-      "DEF-spine.005",
-      "DEF-spine.006"
-     ],
-     "axis": "X",
-     "deg": -45.0,
-     "max_mm": 189.33,
-     "p99_mm": 13.63,
-     "gt_edge": 1311,
-     "gt_2x": 561
-    },
-    {
-     "pose": "walk",
-     "bones": [
-      "DEF-thigh.L",
-      "DEF-thigh.L.001",
-      "DEF-thigh.R",
-      "DEF-thigh.R.001",
-      "DEF-upper_arm.L",
-      "DEF-upper_arm.L.001",
-      "DEF-upper_arm.R",
-      "DEF-upper_arm.R.001"
-     ],
-     "axis": "X",
-     "deg": 45.0,
-     "max_mm": 73.09,
-     "p99_mm": 10.12,
-     "gt_edge": 1052,
-     "gt_2x": 226
-    }
-   ]
-  },
-  "anim_probe": {
-   "armature": "SU_Rig",
-   "gate_mm": 9.0,
-   "frames_sampled": 44,
-   "by_action": {
-    "Armature|angry_01.001": {
-     "max_mm": 0.0,
-     "frames": 22,
-     "worst_frame": null
-    },
-    "Armature|angry_01.001_retarget": {
-     "max_mm": 34.97,
-     "frames": 22,
-     "worst_frame": 49
-    }
-   }
-  }
- },
- "status": "PASS_WITH_LIMITS",
- "reasons": [
-  "文件自带动作本身超线：angry_01_retarget 帧 49 达 35mm（gate 9.0mm）",
-  "文件自带动作超线：沿用上次 anim_probe 读数（见 checks.anim_probe）"
- ]
 }
