@@ -1,7 +1,7 @@
 # rigcheck-dist
 
 3D 角色资产的**成品区**（2026-12-04 定稿，`AI-3d-model-library/docs/740`）：入库绑定成品的最终blender，字节、权威 `asset.json` 台账、S4–S6 绑定验证件日记**三者同址**。
-暂忽略glb、obj等产物的入库，不过可以用打包脚本重生成，然后打发布指令发送到release。
+绑定工程 `.blend` 直接入本仓 git（clone 即得，2026-12-04 改道，`AI-3d-model-library/docs/740` §一.5）；glb/obj 等派生产物不入库，可从 blend 重建或打包发布到 Release。
 给远程开发、外部协作者和其它 AI 取用。目录形状与资源区（`rigcheck-assets`）同层级，接手时一跳互达。
 
 ## 本仓装什么
@@ -9,7 +9,7 @@
 ```
 <资产>/asset.json                          ← 权威台账（阶段指针、known_limits、验收读数）
 <资产>/说明.md                             ← S4–S6 绑定验证件日记（绑骨/形变/交付历史）
-<资产>/<服装>/绑定工作区（<生成线>）/       ← 成品对：该生成线的最终 blend + glb
+<资产>/<服装>/绑定工作区（<生成线>）/       ← 最终工程源 .blend（入库）；glb 从它重建或走 Release
 <资产>/<服装>/asset.json                   ← 冻结层清单（sha256 + Release 指向），分发用
 fetch.py                                   ← 清单取回 + 校验（只依赖标准库）
 ```
@@ -23,15 +23,15 @@ fetch.py                                   ← 清单取回 + 校验（只依赖
 
 两本日记互设一行指针，任何一侧接手都一跳到达另一侧。**权威 `asset.json` 只在本仓**——资源区不留第二份状态台账，`status`/`brief`/`table` 都从台账找日记。
 
-## 绑定成品为什么不进 git
+## 工程源在哪：blend 入 git，glb 走 Release（12-04 改道）
 
-glb/blend 字节走 **GitHub Release 附件**（清单进 git、字节挂 Release）：
+**绑定工程 `.blend` 是本仓的工程源，直接入库、clone 即得**——云端 AI / 远程协作者 / 接手的人拿到仓就拿到骨架、权重、修改器栈，不需要先跑任何取回脚本。实测 17 件 62.2 MB，单件 2–12 MB，远低于 GitHub 100 MB 硬限（2026-12-04 `6df1f43`）。
 
-1. 成品是派生件——绑定方案一变就重出（丛雨 18 个成品已 66.9 MB）；
-2. git 历史里的二进制删不干净，单文件还有 100 MB 硬限；
-3. clone 本仓应当秒级——目录结构、日记、清单直接可读，大字节按需取。
+**glb / obj / fbx 等派生产物不入库**，因为它们是 blend 的导出件：绑定方案一变就重出，两份并存就是双源分歧（改了 glb，下次从 blend 重建会全部抹掉）。需要时从 blend 重建（`deliver` 链），或按需挂 Release（`pack_stage.py` / `fetch.py` 保留为发布通道）。
 
-> 战舰/碧蓝独角兽的交付件字节已丢失，`status` 报 `DELIVERABLE_MISSING` 红为既定事实；Release 交付层建立后挂回。
+> 旧口径「blend 也走 Release 附件、清单进 git 字节挂 Release」已于 12-04 推翻——那是清单-only 时代的说法，见 `AI-3d-model-library/docs/740` §一.5。任何据此认为「本仓 clone 不到工程文件」的表述都是过时的。
+>
+> 两个独角兽的交付 `.blend` 字节确实丢失（不是取回问题，是真丢），`status` 报 `DELIVERABLE_MISSING` 红为既定事实，需补字节或改指针，不能靠 Release 挂回自动解决。
 
 ## 冻结层（分发包）口径
 
