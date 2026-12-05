@@ -987,120 +987,6 @@ def _face_y_at(face, cx, cz, radius=0.03):
     return min(ys) - 0.003
 
 
-def _uv_bbox(objs):
-    """一组件在 atlas 上的 UV 包围盒。"""
-    u0 = v0 = 9.0
-    u1 = v1 = -9.0
-    for o in objs:
-        if o is None or not o.data.uv_layers:
-            continue
-        me = o.data
-        flat = [0.0] * (len(me.loops) * 2)
-        me.uv_layers.active.data.foreach_get("uv", flat)
-        for i in range(0, len(flat), 2):
-            u, v = flat[i], flat[i + 1]
-            u0, u1 = min(u0, u), max(u1, u)
-            v0, v1 = min(v0, v), max(v1, v)
-    if u0 > u1:
-        return None
-    return (u0, v0, u1, v1)
-
-
-def _make_closed_patch(img, uvb, out_png, size=512, pad=0.10):
-    """把眼部 UV 区块重做成「闭合眼睑」贴图（纯 numpy，Blender 自带环境没有 PIL）。
-
-    取眼部 UV 区块（含 pad 边）→ 内矩形换成上下边缘色之间的纵向渐变（平整眼皮），
-    pad 边保留原图像素。卡片贴回同一 UV 区块时外圈就是原皮肤，接缝不可见。
-    """
-    import numpy as np
-    src = img.copy()
-    src.scale(2048, 2048)
-    W, H = src.size
-    buf = np.empty(W * H * 4, dtype=np.float32)
-    src.pixels.foreach_get(buf)
-    arr = buf.reshape(H, W, 4)[::-1]     # 翻成「第 0 行 = 图像顶部」
-    u0, v0, u1, v1 = uvb
-    du, dv = (u1 - u0) * pad, (v1 - v0) * pad
-    U0, U1 = max(0.0, u0 - du), min(1.0, u1 + du)
-    V0, V1 = max(0.0, v0 - dv), min(1.0, v1 + dv)
-    bx0, bx1 = int(U0 * W), max(int(U1 * W), int(U0 * W) + 2)
-    by0, by1 = int((1 - V1) * H), max(int((1 - V0) * H), int((1 - V1) * H) + 2)
-    patch = arr[by0:by1, bx0:bx1, :3]
-    ch, cw = patch.shape[:2]
-    p0 = int(ch * pad)
-    band = max(1, ch // 40)
-    top = patch[p0:p0 + band].reshape(-1, 3).mean(axis=0)
-    bot = patch[ch - p0 - band:ch - p0].reshape(-1, 3).mean(axis=0)
-    log(f"闭眼区块 {u0:.3f},{v0:.3f}->{u1:.3f},{v1:.3f} top={top[0]:.2f},{top[1]:.2f},{top[2]:.2f}")
-
-    out = np.zeros((size, size, 3), dtype=np.float32)
-    ys = np.linspace(0, 1, size, dtype=np.float32)
-    k = (ys * ys * (3 - 2 * ys))[:, None, None]
-    grad = top[None, None, :] * (1 - k) + bot[None, None, :] * k
-    out[:] = np.repeat(grad, size, axis=1)
-    # pad 边用原图（最近邻采样回填）
-    yy = np.clip((np.arange(size) / (size - 1) * (ch - 1)).astype(int), 0, ch - 1)
-    xx = np.clip((np.arange(size) / (size - 1) * (cw - 1)).astype(int), 0, cw - 1)
-    ring = patch[yy][:, xx]
-    q0 = int(size * pad)
-    mask = np.ones((size, size), dtype=bool)
-    mask[q0:size - q0, q0:size - q0] = False
-    out[mask] = ring[mask]
-    # 交接处轻微模糊，抹平硬边
-    sm = out.copy()
-    for _ in range(2):
-        sm[1:-1, 1:-1] = (sm[1:-1, 1:-1] * 4 + sm[:-2, 1:-1] + sm[2:, 1:-1]
-                          + sm[1:-1, :-2] + sm[1:-1, 2:]) / 8.0
-    edge = np.zeros((size, size), dtype=bool)
-    edge[q0 - 3:q0 + 3, :] = True
-    edge[size - q0 - 3:size - q0 + 3, :] = True
-    out[edge] = sm[edge]
-
-    im = bpy.data.images.new(f"closed_{os.path.basename(out_png)}", size, size, alpha=False)
-    rgba = np.ones((size, size, 4), dtype=np.float32)
-    rgba[:, :, :3] = np.clip(out, 0, 1)
-    im.pixels.foreach_set(rgba[::-1].ravel())
-    im.filepath_raw = out_png
-    im.file_format = "PNG"
-    im.save()
-    im.colorspace_settings.name = "sRGB"
-    bpy.data.images.remove(src)
-    return im, (U0, V0, U1, V1)
-
-
-def _make_patch_grid(name, x0, x1, z0, z1, face, rig, mat, uv_rect, rows=8, cols=8, off=0.0009):
-    """覆盖 (x0..x1, z0..z1) 的贴脸网格，UV 铺满给的那块矩形。"""
-    verts, faces, uvs = [], [], []
-    for r in range(rows + 1):
-        z = z0 + (z1 - z0) * r / rows
-        for c in range(cols + 1):
-            x = x0 + (x1 - x0) * c / cols
-            verts.append((x, _face_y_near(face, x, z, off), z))
-            uvs.append((uv_rect[0] + (uv_rect[2] - uv_rect[0]) * c / cols,
-                        uv_rect[1] + (uv_rect[3] - uv_rect[1]) * r / rows))
-    for r in range(rows):
-        for c in range(cols):
-            i = r * (cols + 1) + c
-            faces.append((i, i + 1, i + cols + 2, i + cols + 1))
-    faces = [tuple(reversed(f)) for f in faces]
-    me = bpy.data.meshes.new(name)
-    me.from_pydata(verts, [], faces)
-    me.update()
-    uvl = me.uv_layers.new(name="UVMap")
-    for poly in me.polygons:
-        for li in poly.loop_indices:
-            uvl.data[li].uv = uvs[me.loops[li].vertex_index]
-    ob = bpy.data.objects.new(name, me)
-    bpy.context.scene.collection.objects.link(ob)
-    me.materials.append(mat)
-    vg = ob.vertex_groups.new(name="DEF-spine.006")
-    vg.add(list(range(len(me.vertices))), 1.0, "REPLACE")
-    md = ob.modifiers.new("Armature", "ARMATURE")
-    md.object = rig
-    ob.parent = rig
-    ob.matrix_parent_inverse = rig.matrix_world.inverted()
-    return ob
-
 
 def _grad_mat(name, rgb, rough=0.95, emit=0.26, top=0.80, bot=1.04):
     """带纵向明暗的肤色材质：上沿压暗（眉骨投影）、下沿略提亮，卡片的平面感就没了。"""
@@ -1124,74 +1010,6 @@ def _grad_mat(name, rgb, rough=0.95, emit=0.26, top=0.80, bot=1.04):
     nt.links.new(mix.outputs["Color"], bsdf.inputs["Base Color"])
     return mat
 
-
-def _atlas_image(part):
-    """从件的材质里取那张 atlas 图（脸材质只有 Image Texture → Principled 一条链）。"""
-    for m in part.data.materials:
-        if m and m.use_nodes:
-            for n in m.node_tree.nodes:
-                if n.type == "TEX_IMAGE" and n.image:
-                    return n.image
-    return None
-
-
-def _skin_block_uv(img, size=1024, blk=88):
-    """在 atlas 上找一块「低方差 + 够亮」的皮肤矩形，返回 UV 矩形。
-
-    卡片直接用单色永远贴在皮肤上会有可见边；映射到一块真皮肤上，颜色/纹理就接得上。
-    """
-    small = img.copy()
-    small.scale(size, size)
-    px = list(small.pixels)
-    best = None
-    for gy in range(0, size - blk, blk // 2):
-        for gx in range(0, size - blk, blk // 2):
-            rs = gs = bs = 0.0
-            mn, mx = 9.0, -9.0
-            step = 8
-            for yy in range(gy, gy + blk, step):
-                for xx in range(gx, gx + blk, step):
-                    o = (yy * size + xx) * 4
-                    r, g, b = px[o], px[o + 1], px[o + 2]
-                    lum = 0.299 * r + 0.587 * g + 0.114 * b
-                    mn = min(mn, lum); mx = max(mx, lum)
-                    rs += r; gs += g; bs += b
-            n = len(range(gy, gy + blk, step)) * len(range(gx, gx + blk, step))
-            lum = (0.299 * rs + 0.587 * gs + 0.114 * bs) / n
-            if lum < 0.62 or (mx - mn) > 0.06:
-                continue
-            score = (mx - mn) + abs(lum - 0.80) * 0.5
-            if best is None or score < best[0]:
-                best = (score, gx / size, gy / size, (gx + blk) / size, (gy + blk) / size, lum)
-    bpy.data.images.remove(small)
-    if best is None:
-        return None
-    log(f"皮肤块 uv=({best[1]:.3f},{best[2]:.3f})-({best[3]:.3f},{best[4]:.3f}) 亮度 {best[5]:.2f}")
-    return best[1:5]
-
-
-def _tex_mat(name, src_mat, emit=0.30):
-    """复制脸材质并加自发光（同一张图既做 Base Color 又做 Emission）——卡片贴图版。"""
-    m = bpy.data.materials.new(name)
-    m.use_nodes = True
-    nt = m.node_tree
-    bsdf = nt.nodes.get("Principled BSDF")
-    tex = None
-    for n in src_mat.node_tree.nodes:
-        if n.type == "TEX_IMAGE":
-            tex = nt.nodes.new("ShaderNodeTexImage")
-            tex.image = n.image
-            break
-    if tex is not None:
-        nt.links.new(tex.outputs["Color"], bsdf.inputs["Base Color"])
-        nt.links.new(tex.outputs["Color"], bsdf.inputs["Emission Color"])
-    bsdf.inputs["Roughness"].default_value = 0.95
-    for k in ("Specular IOR Level", "Specular"):
-        if k in bsdf.inputs:
-            bsdf.inputs[k].default_value = 0.15
-            break
-    bsdf.inputs["Emission Strength"].default_value = emit
-    return m
 
 
 def _face_y_near(face, x, z, off=0.0010):
@@ -1370,39 +1188,6 @@ def _color_at_point(part, xyz, rad=0.02, size=1024):
     return tuple(c / n for c in acc) if n else (0.85, 0.75, 0.72)
 
 
-def _local_color(part, uv, rad=0.02, size=1024):
-    """取 part 上 UV 邻域的平均 atlas 颜色（避开单点采样被缩略混色骗）。"""
-    img = None
-    for m in part.data.materials:
-        if m and m.use_nodes:
-            for n in m.node_tree.nodes:
-                if n.type == "TEX_IMAGE" and n.image:
-                    img = n.image
-                    break
-        if img:
-            break
-    if img is None:
-        return (0.80, 0.62, 0.60)
-    small = img.copy()
-    small.scale(size, size)
-    px = list(small.pixels)
-    me = part.data
-    flat = [0.0] * (len(me.loops) * 2)
-    me.uv_layers.active.data.foreach_get("uv", flat)
-    acc = [0.0, 0.0, 0.0]
-    n = 0
-    for li in range(len(me.loops)):
-        u, v = flat[2 * li], flat[2 * li + 1]
-        if abs(u - uv[0]) > rad or abs(v - uv[1]) > rad:
-            continue
-        xi = int(min(max(u, 0), 0.999) * (size - 1))
-        yi = int(min(max(v, 0), 0.999) * (size - 1))
-        o = (yi * size + xi) * 4
-        acc[0] += px[o]; acc[1] += px[o + 1]; acc[2] += px[o + 2]
-        n += 1
-    bpy.data.images.remove(small)
-    return tuple(c / n for c in acc) if n else (0.80, 0.62, 0.60)
-
 
 def _darkest_uv(parts, max_verts=500):
     """挑「平均色最暗的小件」的 UV 均值作文档口内色。
@@ -1489,8 +1274,6 @@ def add_face_morphs(parts, rig, out_dir=None):
         log(f"眼睑肤色 {skin_rgb[0]:.2f},{skin_rgb[1]:.2f},{skin_rgb[2]:.2f}")
         mat_skin = _grad_mat("card_skin", skin_rgb, 0.95, emit=0.26)   # 眼窝被刘海压暗，补自发光才和脸颊同调
         mat_lash = _flat_mat("card_lash", (0.15, 0.085, 0.10), 0.85, emit=0.03)
-        skin_rect = None
-        mat_crease = _flat_mat("card_crease", tuple(c * 0.92 for c in skin_rgb), 0.90, emit=0.28)
         inner_uv = _darkest_uv([o for o in parts if not o.name.startswith(("eyelid_", "lash_", "mouth_inner"))])
         mat_mouth = _flat_mat("card_mouth", (0.13, 0.075, 0.085), 0.9, emit=0.05)
         for side, sgn in (("R", -1), ("L", 1)):
