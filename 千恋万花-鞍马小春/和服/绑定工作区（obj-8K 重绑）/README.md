@@ -1,7 +1,7 @@
 # 鞍马小春 · obj-8K 重绑（2026-12-05）
 
 从用户第 3 次上传的 tripo 转换件（obj + 8192² basecolor）**从零绑骨**，取代此前「8K 贴图投射到 refit 网格」的方案——
-迁移图必然带 UV 岛缝与软眼，观感不可接受；本方案让 obj 保留原生 UV/atlas，只补骨架，**并保留原始 53 个拆件**。
+迁移图必然带 UV 岛缝与软眼，观感不可接受；本方案让 obj 保留原生 UV/atlas，只补骨架，**并保留原始 53 个拆件（+5 张面部卡片 = 58 件）**。
 
 ## 文件
 
@@ -9,8 +9,8 @@
 | --- | --- |
 | `bind_koharu_obj8k.blend` | 单网格版工程（Rigify 73 joints，8K 贴图已 pack） |
 | `bind_koharu_obj8k.glb` | 17.8 MB，mesh 1 / skin 1 / joints 73 / 4 影响 / 无动画 |
-| `bind_koharu_obj8k_split.blend` | **拆件版**工程：53 个独立对象，共用一套骨架与权重 |
-| `bind_koharu_obj8k_split.glb` | 17.9 MB，meshes 53 / primitives 53 / **skin 1（73 joints 共享）** / 无动画 |
+| `bind_koharu_obj8k_split.blend` | **拆件版**工程：58 个独立对象（53 部件 + 5 张面部卡片），共用一套骨架与权重 |
+| `bind_koharu_obj8k_split.glb` | 18.0 MB，meshes 58 / primitives 58 / **skin 1（73 joints 共享）** / 无骨骼动画；4 个 primitive 带形态键 target |
 | `bind_koharu_obj8k.json` | landmark、体检读数、拆件名册（`split.manifest`：名字/分组/中文标签/顶点数） |
 | `三视图.png` / `姿势测试.png` / `拆件分组.png` / `拆件版三视角.png` | 静置三视图、抬腿/脚部/大腿特写、按语义分组着色、拆件版带贴图 3/4 视角 |
 
@@ -48,7 +48,7 @@
 | 五官细件 | `face_detail` `face_line_01..13` | 14 | 面部前方的小岛，按高度/厚度再分 |
 
 判据写在 `bind_obj8k.py` 的 `_part_slug()`，中文标签在 `PART_LABEL`，整张名册落在 json 的 `split.manifest`。
-导出后 glTF 合并为 **1 个 skin + 53 个 primitive**：引擎里仍是一件一件的网格块，但共享同一套 73 joints，不需要 53 套骨骼；节点名就是上面这些语义名（已核对 glb 内 53 个 mesh 节点）。
+导出后 glTF 合并为 **1 个 skin + 58 个 primitive**：引擎里仍是一件一件的网格块，但共享同一套 73 joints，不需要 53 套骨骼；节点名就是上面这些语义名（已核对 glb 内 53 个 mesh 节点）。
 
 ## 闸门
 
@@ -63,3 +63,25 @@
 - 表情/眼珠无独立骨（face 子树已删），眼动需另做形态键。
 - 无动画；tripo 自带动作未使用（用户明确不需要）。
 - 拆件边界处（膝、踝）在极限角度下仍可能有轻微错位——这是「保持拆件」的固有代价；要零缝就用单网格版。
+
+## 面部形态键（眨眼 / 口型）
+
+本件五官**全部画在 8K atlas 上**——把 `eye_*`、`mouth_*` 全隐藏后渲染画面无任何变化，说明没有眼睑/口腔几何，压那两块"眼片"做眨眼必然无效（实测两版无变化）。因此按贴图脸的标准做法补 5 张卡片：
+
+| 件名 | 形态键 | Basis | 键值 1 |
+| --- | --- | --- | --- |
+| `eyelid_L` / `eyelid_R` | `blink` | 收成上缘一条细边（藏在睫毛线下） | 铺满眼窝 → 读作闭眼 |
+| `lash_L` / `lash_R` | `blink` | 同上（细弧线） | 显出上下睫毛弧线，闭眼时给轮廓 |
+| `mouth_inner` | `open` | 收成唇线下缘一条细边 | 铺成椭圆 → 读作张嘴 |
+
+实现要点（`bind_obj8k.py` 的 `_make_disc()` / `add_face_morphs()`）：
+
+- **卡片是椭圆盘**（同心环 + 扇形，2–3 环），法线朝 −Y 并**反转面朝序**——否则背面受光，整片发灰白。
+- **颜色走纯色材质**（`card_skin` / `card_lash` / `card_mouth`），不从 atlas 单点取色：单点采样在缩略图上会取到"全黑"位置，原图那里其实是白色。肤色按几何位置取脸框上额区 loop 的平均 atlas 色，再 `0.75*色 + 0.25*白` 提亮降饱和——打光会把脸洗白，直接用 atlas 原色会偏艳。
+- **眼窝被刘海压暗**，纯漫反射卡片总比脸颊暗一档，所以 `card_skin` 给 0.28 自发光补回同调；睫毛线给 0.12。
+- 卡片 100% 挂 `DEF-spine.006`（头部），不带权重过渡，避免表情时被脸颊拉扯。
+- 导出后 glb 里 `eyelid_*`/`lash_*` 带 `targets: blink`、`mouth_inner` 带 `targets: open`，`extras.targetNames` 同名，引擎可直接驱动。
+
+![](面部形态键.png)
+
+左：中性　中：`blink=1`（双眼睁→闭）　右：`open=1`（嘴张开）

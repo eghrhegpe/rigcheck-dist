@@ -204,30 +204,30 @@
  "legs_ok": true,
  "knee_z": 0.2307,
  "split": {
-  "parts": 53,
-  "glb_bytes": 17893532,
+  "parts": 59,
+  "glb_bytes": 17948600,
   "names": [
    "skirt",
    "neck_head",
    "obi_bow_01",
    "body",
    "face",
-   "face_line_05",
    "face_line_03",
-   "face_line_08",
+   "face_line_01",
    "face_line_06",
    "face_line_04",
-   "face_line_07",
+   "face_line_02",
+   "face_line_05",
+   "face_line_08",
+   "face_line_09",
+   "arm_L",
    "face_line_10",
    "face_line_11",
-   "arm_L",
-   "face_line_12",
-   "face_line_13",
-   "face_line_09",
+   "face_line_07",
    "kimono_01",
    "arm_R",
    "kimono_02",
-   "detail",
+   "mouth_01",
    "shoe_R_03",
    "obi_bow_02",
    "kimono_03",
@@ -243,7 +243,7 @@
    "sleeve_trim_L_02",
    "hair_bun_R",
    "sleeve_trim_L_01",
-   "face_detail",
+   "mouth_02",
    "shoe_R_02",
    "shoe_L_04",
    "shoe_L_02",
@@ -256,10 +256,16 @@
    "sleeve_trim_L_05",
    "shoe_R_04",
    "shoe_L_03",
-   "face_line_01",
-   "face_line_02",
+   "eye_R",
+   "eye_L",
    "hair_bun_L",
-   "shoe_L_06"
+   "shoe_L_06",
+   "eyelid_R",
+   "lash_R",
+   "eyelid_L",
+   "lash_L",
+   "mouth_inner",
+   "mouth_inner"
   ],
   "manifest": [
    {
@@ -293,40 +299,58 @@
     "verts": 1152
    },
    {
-    "name": "face_line_05",
+    "name": "face_line_03",
     "group": "face_line",
     "label": "五官细件",
     "verts": 28
    },
    {
-    "name": "face_line_03",
+    "name": "face_line_01",
     "group": "face_line",
     "label": "五官细件",
     "verts": 29
-   },
-   {
-    "name": "face_line_08",
-    "group": "face_line",
-    "label": "五官细件",
-    "verts": 24
    },
    {
     "name": "face_line_06",
     "group": "face_line",
     "label": "五官细件",
-    "verts": 25
+    "verts": 24
    },
    {
     "name": "face_line_04",
     "group": "face_line",
     "label": "五官细件",
+    "verts": 25
+   },
+   {
+    "name": "face_line_02",
+    "group": "face_line",
+    "label": "五官细件",
     "verts": 29
    },
    {
-    "name": "face_line_07",
+    "name": "face_line_05",
     "group": "face_line",
     "label": "五官细件",
     "verts": 25
+   },
+   {
+    "name": "face_line_08",
+    "group": "face_line",
+    "label": "五官细件",
+    "verts": 15
+   },
+   {
+    "name": "face_line_09",
+    "group": "face_line",
+    "label": "五官细件",
+    "verts": 15
+   },
+   {
+    "name": "arm_L",
+    "group": "arm",
+    "label": "手臂与袖（含手）",
+    "verts": 1556
    },
    {
     "name": "face_line_10",
@@ -341,25 +365,7 @@
     "verts": 15
    },
    {
-    "name": "arm_L",
-    "group": "arm",
-    "label": "手臂与袖（含手）",
-    "verts": 1556
-   },
-   {
-    "name": "face_line_12",
-    "group": "face_line",
-    "label": "五官细件",
-    "verts": 15
-   },
-   {
-    "name": "face_line_13",
-    "group": "face_line",
-    "label": "五官细件",
-    "verts": 15
-   },
-   {
-    "name": "face_line_09",
+    "name": "face_line_07",
     "group": "face_line",
     "label": "五官细件",
     "verts": 22
@@ -383,9 +389,9 @@
     "verts": 1633
    },
    {
-    "name": "detail",
-    "group": "detail",
-    "label": "细节件",
+    "name": "mouth_01",
+    "group": "mouth",
+    "label": "嘴",
     "verts": 319
    },
    {
@@ -479,9 +485,9 @@
     "verts": 376
    },
    {
-    "name": "face_detail",
-    "group": "face_detail",
-    "label": "五官小件",
+    "name": "mouth_02",
+    "group": "mouth",
+    "label": "嘴",
     "verts": 159
    },
    {
@@ -557,15 +563,15 @@
     "verts": 154
    },
    {
-    "name": "face_line_01",
-    "group": "face_line",
-    "label": "五官细件",
+    "name": "eye_R",
+    "group": "eye",
+    "label": "眼片",
     "verts": 97
    },
    {
-    "name": "face_line_02",
-    "group": "face_line",
-    "label": "五官细件",
+    "name": "eye_L",
+    "group": "eye",
+    "label": "眼片",
     "verts": 94
    },
    {
@@ -580,6 +586,14 @@
     "label": "凉鞋",
     "verts": 74
    }
+  ],
+  "morphs": [
+   "eyelid_R:blink",
+   "lash_R:blink",
+   "eyelid_L:blink",
+   "lash_L:blink",
+   "mouth_inner:open",
+   "mouth_inner:open(uv=0.682,0.699)"
   ]
  },
  "deform_bones": 73,
