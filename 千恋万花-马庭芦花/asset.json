@@ -4,24 +4,25 @@
  "source": "",
  "generated": "2026-11-29T19:14:38+08:00",
  "files": {
-  "blend": "千恋万花-马庭芦花/和服/绑定工作区（tripo-p2.0）/luhua_sym_animated.blend",
-  "glb": "千恋万花-马庭芦花/和服/绑定工作区（tripo-p2.0）/luhua_sym_animated.glb",
+  "blend": "千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.blend",
+  "glb": "千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.glb",
   "blend_mb": 3.0,
   "glb_mb": 10.2,
   "blend_sha": "2d3e438c7ebb5750e39166325d0028d7fa0b20cbd9f576b9e74ef69bb2ed9230",
   "glb_sha": "af87868acf73f52945fa3a4b2b28afbb83e7c0799a532142f22c2e79acde4bc5",
   "sha_src": "stamped",
   "sha_stamped": "2026-12-01T07:59:15+08:00",
-  "primary_outfit": "和服",
+  "primary_outfit": "私服",
   "stage": "S5",
   "archived": {
-   "千恋万花-马庭芦花/和服/参考图/原始立绘/": "千恋万花-马庭芦花/和服/参考图/权威源立绘/",
-   "千恋万花-马庭芦花/和服/参考图/views/": "千恋万花-马庭芦花/和服/参考图/三视图输入源/",
-   "千恋万花-马庭芦花/和服/参考图/三视图输入源/马庭芦花_T姿势_back.png": "千恋万花-马庭芦花/和服/参考图/三视图输入源/back.png",
-   "千恋万花-马庭芦花/和服/参考图/三视图输入源/马庭芦花_T姿势_front.png": "千恋万花-马庭芦花/和服/参考图/三视图输入源/front.png",
-   "千恋万花-马庭芦花/和服/参考图/三视图输入源/马庭芦花_T姿势_side.png": "千恋万花-马庭芦花/和服/参考图/三视图输入源/left.png",
-   "千恋万花-马庭芦花/绑定成品/luhua_sym_animated.glb": "千恋万花-马庭芦花/和服/绑定工作区（tripo-p2.0）/luhua_sym_animated.glb",
-   "千恋万花-马庭芦花/绑定成品/luhua_sym_animated.blend": "千恋万花-马庭芦花/和服/绑定工作区（tripo-p2.0）/luhua_sym_animated.blend"
+  "千恋万花-马庭芦花/和服/": "千恋万花-马庭芦花/私服/",
+   "千恋万花-马庭芦花/私服/参考图/原始立绘/": "千恋万花-马庭芦花/私服/参考图/权威源立绘/",
+   "千恋万花-马庭芦花/私服/参考图/views/": "千恋万花-马庭芦花/私服/参考图/三视图输入源/",
+   "千恋万花-马庭芦花/私服/参考图/三视图输入源/马庭芦花_T姿势_back.png": "千恋万花-马庭芦花/私服/参考图/三视图输入源/back.png",
+   "千恋万花-马庭芦花/私服/参考图/三视图输入源/马庭芦花_T姿势_front.png": "千恋万花-马庭芦花/私服/参考图/三视图输入源/front.png",
+   "千恋万花-马庭芦花/私服/参考图/三视图输入源/马庭芦花_T姿势_side.png": "千恋万花-马庭芦花/私服/参考图/三视图输入源/left.png",
+   "千恋万花-马庭芦花/绑定成品/luhua_sym_animated.glb": "千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.glb",
+   "千恋万花-马庭芦花/绑定成品/luhua_sym_animated.blend": "千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.blend"
   },
   "stage_gen": "G4"
  },
@@ -31,13 +32,13 @@
   "2026-11-29 ARP侧偏特征右臂崩+左肘崩→腕手尖镜像左+双肘几何量测z0.6493修（sym骨架，rest对称，idle 6.63mm真驱动）；sym骨架 DEF-upper_arm 单骨±45°最坏207mm 超线边几百条=商用同量级"
  ],
  "refs": {
-  "character_art": "和服/参考图/权威源立绘/马庭芦花立绘.png",
+  "character_art": "私服/参考图/权威源立绘/马庭芦花立绘.png",
   "outfits": {
-   "和服": {
+   "私服": {
     "views": {
-     "back": "和服/参考图/三视图输入源/back.png",
-     "front": "和服/参考图/三视图输入源/front.png",
-     "left": "和服/参考图/三视图输入源/left.png"
+     "back": "私服/参考图/三视图输入源/back.png",
+     "front": "私服/参考图/三视图输入源/front.png",
+     "left": "私服/参考图/三视图输入源/left.png"
     }
    }
   }
