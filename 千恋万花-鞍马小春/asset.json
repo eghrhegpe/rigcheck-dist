@@ -27,12 +27,15 @@
   "primary_outfit": "和服",
   "vrm": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm.glb",
   "vrm_mb": 38.0,
-  "vrm_sha": "0dd2133c25873589eb1fd3fc494c0e7a3731e7ce5da24313f283806fd7e57ae5"
+  "vrm_sha": "0dd2133c25873589eb1fd3fc494c0e7a3731e7ce5da24313f283806fd7e57ae5",
+  "vrm_spring": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm_spring.glb",
+  "vrm_spring_mb": 38.1,
+  "vrm_spring_sha": "57596f5490647f085d31f8edc6a860df26505d4b676ae1fa84921f8b4170e803"
  },
  "bind": "ok",
  "known_limits": [
   "C路线重绑+动画(docs/755 §7.1):sym metarig模板+refit网格,LR镜像,35 DEF骨heat全覆盖,手指1088顶点刚性绑hand;idle/walk程序打键,walk缩幅0.42×过闸(9.88mm);动画挂接改active action不建NLA轨(glTF导出器NLA influence写0,重导入不blend;active action引擎按名驱动,walk_cycle实测15°抬腿);峰值124.7mm=DEF-spine几何必然",
-  "VRM 双形态交付(docs/755 §7.6.8-7.6.11):纯 humanoid VRM 已登记 vrm/vrm_mb/vrm_sha 三键(E1-E7 全过);spring bone 版正稿候选 v6(倒挂链+外部 capsule 防穿+真动画移植+链根重挂 DEF-spine,walk 裙摆 6° 侧摆被驱动),E1-E7 验收与 asset.json 登记待拍板"
+  "VRM 双形态交付(docs/755 §7.6.8-7.6.11):纯 humanoid VRM 已登记 vrm/vrm_mb/vrm_sha(E1-E7 全过);spring bone 版已登记 vrm_spring/vrm_spring_mb/vrm_spring_sha(v6:倒挂链+外部 capsule 防穿+真动画移植+链根挂 DEF-spine,E1-E7 全过、walk 裙摆 6° 侧摆被 spine 驱动;坐姿穿模 #1464 为已知盲区低优先)"
  ],
  "refs": {
   "character_art": "和服/参考图/权威源立绘/鞍马小春-原立绘.png",
