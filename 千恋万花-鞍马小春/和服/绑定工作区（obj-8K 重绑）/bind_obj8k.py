@@ -1270,7 +1270,8 @@ def add_face_morphs(parts, rig):
                     c.data.shape_keys.key_blocks["Basis"].data[i].co = shut
                     k.data[i].co = full
                     half = shut + (full - shut) * 0.68        # 半闭：眼睑盖到 68%，只留下方一小条眼白/睫毛
-                    half.z -= 0.0004
+                    t = min(abs(v.co.x - cx) / max(w * 0.5, 1e-6), 1.0)
+                    half.z -= 0.0004 + 0.0024 * (1.0 - t * t)  # 中段下压成弧，避免半闭时是一条直线横切
                     kh.data[i].co = half
                 for kb in c.data.shape_keys.key_blocks:
                     kb.value = 0.0
