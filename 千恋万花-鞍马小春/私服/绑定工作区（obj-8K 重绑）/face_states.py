@@ -20,6 +20,7 @@ parts = [o for o in scene.objects if o.type == "MESH" and not o.name.startswith(
 
 scene.render.engine = "BLENDER_EEVEE"
 scene.render.resolution_x = 640
+scene.view_settings.view_transform = "Standard"
 scene.render.resolution_y = 640
 w = bpy.data.worlds[0] if bpy.data.worlds else bpy.data.worlds.new("W")
 scene.world = w

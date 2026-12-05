@@ -205,7 +205,7 @@
  "knee_z": 0.2307,
  "split": {
   "parts": 58,
-  "glb_bytes": 17968468,
+  "glb_bytes": 18016864,
   "names": [
    "skirt",
    "neck_head",
@@ -372,7 +372,7 @@
    {
     "name": "kimono_01",
     "group": "kimono",
-    "label": "和服上身",
+    "label": "上衣",
     "verts": 2555
    },
    {
@@ -384,7 +384,7 @@
    {
     "name": "kimono_02",
     "group": "kimono",
-    "label": "和服上身",
+    "label": "上衣",
     "verts": 1633
    },
    {
@@ -408,7 +408,7 @@
    {
     "name": "kimono_03",
     "group": "kimono",
-    "label": "和服上身",
+    "label": "上衣",
     "verts": 1555
    },
    {

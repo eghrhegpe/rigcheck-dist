@@ -40,6 +40,9 @@ RATIO = {  # 以身高为 1 的躯干/腿比例（源自 docs/500 小春 v2 实�
 }
 
 
+OUT_PNG_DIR = {"p": "."}
+
+
 def parse_args():
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
     a = {"glb": True, "tex": None, "split": False}
@@ -644,7 +647,7 @@ def strip_side_bleed(m, info, margin=0.02):
 def leg_chain_weights(m, info, rig):
     """腿按骨链 z 分段重算（thigh → thigh.001 → shin → shin.001 → foot → toe）。
 
-    供体网格的大腿被和服盖住，那一段皮肤拿到的多是躯干骨权重（实测 z=0.44 处
+    供体网格的大腿被上衣盖住，那一段皮肤拿到的多是躯干骨权重（实测 z=0.44 处
     spine 占 38%），抬腿时上半段拖在后面，膝上折出一道硬台阶。
     这里按本骨架实际骨段中心做线性过渡，并把作用域限制在「腿圆柱」内，
     避免把裙摆（同一连通块）也拉进腿链。
@@ -852,7 +855,7 @@ def attach_texture(m, tex):
 
 
 PART_LABEL = {
-    "body": "躯干与腿", "skirt": "裙摆外层", "kimono": "和服上身", "kimono_top": "和服领口与胸襟",
+    "body": "躯干与腿", "skirt": "裙摆外层", "kimono": "上衣", "kimono_top": "上衣领口与胸襟",
     "obi_bow": "腰带蝴蝶结", "obi_band": "腰带", "arm": "手臂与袖（含手）",
     "hair_tail": "马尾", "hair_bun": "丸子发髻", "hair_cap": "头顶与后发", "neck_head": "颈与头",
     "face": "面部", "face_line": "五官细件", "face_detail": "五官小件",
@@ -904,7 +907,7 @@ def _part_slug(d):
         if zh < 0.03 and 0.64 < d["cz"] < 0.70:
             return "obi_band", "obi_band"        # 腰带本体（细薄环带）
         if z1 > 0.62 and z0 > 0.40:
-            return "kimono", "kimono"          # 和服上身（含前襟、腰带区）
+            return "kimono", "kimono"          # 上衣（含前襟、腰带区）
         if z0 > 0.60:
             return "kimono_top", "kimono_top"
         if 0.38 < z0 <= 0.55:
@@ -984,6 +987,227 @@ def _face_y_at(face, cx, cz, radius=0.03):
     return min(ys) - 0.003
 
 
+def _uv_bbox(objs):
+    """一组件在 atlas 上的 UV 包围盒。"""
+    u0 = v0 = 9.0
+    u1 = v1 = -9.0
+    for o in objs:
+        if o is None or not o.data.uv_layers:
+            continue
+        me = o.data
+        flat = [0.0] * (len(me.loops) * 2)
+        me.uv_layers.active.data.foreach_get("uv", flat)
+        for i in range(0, len(flat), 2):
+            u, v = flat[i], flat[i + 1]
+            u0, u1 = min(u0, u), max(u1, u)
+            v0, v1 = min(v0, v), max(v1, v)
+    if u0 > u1:
+        return None
+    return (u0, v0, u1, v1)
+
+
+def _make_closed_patch(img, uvb, out_png, size=512, pad=0.10):
+    """把眼部 UV 区块重做成「闭合眼睑」贴图（纯 numpy，Blender 自带环境没有 PIL）。
+
+    取眼部 UV 区块（含 pad 边）→ 内矩形换成上下边缘色之间的纵向渐变（平整眼皮），
+    pad 边保留原图像素。卡片贴回同一 UV 区块时外圈就是原皮肤，接缝不可见。
+    """
+    import numpy as np
+    src = img.copy()
+    src.scale(2048, 2048)
+    W, H = src.size
+    buf = np.empty(W * H * 4, dtype=np.float32)
+    src.pixels.foreach_get(buf)
+    arr = buf.reshape(H, W, 4)[::-1]     # 翻成「第 0 行 = 图像顶部」
+    u0, v0, u1, v1 = uvb
+    du, dv = (u1 - u0) * pad, (v1 - v0) * pad
+    U0, U1 = max(0.0, u0 - du), min(1.0, u1 + du)
+    V0, V1 = max(0.0, v0 - dv), min(1.0, v1 + dv)
+    bx0, bx1 = int(U0 * W), max(int(U1 * W), int(U0 * W) + 2)
+    by0, by1 = int((1 - V1) * H), max(int((1 - V0) * H), int((1 - V1) * H) + 2)
+    patch = arr[by0:by1, bx0:bx1, :3]
+    ch, cw = patch.shape[:2]
+    p0 = int(ch * pad)
+    band = max(1, ch // 40)
+    top = patch[p0:p0 + band].reshape(-1, 3).mean(axis=0)
+    bot = patch[ch - p0 - band:ch - p0].reshape(-1, 3).mean(axis=0)
+    log(f"闭眼区块 {u0:.3f},{v0:.3f}->{u1:.3f},{v1:.3f} top={top[0]:.2f},{top[1]:.2f},{top[2]:.2f}")
+
+    out = np.zeros((size, size, 3), dtype=np.float32)
+    ys = np.linspace(0, 1, size, dtype=np.float32)
+    k = (ys * ys * (3 - 2 * ys))[:, None, None]
+    grad = top[None, None, :] * (1 - k) + bot[None, None, :] * k
+    out[:] = np.repeat(grad, size, axis=1)
+    # pad 边用原图（最近邻采样回填）
+    yy = np.clip((np.arange(size) / (size - 1) * (ch - 1)).astype(int), 0, ch - 1)
+    xx = np.clip((np.arange(size) / (size - 1) * (cw - 1)).astype(int), 0, cw - 1)
+    ring = patch[yy][:, xx]
+    q0 = int(size * pad)
+    mask = np.ones((size, size), dtype=bool)
+    mask[q0:size - q0, q0:size - q0] = False
+    out[mask] = ring[mask]
+    # 交接处轻微模糊，抹平硬边
+    sm = out.copy()
+    for _ in range(2):
+        sm[1:-1, 1:-1] = (sm[1:-1, 1:-1] * 4 + sm[:-2, 1:-1] + sm[2:, 1:-1]
+                          + sm[1:-1, :-2] + sm[1:-1, 2:]) / 8.0
+    edge = np.zeros((size, size), dtype=bool)
+    edge[q0 - 3:q0 + 3, :] = True
+    edge[size - q0 - 3:size - q0 + 3, :] = True
+    out[edge] = sm[edge]
+
+    im = bpy.data.images.new(f"closed_{os.path.basename(out_png)}", size, size, alpha=False)
+    rgba = np.ones((size, size, 4), dtype=np.float32)
+    rgba[:, :, :3] = np.clip(out, 0, 1)
+    im.pixels.foreach_set(rgba[::-1].ravel())
+    im.filepath_raw = out_png
+    im.file_format = "PNG"
+    im.save()
+    im.colorspace_settings.name = "sRGB"
+    bpy.data.images.remove(src)
+    return im, (U0, V0, U1, V1)
+
+
+def _make_patch_grid(name, x0, x1, z0, z1, face, rig, mat, uv_rect, rows=8, cols=8, off=0.0009):
+    """覆盖 (x0..x1, z0..z1) 的贴脸网格，UV 铺满给的那块矩形。"""
+    verts, faces, uvs = [], [], []
+    for r in range(rows + 1):
+        z = z0 + (z1 - z0) * r / rows
+        for c in range(cols + 1):
+            x = x0 + (x1 - x0) * c / cols
+            verts.append((x, _face_y_near(face, x, z, off), z))
+            uvs.append((uv_rect[0] + (uv_rect[2] - uv_rect[0]) * c / cols,
+                        uv_rect[1] + (uv_rect[3] - uv_rect[1]) * r / rows))
+    for r in range(rows):
+        for c in range(cols):
+            i = r * (cols + 1) + c
+            faces.append((i, i + 1, i + cols + 2, i + cols + 1))
+    faces = [tuple(reversed(f)) for f in faces]
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces)
+    me.update()
+    uvl = me.uv_layers.new(name="UVMap")
+    for poly in me.polygons:
+        for li in poly.loop_indices:
+            uvl.data[li].uv = uvs[me.loops[li].vertex_index]
+    ob = bpy.data.objects.new(name, me)
+    bpy.context.scene.collection.objects.link(ob)
+    me.materials.append(mat)
+    vg = ob.vertex_groups.new(name="DEF-spine.006")
+    vg.add(list(range(len(me.vertices))), 1.0, "REPLACE")
+    md = ob.modifiers.new("Armature", "ARMATURE")
+    md.object = rig
+    ob.parent = rig
+    ob.matrix_parent_inverse = rig.matrix_world.inverted()
+    return ob
+
+
+def _grad_mat(name, rgb, rough=0.95, emit=0.26, top=0.80, bot=1.04):
+    """带纵向明暗的肤色材质：上沿压暗（眉骨投影）、下沿略提亮，卡片的平面感就没了。"""
+    mat = _flat_mat(name, rgb, rough, emit)
+    nt = mat.node_tree
+    bsdf = next(n for n in nt.nodes if n.type == "BSDF_PRINCIPLED")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    ramp.color_ramp.elements[0].position = 0.0
+    ramp.color_ramp.elements[0].color = (top, top, top, 1)
+    ramp.color_ramp.elements[1].position = 1.0
+    ramp.color_ramp.elements[1].color = (bot, bot, bot, 1)
+    mix = nt.nodes.new("ShaderNodeMixRGB")
+    mix.blend_type = "MULTIPLY"
+    mix.inputs["Fac"].default_value = 1.0
+    mix.inputs["Color1"].default_value = (*rgb, 1)
+    nt.links.new(tc.outputs["Generated"], sep.inputs["Vector"])
+    nt.links.new(sep.outputs["Z"], ramp.inputs["Fac"])
+    nt.links.new(ramp.outputs["Color"], mix.inputs["Color2"])
+    nt.links.new(mix.outputs["Color"], bsdf.inputs["Base Color"])
+    return mat
+
+
+def _atlas_image(part):
+    """从件的材质里取那张 atlas 图（脸材质只有 Image Texture → Principled 一条链）。"""
+    for m in part.data.materials:
+        if m and m.use_nodes:
+            for n in m.node_tree.nodes:
+                if n.type == "TEX_IMAGE" and n.image:
+                    return n.image
+    return None
+
+
+def _skin_block_uv(img, size=1024, blk=88):
+    """在 atlas 上找一块「低方差 + 够亮」的皮肤矩形，返回 UV 矩形。
+
+    卡片直接用单色永远贴在皮肤上会有可见边；映射到一块真皮肤上，颜色/纹理就接得上。
+    """
+    small = img.copy()
+    small.scale(size, size)
+    px = list(small.pixels)
+    best = None
+    for gy in range(0, size - blk, blk // 2):
+        for gx in range(0, size - blk, blk // 2):
+            rs = gs = bs = 0.0
+            mn, mx = 9.0, -9.0
+            step = 8
+            for yy in range(gy, gy + blk, step):
+                for xx in range(gx, gx + blk, step):
+                    o = (yy * size + xx) * 4
+                    r, g, b = px[o], px[o + 1], px[o + 2]
+                    lum = 0.299 * r + 0.587 * g + 0.114 * b
+                    mn = min(mn, lum); mx = max(mx, lum)
+                    rs += r; gs += g; bs += b
+            n = len(range(gy, gy + blk, step)) * len(range(gx, gx + blk, step))
+            lum = (0.299 * rs + 0.587 * gs + 0.114 * bs) / n
+            if lum < 0.62 or (mx - mn) > 0.06:
+                continue
+            score = (mx - mn) + abs(lum - 0.80) * 0.5
+            if best is None or score < best[0]:
+                best = (score, gx / size, gy / size, (gx + blk) / size, (gy + blk) / size, lum)
+    bpy.data.images.remove(small)
+    if best is None:
+        return None
+    log(f"皮肤块 uv=({best[1]:.3f},{best[2]:.3f})-({best[3]:.3f},{best[4]:.3f}) 亮度 {best[5]:.2f}")
+    return best[1:5]
+
+
+def _tex_mat(name, src_mat, emit=0.30):
+    """复制脸材质并加自发光（同一张图既做 Base Color 又做 Emission）——卡片贴图版。"""
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    bsdf = nt.nodes.get("Principled BSDF")
+    tex = None
+    for n in src_mat.node_tree.nodes:
+        if n.type == "TEX_IMAGE":
+            tex = nt.nodes.new("ShaderNodeTexImage")
+            tex.image = n.image
+            break
+    if tex is not None:
+        nt.links.new(tex.outputs["Color"], bsdf.inputs["Base Color"])
+        nt.links.new(tex.outputs["Color"], bsdf.inputs["Emission Color"])
+    bsdf.inputs["Roughness"].default_value = 0.95
+    for k in ("Specular IOR Level", "Specular"):
+        if k in bsdf.inputs:
+            bsdf.inputs[k].default_value = 0.15
+            break
+    bsdf.inputs["Emission Strength"].default_value = emit
+    return m
+
+
+def _face_y_near(face, x, z, off=0.0010):
+    """脸面在 (x,z) 处最近顶点的 y，再往镜头方向让 off。卡片逐顶点贴到脸上用。
+
+    `_face_y_at()` 取的是半径内最靠前的顶点，逐顶点用会出阶梯；这里取最近顶点，
+    配合更多环的椭圆盘就能贴合脸面的弧度，卡片自身的明暗梯度也跟着对上，边界才不显。
+    """
+    best_d, best_y = 1e9, 0.0
+    for v in face.data.vertices:
+        d = (v.co.x - x) ** 2 + (v.co.z - z) ** 2
+        if d < best_d:
+            best_d, best_y = d, v.co.y
+    return best_y - off
+
+
 def _make_card(name, cx, cz, w, h, y, uv, rig, bone="DEF-spine.006", rows=4, cols=5, curve=0.0):
     """造一张贴着脸的薄卡片（网格），UV 全取同一点 → 纯色，跟随头部骨。"""
     verts, faces = [], []
@@ -1006,7 +1230,15 @@ def _make_card(name, cx, cz, w, h, y, uv, rig, bone="DEF-spine.006", rows=4, col
     uvl = me.uv_layers.new(name="UVMap")
     for poly in me.polygons:
         for li in poly.loop_indices:
-            uvl.data[li].uv = uv
+            vi = me.loops[li].vertex_index
+            if uv_rect is None:
+                uvl.data[li].uv = uv
+            else:                       # 盘面 (x,z) 归一化后铺到 atlas 的矩形块上 → 带皮肤纹理而非纯色
+                u0, v0, u1, v1 = uv_rect
+                sx = (verts[vi][0] - (cx - w * 0.5)) / max(w, 1e-9)
+                sz = (verts[vi][2] - (cz - h * 0.5)) / max(h, 1e-9)
+                uvl.data[li].uv = (u0 + min(max(sx, 0.0), 1.0) * (u1 - u0),
+                                   v0 + min(max(sz, 0.0), 1.0) * (v1 - v0))
     ob = bpy.data.objects.new(name, me)
     bpy.context.scene.collection.objects.link(ob)
     vg = ob.vertex_groups.new(name=bone)
@@ -1043,7 +1275,8 @@ def _flat_mat(name, rgb, rough=0.92, emit=0.0):
     return m
 
 
-def _make_disc(name, cx, cz, w, h, y, uv, rig, bone="DEF-spine.006", rings=3, segs=24, curve=0.0025, mat=None):
+def _make_disc(name, cx, cz, w, h, y, uv, rig, bone="DEF-spine.006", rings=3, segs=24, curve=0.0025, mat=None,
+               uv_rect=None):
     """椭圆盘（眼睑/口腔卡片）：同心环 + 扇形，边缘圆润，UV 全取同一点 → 纯色。"""
     verts = [(cx, y, cz)]
     for r in range(1, rings + 1):
@@ -1073,7 +1306,15 @@ def _make_disc(name, cx, cz, w, h, y, uv, rig, bone="DEF-spine.006", rings=3, se
     uvl = me.uv_layers.new(name="UVMap")
     for poly in me.polygons:
         for li in poly.loop_indices:
-            uvl.data[li].uv = uv
+            vi = me.loops[li].vertex_index
+            if uv_rect is None:
+                uvl.data[li].uv = uv
+            else:                       # 盘面 (x,z) 归一化后铺到 atlas 的矩形块上 → 带皮肤纹理而非纯色
+                u0, v0, u1, v1 = uv_rect
+                sx = (verts[vi][0] - (cx - w * 0.5)) / max(w, 1e-9)
+                sz = (verts[vi][2] - (cz - h * 0.5)) / max(h, 1e-9)
+                uvl.data[li].uv = (u0 + min(max(sx, 0.0), 1.0) * (u1 - u0),
+                                   v0 + min(max(sz, 0.0), 1.0) * (v1 - v0))
     ob = bpy.data.objects.new(name, me)
     bpy.context.scene.collection.objects.link(ob)
     vg = ob.vertex_groups.new(name=bone)
@@ -1216,7 +1457,7 @@ def _darkest_uv(parts, max_verts=500):
     return best_uv
 
 
-def add_face_morphs(parts, rig):
+def add_face_morphs(parts, rig, out_dir=None):
     """贴图脸做眨眼/口型的正解：补「眼睑卡片」「口腔卡片」，靠形态键伸缩。
 
     本件五官全画在 8K atlas 上（隐藏 eye_*/mouth_* 几何后画面无变化，实测），
@@ -1240,38 +1481,71 @@ def add_face_morphs(parts, rig):
         skin_uv = _sample_uv(face, Vector((0.0, -0.075, fz0 + 0.72 * fh)))
         eyel_z = fz0 + 0.235 * fh
         skin_rgb = _color_at_point(face, (0.0, 0.0, eyel_z + 0.10 * fh), rad=0.045)
-        skin_rgb = tuple(0.75 * c + 0.25 * w for c, w in zip(skin_rgb, (0.95, 0.88, 0.86)))   # 提亮降饱和：打光会把脸洗白，卡片直接用 atlas 原色会偏艳
+        # 提亮降饱和：打光会把脸洗白，卡片直接用 atlas 原色会偏艳；系数与自发光按渲染实测配平
+        skin_rgb = tuple(0.60 * c + 0.40 * w for c, w in zip(skin_rgb, (0.92, 0.89, 0.85)))
+        # 下面这组系数是按「Standard 视图变换 + 本场景三点光」实测配平的：卡片中心与眼下皮肤
+        # 的渲染值差 <0.01，边缘才不会显出一道浅色描边。
+        skin_rgb = (skin_rgb[0] * 0.908, skin_rgb[1] * 0.941, skin_rgb[2] * 0.776)
         log(f"眼睑肤色 {skin_rgb[0]:.2f},{skin_rgb[1]:.2f},{skin_rgb[2]:.2f}")
-        mat_skin = _flat_mat("card_skin", skin_rgb, 0.95, emit=0.28)   # 眼窝被刘海压暗，补一点自发光才和脸颊同调
-        mat_lash = _flat_mat("card_lash", (skin_rgb[0] * 0.52, skin_rgb[1] * 0.38, skin_rgb[2] * 0.44), 0.85, emit=0.12)
+        mat_skin = _grad_mat("card_skin", skin_rgb, 0.95, emit=0.26)   # 眼窝被刘海压暗，补自发光才和脸颊同调
+        mat_lash = _flat_mat("card_lash", (0.15, 0.085, 0.10), 0.85, emit=0.03)
+        skin_rect = None
+        mat_crease = _flat_mat("card_crease", tuple(c * 0.92 for c in skin_rgb), 0.90, emit=0.28)
         inner_uv = _darkest_uv([o for o in parts if not o.name.startswith(("eyelid_", "lash_", "mouth_inner"))])
         mat_mouth = _flat_mat("card_mouth", (0.13, 0.075, 0.085), 0.9, emit=0.05)
         for side, sgn in (("R", -1), ("L", 1)):
-            cx = sgn * 0.21 * fw
-            cz = fz0 + 0.235 * fh
-            w = 0.155 * fw
-            h = 0.165 * fh
+            # 眼睑做成「上边齐、下边弯」的胶囊，而不是整颗椭圆：
+            # 椭圆的四条边都会压在皮肤上，怎么看都是贴了个蛋；胶囊的上边界对齐画出来的上睫毛，
+            # 下边界就是闭眼的那条弧线，左右边界落在眼角睫毛汇聚处。
+            iris = bpy.data.objects.get(f"iris_{side}")
+            up = bpy.data.objects.get(f"lash_upper_{side}")
+            lo = bpy.data.objects.get(f"lash_lower_{side}")
+            if iris is not None:
+                ixs = [v.co.x for v in iris.data.vertices]
+                izs = [v.co.z for v in iris.data.vertices]
+                cx = (max(ixs) + min(ixs)) / 2
+                ew, eh = max(ixs) - min(ixs), max(izs) - min(izs)
+            else:
+                cx, ew, eh = sgn * 0.21 * fw, 0.115 * fw, 0.175 * fh
+            ztop = (max(v.co.z for v in up.data.vertices) + 0.0012) if up else (0.8795 + eh * 0.55)
+            zbot = (min(v.co.z for v in lo.data.vertices) - 0.0080) if lo else (0.8795 - eh * 0.55)
+            w = ew + 0.010
+            h = ztop - zbot
+            cz = (ztop + zbot) / 2
             cy = _face_y_at(face, cx, cz)
-            card = _make_disc(f"eyelid_{side}", cx, cz, w * 1.06, h * 0.92, cy,
-                              skin_uv, rig, curve=0.0, mat=mat_skin)
-            lash = _make_disc(f"lash_{side}", cx, cz - h * 0.40, w * 0.94, h * 0.13,
-                              cy - 0.0015, skin_uv, rig, curve=0.0, rings=2, segs=18, mat=mat_lash)
-            for v in lash.data.vertices:          # 中间下垂 1.6mm，读作闭眼的弧线而非直杠
-                t = min(abs(v.co.x - cx) / (w * 0.47), 1.0)
-                v.co.z -= 0.0016 * (1.0 - t * t)
-            top = cz + h * 0.44
+            card = _make_disc(f"eyelid_{side}", cx, cz, w, h, cy, skin_uv, rig,
+                              curve=0.0, rings=4, segs=28, mat=mat_skin)
+            for v in card.data.vertices:            # 上边界压平，藏进画好的上睫毛里
+                if v.co.z > ztop:
+                    v.co.z = ztop
+                # 逐顶点贴脸：用半径内最靠前的皮肤顶点再往前让 3mm。
+                # 只取「最近顶点」在下眼睑这种大曲率处会算到脸颊凸起后面，卡片下半截被脸吃掉，
+                # 画好的虹膜就从下沿漏出来。
+                v.co.y = _face_y_at(face, v.co.x, v.co.z, radius=0.012)
+            lash = _make_disc(f"lash_{side}", cx, zbot + 0.0122, w * 0.94, 0.0036,
+                              cy - 0.0026, skin_uv, rig, curve=0.0, rings=2, segs=24, mat=mat_lash)
+            crease = None
+            lz = zbot + 0.0122
+            for c_, ang, taper in ((lash, 0.0018, 0.62),):
+                for v in c_.data.vertices:          # 中间下垂成弧、两端收尖 → 读作闭眼的弯线
+                    t = min(abs(v.co.x - cx) / (w * 0.47), 1.0)
+                    v.co.z -= ang * (1.0 - t * t)
+                    if c_ is lash:
+                        v.co.z = lz + (v.co.z - lz) * (1.0 - taper * t * t)
+                    v.co.y = _face_y_at(face, v.co.x, v.co.z, radius=0.012) - 0.0012
+            top = ztop - 0.0002
             for c in (card, lash):
                 c.shape_key_add(name="Basis", from_mix=False)
                 k = c.shape_key_add(name="blink", from_mix=False)
                 kh = c.shape_key_add(name="blink_half", from_mix=False)
                 for i, v in enumerate(c.data.vertices):
-                    full = v.co.copy()                       # 完全铺开（闭眼）
-                    shut = full.copy(); shut.z = top - 0.0003  # 收成睫毛线上一条细边
+                    full = v.co.copy()
+                    shut = full.copy(); shut.z = top
                     c.data.shape_keys.key_blocks["Basis"].data[i].co = shut
                     k.data[i].co = full
-                    half = shut + (full - shut) * 0.68        # 半闭：眼睑盖到 68%，只留下方一小条眼白/睫毛
+                    half = shut + (full - shut) * 0.68
                     t = min(abs(v.co.x - cx) / max(w * 0.5, 1e-6), 1.0)
-                    half.z -= 0.0004 + 0.0024 * (1.0 - t * t)  # 中段下压成弧，避免半闭时是一条直线横切
+                    half.z -= 0.0004 + 0.0018 * (1.0 - t * t)
                     kh.data[i].co = half
                 for kb in c.data.shape_keys.key_blocks:
                     kb.value = 0.0
@@ -1393,7 +1667,7 @@ def split_into_parts(m, rig, tag, out_dir):
         o.parent = rig
         o.matrix_parent_inverse = rig.matrix_world.inverted()
 
-    morph_keys = add_face_morphs(parts, rig)
+    morph_keys = add_face_morphs(parts, rig, OUT_PNG_DIR["p"])
 
     # 拆件工程里不留原始整网格（否则与 53 件完全重叠，渲染会花斑）
     bpy.data.objects.remove(m, do_unlink=True)
@@ -1410,6 +1684,7 @@ def split_into_parts(m, rig, tag, out_dir):
 
 def main():
     a = parse_args()
+    OUT_PNG_DIR["p"] = a.get("out_dir") or "."
     m = import_and_canonicalize(a["obj"])
     co, info = measure(m)
     arm = build_metarig(m, info["height"], info)
