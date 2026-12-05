@@ -205,61 +205,381 @@
  "knee_z": 0.2307,
  "split": {
   "parts": 53,
-  "glb_bytes": 17894128,
+  "glb_bytes": 17893532,
   "names": [
-   "part_00_toe_L",
-   "part_01_upper_arm_R",
-   "part_02_spine",
-   "part_03_spine_002",
-   "part_04_hand_L",
-   "part_05_spine_001",
-   "part_06_hand_R",
-   "part_07_spine_006",
-   "part_08_spine_006",
-   "part_09_spine_002",
-   "part_10_spine_006",
-   "part_11_spine_006",
-   "part_12_spine_006",
-   "part_13_shoulder_R",
-   "part_14_spine_002",
-   "part_15_upper_arm_L",
-   "part_16_upper_arm_R",
-   "part_17_spine_003",
-   "part_18_foot_R",
-   "part_19_spine_005",
-   "part_20_spine_002",
-   "part_21_upper_arm_R",
-   "part_22_upper_arm_L",
-   "part_23_foot_L",
-   "part_24_foot_R",
-   "part_25_foot_L",
-   "part_26_upper_arm_L",
-   "part_27_toe_R",
-   "part_28_spine_006",
-   "part_29_upper_arm_R",
-   "part_30_foot_L",
-   "part_31_foot_R",
-   "part_32_foot_L",
-   "part_33_foot_R",
-   "part_34_foot_R",
-   "part_35_foot_L",
-   "part_36_spine_006",
-   "part_37_spine_006",
-   "part_38_upper_arm_L",
-   "part_39_upper_arm_R",
-   "part_40_upper_arm_L",
-   "part_41_foot_L",
-   "part_42_spine_006",
-   "part_43_spine_006",
-   "part_44_spine_006",
-   "part_45_spine_006",
-   "part_46_spine_006",
-   "part_47_spine_006",
-   "part_48_spine_006",
-   "part_49_spine_006",
-   "part_50_spine_006",
-   "part_51_spine_006",
-   "part_52_spine_006"
+   "skirt",
+   "neck_head",
+   "obi_bow_01",
+   "body",
+   "face",
+   "face_line_05",
+   "face_line_03",
+   "face_line_08",
+   "face_line_06",
+   "face_line_04",
+   "face_line_07",
+   "face_line_10",
+   "face_line_11",
+   "arm_L",
+   "face_line_12",
+   "face_line_13",
+   "face_line_09",
+   "kimono_01",
+   "arm_R",
+   "kimono_02",
+   "detail",
+   "shoe_R_03",
+   "obi_bow_02",
+   "kimono_03",
+   "hair_cap",
+   "obi_band",
+   "hair_tail_L",
+   "hair_tail_R",
+   "sleeve_trim_R_01",
+   "sleeve_trim_R_02",
+   "shoe_L_01",
+   "shoe_R_01",
+   "sleeve_trim_L_03",
+   "sleeve_trim_L_02",
+   "hair_bun_R",
+   "sleeve_trim_L_01",
+   "face_detail",
+   "shoe_R_02",
+   "shoe_L_04",
+   "shoe_L_02",
+   "shoe_R_05",
+   "sleeve_trim_L_04",
+   "sleeve_trim_R_04",
+   "shoe_R_06",
+   "shoe_L_05",
+   "sleeve_trim_R_03",
+   "sleeve_trim_L_05",
+   "shoe_R_04",
+   "shoe_L_03",
+   "face_line_01",
+   "face_line_02",
+   "hair_bun_L",
+   "shoe_L_06"
+  ],
+  "manifest": [
+   {
+    "name": "skirt",
+    "group": "skirt",
+    "label": "裙摆外层",
+    "verts": 1800
+   },
+   {
+    "name": "neck_head",
+    "group": "neck_head",
+    "label": "颈与头",
+    "verts": 1345
+   },
+   {
+    "name": "obi_bow_01",
+    "group": "obi_bow",
+    "label": "腰带蝴蝶结",
+    "verts": 1088
+   },
+   {
+    "name": "body",
+    "group": "body",
+    "label": "躯干与腿",
+    "verts": 3994
+   },
+   {
+    "name": "face",
+    "group": "face",
+    "label": "面部",
+    "verts": 1152
+   },
+   {
+    "name": "face_line_05",
+    "group": "face_line",
+    "label": "五官细件",
+    "verts": 28
+   },
+   {
+    "name": "face_line_03",
+    "group": "face_line",
+    "label": "五官细件",
+    "verts": 29
+   },
+   {
+    "name": "face_line_08",
+    "group": "face_line",
+    "label": "五官细件",
+    "verts": 24
+   },
+   {
+    "name": "face_line_06",
+    "group": "face_line",
+    "label": "五官细件",
+    "verts": 25
+   },
+   {
+    "name": "face_line_04",
+    "group": "face_line",
+    "label": "五官细件",
+    "verts": 29
+   },
+   {
+    "name": "face_line_07",
+    "group": "face_line",
+    "label": "五官细件",
+    "verts": 25
+   },
+   {
+    "name": "face_line_10",
+    "group": "face_line",
+    "label": "五官细件",
+    "verts": 15
+   },
+   {
+    "name": "face_line_11",
+    "group": "face_line",
+    "label": "五官细件",
+    "verts": 15
+   },
+   {
+    "name": "arm_L",
+    "group": "arm",
+    "label": "手臂与袖（含手）",
+    "verts": 1556
+   },
+   {
+    "name": "face_line_12",
+    "group": "face_line",
+    "label": "五官细件",
+    "verts": 15
+   },
+   {
+    "name": "face_line_13",
+    "group": "face_line",
+    "label": "五官细件",
+    "verts": 15
+   },
+   {
+    "name": "face_line_09",
+    "group": "face_line",
+    "label": "五官细件",
+    "verts": 22
+   },
+   {
+    "name": "kimono_01",
+    "group": "kimono",
+    "label": "和服上身",
+    "verts": 2555
+   },
+   {
+    "name": "arm_R",
+    "group": "arm",
+    "label": "手臂与袖（含手）",
+    "verts": 1548
+   },
+   {
+    "name": "kimono_02",
+    "group": "kimono",
+    "label": "和服上身",
+    "verts": 1633
+   },
+   {
+    "name": "detail",
+    "group": "detail",
+    "label": "细节件",
+    "verts": 319
+   },
+   {
+    "name": "shoe_R_03",
+    "group": "shoe",
+    "label": "凉鞋",
+    "verts": 159
+   },
+   {
+    "name": "obi_bow_02",
+    "group": "obi_bow",
+    "label": "腰带蝴蝶结",
+    "verts": 277
+   },
+   {
+    "name": "kimono_03",
+    "group": "kimono",
+    "label": "和服上身",
+    "verts": 1555
+   },
+   {
+    "name": "hair_cap",
+    "group": "hair_cap",
+    "label": "头顶与后发",
+    "verts": 561
+   },
+   {
+    "name": "obi_band",
+    "group": "obi_band",
+    "label": "腰带",
+    "verts": 401
+   },
+   {
+    "name": "hair_tail_L",
+    "group": "hair_tail",
+    "label": "马尾",
+    "verts": 387
+   },
+   {
+    "name": "hair_tail_R",
+    "group": "hair_tail",
+    "label": "马尾",
+    "verts": 382
+   },
+   {
+    "name": "sleeve_trim_R_01",
+    "group": "sleeve_trim",
+    "label": "袖口花边",
+    "verts": 454
+   },
+   {
+    "name": "sleeve_trim_R_02",
+    "group": "sleeve_trim",
+    "label": "袖口花边",
+    "verts": 242
+   },
+   {
+    "name": "shoe_L_01",
+    "group": "shoe",
+    "label": "凉鞋",
+    "verts": 229
+   },
+   {
+    "name": "shoe_R_01",
+    "group": "shoe",
+    "label": "凉鞋",
+    "verts": 358
+   },
+   {
+    "name": "sleeve_trim_L_03",
+    "group": "sleeve_trim",
+    "label": "袖口花边",
+    "verts": 168
+   },
+   {
+    "name": "sleeve_trim_L_02",
+    "group": "sleeve_trim",
+    "label": "袖口花边",
+    "verts": 238
+   },
+   {
+    "name": "hair_bun_R",
+    "group": "hair_bun",
+    "label": "丸子发髻",
+    "verts": 647
+   },
+   {
+    "name": "sleeve_trim_L_01",
+    "group": "sleeve_trim",
+    "label": "袖口花边",
+    "verts": 376
+   },
+   {
+    "name": "face_detail",
+    "group": "face_detail",
+    "label": "五官小件",
+    "verts": 159
+   },
+   {
+    "name": "shoe_R_02",
+    "group": "shoe",
+    "label": "凉鞋",
+    "verts": 186
+   },
+   {
+    "name": "shoe_L_04",
+    "group": "shoe",
+    "label": "凉鞋",
+    "verts": 112
+   },
+   {
+    "name": "shoe_L_02",
+    "group": "shoe",
+    "label": "凉鞋",
+    "verts": 183
+   },
+   {
+    "name": "shoe_R_05",
+    "group": "shoe",
+    "label": "凉鞋",
+    "verts": 108
+   },
+   {
+    "name": "sleeve_trim_L_04",
+    "group": "sleeve_trim",
+    "label": "袖口花边",
+    "verts": 88
+   },
+   {
+    "name": "sleeve_trim_R_04",
+    "group": "sleeve_trim",
+    "label": "袖口花边",
+    "verts": 86
+   },
+   {
+    "name": "shoe_R_06",
+    "group": "shoe",
+    "label": "凉鞋",
+    "verts": 103
+   },
+   {
+    "name": "shoe_L_05",
+    "group": "shoe",
+    "label": "凉鞋",
+    "verts": 103
+   },
+   {
+    "name": "sleeve_trim_R_03",
+    "group": "sleeve_trim",
+    "label": "袖口花边",
+    "verts": 158
+   },
+   {
+    "name": "sleeve_trim_L_05",
+    "group": "sleeve_trim",
+    "label": "袖口花边",
+    "verts": 79
+   },
+   {
+    "name": "shoe_R_04",
+    "group": "shoe",
+    "label": "凉鞋",
+    "verts": 153
+   },
+   {
+    "name": "shoe_L_03",
+    "group": "shoe",
+    "label": "凉鞋",
+    "verts": 154
+   },
+   {
+    "name": "face_line_01",
+    "group": "face_line",
+    "label": "五官细件",
+    "verts": 97
+   },
+   {
+    "name": "face_line_02",
+    "group": "face_line",
+    "label": "五官细件",
+    "verts": 94
+   },
+   {
+    "name": "hair_bun_L",
+    "group": "hair_bun",
+    "label": "丸子发髻",
+    "verts": 647
+   },
+   {
+    "name": "shoe_L_06",
+    "group": "shoe",
+    "label": "凉鞋",
+    "verts": 74
+   }
   ]
  },
  "deform_bones": 73,

@@ -11,8 +11,8 @@
 | `bind_koharu_obj8k.glb` | 17.8 MB，mesh 1 / skin 1 / joints 73 / 4 影响 / 无动画 |
 | `bind_koharu_obj8k_split.blend` | **拆件版**工程：53 个独立对象，共用一套骨架与权重 |
 | `bind_koharu_obj8k_split.glb` | 17.9 MB，meshes 53 / primitives 53 / **skin 1（73 joints 共享）** / 无动画 |
-| `bind_koharu_obj8k.json` | landmark、体检读数、拆件名表 |
-| `三视图.png` / `姿势测试.png` / `拆件着色.png` | 静置三视图、抬腿+脚部+大腿特写、按岛着色（拆件形态） |
+| `bind_koharu_obj8k.json` | landmark、体检读数、拆件名册（`split.manifest`：名字/分组/中文标签/顶点数） |
+| `三视图.png` / `姿势测试.png` / `拆件分组.png` / `拆件版三视角.png` | 静置三视图、抬腿/脚部/大腿特写、按语义分组着色、拆件版带贴图 3/4 视角 |
 
 ## 做法
 
@@ -32,8 +32,23 @@
 
 ## 拆件版怎么来的
 
-`--split` 时把整网格按连通块 `separate(type='LOOSE')` 拆成 53 个对象，每件保留同名顶点组与骨架修改器，按主导骨命名（`part_00_DEF-spine_006` 这类）。
-导出后 glTF 合并为 **1 个 skin + 53 个 primitive**：引擎里仍然是一件一件的网格块，但共享同一套 73 joints，不需要 53 套骨骼。
+`--split` 时把整网格按连通块 `separate(type='LOOSE')` 拆成 53 个对象，每件保留同名顶点组与骨架修改器，**按语义命名**（不是按骨名自动编号）：
+
+| 分组 | 命名样例 | 件数 | 判据 |
+| --- | --- | --- | --- |
+| 躯干与腿 | `body` | 1 | 跨中线、最低点接近地面 |
+| 和服上身 | `kimono_01..03` | 3 | 跨中线、上沿 >0.62H |
+| 裙摆外层 | `skirt` | 1 | 跨中线、0.38–0.55H 起、上沿 <0.62H |
+| 腰带 / 蝴蝶结 | `obi_band` / `obi_bow_01..02` | 1 / 2 | 腰高细环带 / 中线前后凸出 |
+| 手臂与袖 | `arm_L` `arm_R` | 2 | 单侧、x 跨度 >0.15 |
+| 颈与头 / 面部 | `neck_head` / `face` | 1 / 1 | z>0.80H，按顶点数与 y 深度区分 |
+| 头发 | `hair_cap` `hair_bun_L/R` `hair_tail_L/R` | 1/2/2 | 高处大体块 / z>0.93H 侧向球 / 长条下垂 |
+| 袖口花边 | `sleeve_trim_L_01..05` | 9 | 薄片（高度<0.05H）、肩高、单侧 |
+| 凉鞋 | `shoe_L_01..06` `shoe_R_01..06` | 12 | 整件低于 0.09H |
+| 五官细件 | `face_detail` `face_line_01..13` | 14 | 面部前方的小岛，按高度/厚度再分 |
+
+判据写在 `bind_obj8k.py` 的 `_part_slug()`，中文标签在 `PART_LABEL`，整张名册落在 json 的 `split.manifest`。
+导出后 glTF 合并为 **1 个 skin + 53 个 primitive**：引擎里仍是一件一件的网格块，但共享同一套 73 joints，不需要 53 套骨骼；节点名就是上面这些语义名（已核对 glb 内 53 个 mesh 节点）。
 
 ## 闸门
 
