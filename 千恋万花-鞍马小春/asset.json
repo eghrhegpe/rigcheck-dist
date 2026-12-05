@@ -32,7 +32,7 @@
  "bind": "ok",
  "known_limits": [
   "C路线重绑+动画(docs/755 §7.1):sym metarig模板+refit网格,LR镜像,35 DEF骨heat全覆盖,手指1088顶点刚性绑hand;idle/walk程序打键,walk缩幅0.42×过闸(9.88mm);动画挂接改active action不建NLA轨(glTF导出器NLA influence写0,重导入不blend;active action引擎按名驱动,walk_cycle实测15°抬腿);峰值124.7mm=DEF-spine几何必然",
-  "VRM 双形态交付(docs/755 §7.6.8):纯 humanoid VRM 已登记 vrm/vrm_mb/vrm_sha 三键(E1-E7 全过);spring bone 裙链建向朝上须倒转后定稿(v3 骨架+键待重导);sag=0 是建向反不是 collider 锁(重力方向探针翻案)"
+  "VRM 双形态交付(docs/755 §7.6.8/§7.6.9):纯 humanoid VRM 已登记 vrm/vrm_mb/vrm_sha 三键(E1-E7 全过);spring bone 版建向已倒挂(v4_down,链朝重力方向+外部 capsule 防穿,静止垂直到极限是正确态),动画键符号待随倒挂核对后定稿"
  ],
  "refs": {
   "character_art": "和服/参考图/权威源立绘/鞍马小春-原立绘.png",
