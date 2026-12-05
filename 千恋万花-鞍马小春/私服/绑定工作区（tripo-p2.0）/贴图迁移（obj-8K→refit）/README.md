@@ -3,7 +3,7 @@
 > 服役：**已退役（2026-12-05 当日）** —— 观感否决（UV 岛缝 6,432 / 软眼），改用 `../绑定工作区（obj-8K 重绑）/`（obj 原生 atlas 从零绑骨）。
 > 保留原因：`texture_transfer.py` 的跨拓扑投射链仍是通用工具，本目录作为该链的一次实跑记录与对照证据。
 > 入口工具：`_rigcheck/texture_transfer.py`（R46）
-> 源件：`rigcheck-assets/千恋万花-鞍马小春/和服/生成源（tripo3d-p2）/转换（obj-8K）/`（用户第 3 次上传的 tripo 转换包，已入库）
+> 源件：`rigcheck-assets/千恋万花-鞍马小春/私服/生成源（tripo3d-p2）/转换（obj-8K）/`（用户第 3 次上传的 tripo 转换包，已入库）
 
 ## 为什么需要这一层
 
@@ -35,7 +35,7 @@
 export PATH=/home/user/opt/blender-5.2.5-linux-x64:$PATH
 blender -b --factory-startup --python _rigcheck/texture_transfer.py -- \
   --blend "<koharu_tripo_refit_final.blend>" \
-  --obj   "../../../../rigcheck-assets/千恋万花-鞍马小春/和服/生成源（tripo3d-p2）/转换（obj-8K）/鞍马小春-和服-obj8K.obj" \
+  --obj   "../../../../rigcheck-assets/千恋万花-鞍马小春/私服/生成源（tripo3d-p2）/转换（obj-8K）/鞍马小春-和服-obj8K.obj" \
   --basecolor "...同目录/鞍马小春-和服-obj8K_basecolor.jpg" \
   --out-tex koharu_refit_texture_2k.png --res 2048 \
   --save-blend koharu_tripo_refit_final_8ktex.blend

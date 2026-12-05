@@ -4,31 +4,32 @@
  "source": "",
  "generated": "2026-12-05T07:02:45+08:00",
  "files": {
-  "blend": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.blend",
-  "glb": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb",
+  "blend": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.blend",
+  "glb": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb",
   "blend_mb": 2.6,
   "glb_mb": 38.0,
   "sha_stamped": "2026-12-01T07:59:15+08:00",
   "stage": "S4",
   "archived": {
-   "千恋万花-鞍马小春/和服/参考图/原始立绘/": "千恋万花-鞍马小春/和服/参考图/权威源立绘/",
-   "千恋万花-鞍马小春/和服/参考图/views/": "千恋万花-鞍马小春/和服/参考图/三视图输入源/",
-   "千恋万花-鞍马小春/和服/参考图/三视图输入源/T姿态_侧面.png": "千恋万花-鞍马小春/和服/参考图/三视图输入源/left.png",
-   "千恋万花-鞍马小春/和服/参考图/三视图输入源/T姿态_正面.png": "千恋万花-鞍马小春/和服/参考图/三视图输入源/front.png",
-   "千恋万花-鞍马小春/和服/参考图/三视图输入源/T姿态_背面.png": "千恋万花-鞍马小春/和服/参考图/三视图输入源/back.png",
-   "千恋万花-鞍马小春/和服/参考图/三视图输入源/鞍马小春-T姿态.png": "千恋万花-鞍马小春/和服/参考图/三视图输入源/tpose.png",
-   "千恋万花-鞍马小春/和服/参考图/三视图输入源/鞍马小春_T姿态_三视图.png": "千恋万花-鞍马小春/和服/参考图/整件三视图/鞍马小春_T姿态_三视图.png",
-   "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.glb": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_sym_animated.glb",
-   "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.blend": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_sym_animated.blend"
+  "千恋万花-鞍马小春/和服/": "千恋万花-鞍马小春/私服/",
+   "千恋万花-鞍马小春/私服/参考图/原始立绘/": "千恋万花-鞍马小春/私服/参考图/权威源立绘/",
+   "千恋万花-鞍马小春/私服/参考图/views/": "千恋万花-鞍马小春/私服/参考图/三视图输入源/",
+   "千恋万花-鞍马小春/私服/参考图/三视图输入源/T姿态_侧面.png": "千恋万花-鞍马小春/私服/参考图/三视图输入源/left.png",
+   "千恋万花-鞍马小春/私服/参考图/三视图输入源/T姿态_正面.png": "千恋万花-鞍马小春/私服/参考图/三视图输入源/front.png",
+   "千恋万花-鞍马小春/私服/参考图/三视图输入源/T姿态_背面.png": "千恋万花-鞍马小春/私服/参考图/三视图输入源/back.png",
+   "千恋万花-鞍马小春/私服/参考图/三视图输入源/鞍马小春-T姿态.png": "千恋万花-鞍马小春/私服/参考图/三视图输入源/tpose.png",
+   "千恋万花-鞍马小春/私服/参考图/三视图输入源/鞍马小春_T姿态_三视图.png": "千恋万花-鞍马小春/私服/参考图/整件三视图/鞍马小春_T姿态_三视图.png",
+   "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.glb": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_sym_animated.glb",
+   "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.blend": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_sym_animated.blend"
   },
   "blend_sha": "fd24430fc211ee0645c2e9db0fe0aeded93fe179913fd9432637cba729a21b39",
   "glb_sha": "95afd672610124333de64244b4b0cc00d77b4c53e21b95c49f81ce3b7c88da3f",
   "sha_src": "freeze",
-  "primary_outfit": "和服",
-  "vrm": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm.glb",
+  "primary_outfit": "私服",
+  "vrm": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm.glb",
   "vrm_mb": 38.0,
   "vrm_sha": "0dd2133c25873589eb1fd3fc494c0e7a3731e7ce5da24313f283806fd7e57ae5",
-  "vrm_spring": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm_spring.glb",
+  "vrm_spring": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm_spring.glb",
   "vrm_spring_mb": 38.1,
   "vrm_spring_sha": "57596f5490647f085d31f8edc6a860df26505d4b676ae1fa84921f8b4170e803"
  },
@@ -38,14 +39,14 @@
   "VRM 双形态交付(docs/755 §7.6.8-7.6.11):纯 humanoid VRM 已登记 vrm/vrm_mb/vrm_sha(E1-E7 全过);spring bone 版已登记 vrm_spring/vrm_spring_mb/vrm_spring_sha(v6:倒挂链+外部 capsule 防穿+真动画移植+链根挂 DEF-spine,E1-E7 全过、walk 裙摆 6° 侧摆被 spine 驱动;坐姿穿模 #1464 为已知盲区低优先)"
  ],
  "refs": {
-  "character_art": "和服/参考图/权威源立绘/鞍马小春-原立绘.png",
+  "character_art": "私服/参考图/权威源立绘/鞍马小春-原立绘.png",
   "outfits": {
-   "和服": {
+   "私服": {
     "views": {
-     "left": "和服/参考图/三视图输入源/left.png",
-     "front": "和服/参考图/三视图输入源/front.png",
-     "back": "和服/参考图/三视图输入源/back.png",
-     "tpose": "和服/参考图/三视图输入源/tpose.png"
+     "left": "私服/参考图/三视图输入源/left.png",
+     "front": "私服/参考图/三视图输入源/front.png",
+     "back": "私服/参考图/三视图输入源/back.png",
+     "tpose": "私服/参考图/三视图输入源/tpose.png"
     }
    }
   }
