@@ -24,11 +24,15 @@
   "blend_sha": "fd24430fc211ee0645c2e9db0fe0aeded93fe179913fd9432637cba729a21b39",
   "glb_sha": "95afd672610124333de64244b4b0cc00d77b4c53e21b95c49f81ce3b7c88da3f",
   "sha_src": "freeze",
-  "primary_outfit": "和服"
+  "primary_outfit": "和服",
+  "vrm": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm.glb",
+  "vrm_mb": 38.0,
+  "vrm_sha": "0dd2133c25873589eb1fd3fc494c0e7a3731e7ce5da24313f283806fd7e57ae5"
  },
  "bind": "ok",
  "known_limits": [
-  "C路线重绑+动画(docs/755 §7.1):sym metarig模板+refit网格,LR镜像,35 DEF骨heat全覆盖,手指1088顶点刚性绑hand;idle/walk程序打键,walk缩幅0.42×过闸(9.88mm);动画挂接改active action不建NLA轨(glTF导出器NLA influence写0,重导入不blend;active action引擎按名驱动,walk_cycle实测15°抬腿);峰值124.7mm=DEF-spine几何必然"
+  "C路线重绑+动画(docs/755 §7.1):sym metarig模板+refit网格,LR镜像,35 DEF骨heat全覆盖,手指1088顶点刚性绑hand;idle/walk程序打键,walk缩幅0.42×过闸(9.88mm);动画挂接改active action不建NLA轨(glTF导出器NLA influence写0,重导入不blend;active action引擎按名驱动,walk_cycle实测15°抬腿);峰值124.7mm=DEF-spine几何必然",
+  "VRM 双形态交付(docs/755 §7.6.8):纯 humanoid VRM 已登记(vrm/vrm_mb/vrm_sha 三键,E1-E7 全过);spring bone 版待参数联调(inside 配置作废、重力被 collider 锁死)"
  ],
  "refs": {
   "character_art": "和服/参考图/权威源立绘/鞍马小春-原立绘.png",
