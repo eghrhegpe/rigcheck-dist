@@ -851,10 +851,10 @@
  },
  "status": "PASS_WITH_LIMITS",
  "refs": {
-  "character_art": "私服/参考图/权威源立绘/丛雨-和服-原始立绘.png",
+  "character_art": "私服/参考图/权威源立绘/丛雨-私服-原始立绘.png",
   "outfits": {
    "私服": {
-    "character_art": "私服/参考图/权威源立绘/丛雨-和服-原始立绘.png",
+    "character_art": "私服/参考图/权威源立绘/丛雨-私服-原始立绘.png",
     "views": {
      "back": "私服/参考图/三视图输入源/back.png",
      "front": "私服/参考图/三视图输入源/front.png",
@@ -862,7 +862,7 @@
     }
    },
    "制服": {
-    "character_art": "制服/参考图/权威源立绘/丛雨-校服-原始立绘.png",
+    "character_art": "制服/参考图/权威源立绘/丛雨-制服-原始立绘.png",
     "views": {
      "back": "制服/参考图/三视图输入源/back.png",
      "front": "制服/参考图/三视图输入源/front.png",
@@ -871,7 +871,7 @@
     }
    },
    "寝間着": {
-    "character_art": "寝間着/参考图/权威源立绘/丛雨-居家服-原始立绘.png",
+    "character_art": "寝間着/参考图/权威源立绘/丛雨-寝間着-原始立绘.png",
     "views": {
      "tpose": "寝間着/参考图/三视图输入源/tpose.png",
      "left": "寝間着/参考图/三视图输入源/left.png",
