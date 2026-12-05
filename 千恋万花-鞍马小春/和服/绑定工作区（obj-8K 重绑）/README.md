@@ -112,11 +112,32 @@
 就是这样，被探针抓出来才发现）。现在 `add_face_morphs()` 末尾显式把每个键归零，并用探针把关：
 
 ```bash
-python _rigcheck/run.py morph "<glb>" \
-  --expect "eyelid_L=blink,blink_half;eyelid_R=blink,blink_half;lash_L=blink,blink_half;lash_R=blink,blink_half;mouth_inner=open,smile,o"
+# 单跑探针
+python _rigcheck/run.py morph "<glb>" --expect "<同上>"
+
+# 交付时并联：结构闸门 + 形态键探针同一次退出码（不传 --morph-expect 则行为不变）
+python _rigcheck/run.py gate "<glb>" --morph-expect \
+  "eyelid_L=blink,blink_half;eyelid_R=blink,blink_half;lash_L=blink,blink_half;lash_R=blink,blink_half;mouth_inner=open,smile,o"
 ```
 
 判读码：`MORPH_MISSING`（件没有 target）、`MORPH_NAME_MISMATCH`（键名对不上）、
 `MORPH_ACCESSOR_BAD`（target 顶点数与基础几何不一致，引擎会静默丢弃）、
 `MORPH_WEIGHT_NONZERO`（出厂就摆表情）、`MORPH_EXTRA`（不在预期清单但带键，仅 WARN）。
 回归测试：`python _rigcheck/test_glb_morph.py`（6 例合成 GLB，不依赖真树资产）。
+
+### 本轮踩到的两个坑（探针抓的）
+
+1. **默认权重 = 1**：Blender 5.x 里 `shape_key_add()` 新建键的 `value` 默认 1.0，导出成
+   `mesh.weights=[1,…]`——引擎里一打开模型就是闭眼张嘴，而所有本地截图都要手动摆键值，
+   所以肉眼完全看不出来。修法：`add_face_morphs()` 末尾把每个键显式归零。
+2. **卡片漏进导出清单**：卡片在 `_make_disc()` 里直接 link 进场景，但导出用的是 `parts`
+   选择集；漏了 `parts.append(card)` 时对象留在场景、glb 里少一件，`morph` 探针报
+   `MORPH_MISSING`（拆件从 58 掉到 57 才发现）。修法：`add_face_morphs()` 末尾硬拦——
+   场景里任何带形态键的 mesh 不在 `parts` 里就抛 `RuntimeError`。
+
+### 试过并放弃的：挑眉卡片
+
+思路是补一张肤色补丁盖住贴图画出的眉毛 + 一条眉形条上移。实测**上挑会被刘海完全挡住**，
+补丁反而在额头压出一块"创可贴"，眉形条只在刘海缝隙露一条浅灰细线，既读不出情绪又多了
+一层观感噪声。改做「压眉/皱眉」（内端下压 3.2mm）同样被刘海吃掉大半。结论：这个发型下
+眉毛方向的形态键不值得做，贴图脸的表情预算应留给眼睑与口型。

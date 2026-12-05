@@ -204,7 +204,7 @@
  "legs_ok": true,
  "knee_z": 0.2307,
  "split": {
-  "parts": 59,
+  "parts": 58,
   "glb_bytes": 17968468,
   "names": [
    "skirt",
@@ -264,7 +264,6 @@
    "lash_R",
    "eyelid_L",
    "lash_L",
-   "mouth_inner",
    "mouth_inner"
   ],
   "manifest": [
@@ -592,8 +591,7 @@
    "lash_R:blink_half,blink",
    "eyelid_L:blink_half,blink",
    "lash_L:blink_half,blink",
-   "mouth_inner:open,smile,o",
-   "mouth_inner:open(uv=0.682,0.699)"
+   "mouth_inner:open,smile,o"
   ]
  },
  "deform_bones": 73,
