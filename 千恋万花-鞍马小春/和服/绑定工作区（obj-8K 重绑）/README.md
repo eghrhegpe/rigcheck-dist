@@ -68,11 +68,11 @@
 
 本件五官**全部画在 8K atlas 上**——把 `eye_*`、`mouth_*` 全隐藏后渲染画面无任何变化，说明没有眼睑/口腔几何，压那两块"眼片"做眨眼必然无效（实测两版无变化）。因此按贴图脸的标准做法补 5 张卡片：
 
-| 件名 | 形态键 | Basis | 键值 1 |
+| 件名 | 形态键 | Basis | 键值 |
 | --- | --- | --- | --- |
-| `eyelid_L` / `eyelid_R` | `blink` | 收成上缘一条细边（藏在睫毛线下） | 铺满眼窝 → 读作闭眼 |
-| `lash_L` / `lash_R` | `blink` | 同上（细弧线） | 显出上下睫毛弧线，闭眼时给轮廓 |
-| `mouth_inner` | `open` / `smile` | 收成唇线下缘一条细边 | `open`：铺成椭圆；`smile`：拉宽 1.3 倍、压扁、嘴角上翘 |
+| `eyelid_L` / `eyelid_R` | `blink_half` / `blink` | 收成上缘一条细边（藏在睫毛线下） | 铺满眼窝 → 读作闭眼 |
+| `lash_L` / `lash_R` | `blink_half` / `blink` | 同上（细弧线） | 显出上下睫毛弧线，闭眼时给轮廓 |
+| `mouth_inner` | `open` / `smile` / `o` | 收成唇线下缘一条细边 | `open`：铺成椭圆；`smile`：拉宽 1.3 倍、压扁、嘴角上翘；`o`：收成小圆口 |
 
 实现要点（`bind_obj8k.py` 的 `_make_disc()` / `add_face_morphs()`）：
 
@@ -84,7 +84,8 @@
 
 ![](面部形态键.png)
 
-左：中性　`blink=1`（闭眼）　`open=1`（张嘴）　`smile=1`（微笑）
+上排：中性 / `blink_half=1`（半闭，眼睑盖住 68%）/ `blink=1`（闭眼）
+下排：`open=1`（张嘴）/ `smile=1`（微笑）/ `o=1`（圆口）
 
 ## 五官 15 小件的语义名（已逐件核对）
 
@@ -103,3 +104,19 @@
 命名规则写在 `_refine_face_name()`：眉毛按 33×11 横条、眼珠按竖椭圆、睫毛按贴上/下缘的细条、高光按 3–4 mm 小点判定，侧别按 `cx` 正负（+x 为 L）。
 
 > 注意：`lash_L`/`lash_R`（形态键卡片）与 `lash_upper_L`/`lash_lower_L`（贴图几何）是两套件，前者是后加的闭眼卡片，名字不同不冲突。
+
+### 形态键口径检查（`run.py morph`）
+
+卡片件最容易出的退化不是"没导出"，而是**默认权重不是 0**——Blender 5.x 里 `shape_key_add()`
+新建键的 `value` 默认是 1.0，导出成 `mesh.weights=[1]`，引擎一打开模型就是闭眼张嘴（本目录 v1
+就是这样，被探针抓出来才发现）。现在 `add_face_morphs()` 末尾显式把每个键归零，并用探针把关：
+
+```bash
+python _rigcheck/run.py morph "<glb>" \
+  --expect "eyelid_L=blink,blink_half;eyelid_R=blink,blink_half;lash_L=blink,blink_half;lash_R=blink,blink_half;mouth_inner=open,smile,o"
+```
+
+判读码：`MORPH_MISSING`（件没有 target）、`MORPH_NAME_MISMATCH`（键名对不上）、
+`MORPH_ACCESSOR_BAD`（target 顶点数与基础几何不一致，引擎会静默丢弃）、
+`MORPH_WEIGHT_NONZERO`（出厂就摆表情）、`MORPH_EXTRA`（不在预期清单但带键，仅 WARN）。
+回归测试：`python _rigcheck/test_glb_morph.py`（6 例合成 GLB，不依赖真树资产）。
