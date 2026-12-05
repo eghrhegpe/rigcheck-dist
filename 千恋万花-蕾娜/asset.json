@@ -1,0 +1,82 @@
+{
+ "asset": "千恋万花-蕾娜",
+ "kind": "character",
+ "source": "",
+ "generated": "2026-12-04T23:10:00+08:00",
+ "files": {
+  "blend": null,
+  "glb": "千恋万花-蕾娜/生成源（混元3d-3.0）/蕾娜-混元v1.glb",
+  "blend_mb": null,
+  "glb_mb": 30.0,
+  "glb_sha": "374a16609b9f82608ff7c48b9df1149b2250e66a7ffb1035538d6f8a1d879660",
+  "sha_src": "freeze",
+  "stage_gen": "G4",
+  "stage": "S1"
+ },
+ "bind": "-",
+ "known_limits": [
+  "G4 台账化：混元v1 单件（59,854 tri / 连通块1 / 边界边0 / 非流形0），s3gate PASS_WITH_LIMITS（UV岛1,437>200禁采样取色；面朝+Z待facing复核；关节quad流0%绑前需remesh或补二级骨链）；贴图生成端直给4张4096²PBR，不走投影链；绑骨后由 deliver 链整份重建",
+  "仅素材/G4 入库：只有参考图与生成源，无绑定件"
+ ],
+ "checks": {
+  "s3gate": {
+   "verdict": "PASS_WITH_LIMITS",
+   "rc": 0,
+   "tool_rev": 1,
+   "src_file": "蕾娜-混元v1.obj",
+   "src_sha256": "195b4cc9bc840c10",
+   "checks": [
+    {
+     "code": "UV_GATE",
+     "level": "PASS_WITH_LIMITS",
+     "detail": "43,397 条 vt；UV 岛 1,437（>200 禁采样型取色/反投）",
+     "action": ""
+    },
+    {
+     "code": "FACING",
+     "level": "PASS_WITH_LIMITS",
+     "detail": "面朝 +Z（轴 HIGH·符号 MEDIUM，矢状面 θ=0.0° IoU 0.692 对比度 4.36，up=Y 身高 1.17m）",
+     "action": "候选 ['+Z'] → run.py objface \"rigcheck-assets\\千恋万花-蕾娜\\生成源（混元3d-3.0）\\蕾娜-混元v1.obj\" --render 出两图，或绑骨后 facing.py 复核"
+    },
+    {
+     "code": "JOINT_LOOPS",
+     "level": "PASS_WITH_LIMITS",
+     "detail": "全局四边面 0.0%，最差档 OK*｜膝 L quad 0%/密度 37.3｜肘 L quad 0%/密度 113.9｜肩 L quad 0%/密度 303.2",
+     "action": "带内 quad 流断裂/过稀：绑骨前先 remesh 或给该关节补二级骨链（173/174）"
+    }
+   ],
+   "readouts": {
+    "verts": 29813,
+    "faces": 59854,
+    "tri_equiv": 59854,
+    "components": 1,
+    "weld_components": 1,
+    "dup_verts": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "flip_edges": 0,
+    "uv_vt": 43397,
+    "uv_islands": 1437,
+    "parts_total": 1,
+    "shells": 1,
+    "shell_merges": 0,
+    "suspect": 0
+   }
+  }
+ },
+ "status": "PASS",
+ "refs": {
+  "character_art": "当地服饰/参考图/权威源立绘/蕾娜-原始立绘.png",
+  "outfits": {
+   "当地服饰": {
+    "character_art": "当地服饰/参考图/权威源立绘/蕾娜-原始立绘.png",
+    "views": {
+     "back": "当地服饰/参考图/三视图输入源/back.png",
+     "front": "当地服饰/参考图/三视图输入源/front.png",
+     "left": "当地服饰/参考图/三视图输入源/left.png",
+     "tpose": "当地服饰/参考图/三视图输入源/tpose.png"
+    }
+   }
+  }
+ }
+}

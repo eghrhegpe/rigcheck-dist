@@ -1,0 +1,33 @@
+{
+ "asset": "闪耀星骑士-静羽-心愿",
+ "kind": "character",
+ "source": "",
+ "generated": "2026-12-04T07:49:25+08:00",
+ "files": {
+  "blend": null,
+  "glb": "闪耀星骑士-静羽-心愿/生成源（混元3d-3.0）/静羽-混元v1.glb",
+  "blend_mb": null,
+  "glb_mb": 27.0,
+  "glb_sha": "089e3cf62ee81264379e02e930752cdea3659282c60567c15dce89638718cd59",
+  "sha_src": "freeze",
+  "stage_gen": "G4",
+  "stage": "S1"
+ },
+ "bind": "-",
+ "known_limits": [
+  "G4 台账化：四变体已登记（.work/variants 读数链），定版=绑骨换 v3（重绘1 观感第一但绑不动）；本 asset.json 由 G4 补入库建立，绑骨后由 deliver 链整份重建",
+  "仅素材/G4 入库：只有参考图与生成源，无绑定件"
+ ],
+ "status": "PASS",
+ "refs": {
+  "character_art": "魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png",
+  "outfits": {
+   "魔法少女": {
+    "character_art": "魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png",
+    "views": {
+     "tpose": "魔法少女/参考图/三视图输入源/tpose.png"
+    }
+   }
+  }
+ }
+}
