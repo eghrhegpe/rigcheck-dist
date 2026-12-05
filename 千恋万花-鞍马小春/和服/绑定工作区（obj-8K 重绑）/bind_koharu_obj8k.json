@@ -205,29 +205,29 @@
  "knee_z": 0.2307,
  "split": {
   "parts": 59,
-  "glb_bytes": 17948600,
+  "glb_bytes": 17952016,
   "names": [
    "skirt",
    "neck_head",
    "obi_bow_01",
    "body",
    "face",
-   "face_line_03",
-   "face_line_01",
-   "face_line_06",
-   "face_line_04",
-   "face_line_02",
-   "face_line_05",
-   "face_line_08",
-   "face_line_09",
+   "brow_tail_R",
+   "lash_upper_L",
+   "lash_lower_L",
+   "iris_R",
+   "lash_upper_R",
+   "lash_lower_R",
+   "glint_R_01",
+   "glint_L_01",
    "arm_L",
-   "face_line_10",
-   "face_line_11",
-   "face_line_07",
+   "glint_L_02",
+   "glint_R_02",
+   "iris_L",
    "kimono_01",
    "arm_R",
    "kimono_02",
-   "mouth_01",
+   "mouth_upper",
    "shoe_R_03",
    "obi_bow_02",
    "kimono_03",
@@ -243,7 +243,7 @@
    "sleeve_trim_L_02",
    "hair_bun_R",
    "sleeve_trim_L_01",
-   "mouth_02",
+   "mouth_lower",
    "shoe_R_02",
    "shoe_L_04",
    "shoe_L_02",
@@ -256,8 +256,8 @@
    "sleeve_trim_L_05",
    "shoe_R_04",
    "shoe_L_03",
-   "eye_R",
-   "eye_L",
+   "brow_R",
+   "brow_L",
    "hair_bun_L",
    "shoe_L_06",
    "eyelid_R",
@@ -299,51 +299,51 @@
     "verts": 1152
    },
    {
-    "name": "face_line_03",
-    "group": "face_line",
-    "label": "五官细件",
+    "name": "brow_tail_R",
+    "group": "brow_tail",
+    "label": "眉毛尾段",
     "verts": 28
    },
    {
-    "name": "face_line_01",
-    "group": "face_line",
-    "label": "五官细件",
+    "name": "lash_upper_L",
+    "group": "lash",
+    "label": "睫毛线",
     "verts": 29
    },
    {
-    "name": "face_line_06",
-    "group": "face_line",
-    "label": "五官细件",
+    "name": "lash_lower_L",
+    "group": "lash",
+    "label": "睫毛线",
     "verts": 24
    },
    {
-    "name": "face_line_04",
-    "group": "face_line",
-    "label": "五官细件",
+    "name": "iris_R",
+    "group": "iris",
+    "label": "眼珠",
     "verts": 25
    },
    {
-    "name": "face_line_02",
-    "group": "face_line",
-    "label": "五官细件",
+    "name": "lash_upper_R",
+    "group": "lash",
+    "label": "睫毛线",
     "verts": 29
    },
    {
-    "name": "face_line_05",
-    "group": "face_line",
-    "label": "五官细件",
+    "name": "lash_lower_R",
+    "group": "lash",
+    "label": "睫毛线",
     "verts": 25
    },
    {
-    "name": "face_line_08",
-    "group": "face_line",
-    "label": "五官细件",
+    "name": "glint_R_01",
+    "group": "glint",
+    "label": "眼中高光",
     "verts": 15
    },
    {
-    "name": "face_line_09",
-    "group": "face_line",
-    "label": "五官细件",
+    "name": "glint_L_01",
+    "group": "glint",
+    "label": "眼中高光",
     "verts": 15
    },
    {
@@ -353,21 +353,21 @@
     "verts": 1556
    },
    {
-    "name": "face_line_10",
-    "group": "face_line",
-    "label": "五官细件",
+    "name": "glint_L_02",
+    "group": "glint",
+    "label": "眼中高光",
     "verts": 15
    },
    {
-    "name": "face_line_11",
-    "group": "face_line",
-    "label": "五官细件",
+    "name": "glint_R_02",
+    "group": "glint",
+    "label": "眼中高光",
     "verts": 15
    },
    {
-    "name": "face_line_07",
-    "group": "face_line",
-    "label": "五官细件",
+    "name": "iris_L",
+    "group": "iris",
+    "label": "眼珠",
     "verts": 22
    },
    {
@@ -389,7 +389,7 @@
     "verts": 1633
    },
    {
-    "name": "mouth_01",
+    "name": "mouth_upper",
     "group": "mouth",
     "label": "嘴",
     "verts": 319
@@ -485,7 +485,7 @@
     "verts": 376
    },
    {
-    "name": "mouth_02",
+    "name": "mouth_lower",
     "group": "mouth",
     "label": "嘴",
     "verts": 159
@@ -563,15 +563,15 @@
     "verts": 154
    },
    {
-    "name": "eye_R",
-    "group": "eye",
-    "label": "眼片",
+    "name": "brow_R",
+    "group": "brow",
+    "label": "眉毛",
     "verts": 97
    },
    {
-    "name": "eye_L",
-    "group": "eye",
-    "label": "眼片",
+    "name": "brow_L",
+    "group": "brow",
+    "label": "眉毛",
     "verts": 94
    },
    {
@@ -592,7 +592,7 @@
    "lash_R:blink",
    "eyelid_L:blink",
    "lash_L:blink",
-   "mouth_inner:open",
+   "mouth_inner:open,smile",
    "mouth_inner:open(uv=0.682,0.699)"
   ]
  },
