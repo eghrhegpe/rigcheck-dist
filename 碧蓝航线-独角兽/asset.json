@@ -40,7 +40,8 @@
   "sha_src": "freeze",
   "primary_outfit": "幸福乐章",
   "deliverable_lost": "2026-12-04",
-  "stage_gen": "G4"
+  "stage_gen": "G4",
+  "gen_obj": "幸福乐章/生成源（tripo3d-p2）/贴图生成（4Kpbr）/独角兽-幸福乐章3-v1.obj"
  },
  "bind": "ok",
  "known_limits": [
