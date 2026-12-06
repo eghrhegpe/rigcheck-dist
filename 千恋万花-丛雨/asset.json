@@ -815,7 +815,13 @@
    "peak_bone": "DEF-upper_arm.L",
    "peak_axis": "X",
    "peak_deg": -45.0,
-   "peak_gt_edge": 1073
+   "peak_gt_edge": 1073,
+   "verdict_failed_poses": 162,
+   "verdict_caliber": "p99>gate 或 max>2×gate",
+   "failed_poses_p99": 13,
+   "failed_poses_spike": 162,
+   "verdict_src_probe": "probe_frame_congyu_sym.json",
+   "verdict_src_generated": "2026-11-29T17:27:52+08:00"
   },
   "deform_pose": {
    "named_pose_runs": 42,
