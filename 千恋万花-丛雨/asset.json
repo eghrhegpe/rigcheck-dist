@@ -676,7 +676,10 @@
  "bind": "ok",
  "known_limits": [
   "Tripo 重做线 v1（同芦花 116 管线）：Tripo 网格 50,956 tri + 自烘 8192 贴图直用 + smart_metarig + Rigify 73 形变骨；S2 单骨最坏 85mm（四件最优）；动画 idle 120f（3.1mm）+ walk 60f（32.6mm/156 条）+ angry_01 85f 重定向（39.7mm/160 条）；遗留：翻面冲突边 185/负体积块 9、46 拆件 2483 边界边",
-  "2026-11-29 ARP侧偏特征右臂深度崩→镜像左臂修（sym骨架，rest对称，idle 8.01mm真驱动）；sym骨架 DEF-upper_arm 单骨±45°最坏95mm 超线边几百条=商用同量级"
+  "2026-11-29 ARP侧偏特征右臂深度崩→镜像左臂修（sym骨架，rest对称，idle 8.01mm真驱动）；sym骨架 DEF-upper_arm 单骨±45°最坏95mm 超线边几百条=商用同量级",
+  "2026-12-07 T 原版（Tripo p2 和服3，50,956 tri）重绑线交付：congyu_tpose_p2_bind.blend，canonical VERDICT OK（skin 1.63×/hair 1.00×/cloth 2.31×、越区 749、权重和<0.9 0.1%、发滑移 15.6mm）；布料峰值 2.98×（p99.9 1.80×）@cloth_top_01 在 ±90° 扫描的最坏格，属连片前襟的权重上限（局部减/整体砍/band 平滑三试均更差），承接 ACCEPT_STRETCH_CLOTH=3.0",
+  "2026-12-07 同上：抬臂 90° 时袖口端面敞开一道口子=模型自带开口筒端（rest 可见），袖壳全硬单骨所致；改 @ramp 过渡保肩缝会把 skin 单格推到 2.07× 越 2.0 线，故保留全硬",
+  "2026-12-07 同上：发滑移 15.6mm 依赖 head_01 绑刚体；长发滑移阈值 20mm 未按长发重定"
  ],
  "geometry": {
   "vertices": 31878,
