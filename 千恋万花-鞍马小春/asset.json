@@ -7,11 +7,11 @@
   "blend": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.blend",
   "glb": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb",
   "blend_mb": 2.6,
-  "glb_mb": 38.0,
-  "sha_stamped": "2026-12-01T07:59:15+08:00",
+  "glb_mb": 12.8,
+  "sha_stamped": "2026-12-06T12:44:38+08:00",
   "stage": "S4",
   "archived": {
-  "千恋万花-鞍马小春/和服/": "千恋万花-鞍马小春/私服/",
+   "千恋万花-鞍马小春/和服/": "千恋万花-鞍马小春/私服/",
    "千恋万花-鞍马小春/私服/参考图/原始立绘/": "千恋万花-鞍马小春/私服/参考图/权威源立绘/",
    "千恋万花-鞍马小春/私服/参考图/views/": "千恋万花-鞍马小春/私服/参考图/三视图输入源/",
    "千恋万花-鞍马小春/私服/参考图/三视图输入源/T姿态_侧面.png": "千恋万花-鞍马小春/私服/参考图/三视图输入源/left.png",
@@ -23,15 +23,25 @@
    "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.blend": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_sym_animated.blend"
   },
   "blend_sha": "fd24430fc211ee0645c2e9db0fe0aeded93fe179913fd9432637cba729a21b39",
-  "glb_sha": "95afd672610124333de64244b4b0cc00d77b4c53e21b95c49f81ce3b7c88da3f",
-  "sha_src": "freeze",
+  "glb_sha": "8f95c9c790719d65c24655928c012f81e85a88820d1776d468ad99e963fa1e5e",
+  "sha_src": "relink",
   "primary_outfit": "私服",
   "vrm": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm.glb",
   "vrm_mb": 38.0,
   "vrm_sha": "0dd2133c25873589eb1fd3fc494c0e7a3731e7ce5da24313f283806fd7e57ae5",
   "vrm_spring": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm_spring.glb",
   "vrm_spring_mb": 38.1,
-  "vrm_spring_sha": "57596f5490647f085d31f8edc6a860df26505d4b676ae1fa84921f8b4170e803"
+  "vrm_spring_sha": "57596f5490647f085d31f8edc6a860df26505d4b676ae1fa84921f8b4170e803",
+  "glb_tex": {
+   "pack": "内嵌 鞍马小春-带贴图.glb",
+   "res": "4096x4096",
+   "channels": {
+    "basecolor": {
+     "res": "4096x4096",
+     "sha256": "91dba52b67990e35c82c7a2bfdc4f6279ff2374a0e686ab75b4245affa66dcb8"
+    }
+   }
+  }
  },
  "bind": "ok",
  "known_limits": [

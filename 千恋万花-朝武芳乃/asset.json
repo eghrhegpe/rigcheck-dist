@@ -7,11 +7,11 @@
   "blend": "千恋万花-朝武芳乃/制服/绑定工作区（tripo-p2.0）/fangnai_sym_animated.blend",
   "glb": "千恋万花-朝武芳乃/制服/绑定工作区（tripo-p2.0）/fangnai_sym_animated.glb",
   "blend_mb": 2.9,
-  "glb_mb": 4.4,
+  "glb_mb": 10.3,
   "blend_sha": "e82b9c21a0e5a279cf9e51f233bd842085eea69c01c508b9db4ac60205271076",
-  "glb_sha": "b9d896a9a681d73407af3a1e9d662a8ba4f2e05b4697478dbe5b5e2bdc2dcb9e",
-  "sha_src": "stamped",
-  "sha_stamped": "2026-12-01T07:59:15+08:00",
+  "glb_sha": "1e5c7970c0e31d02bf7439720fabd8c2531ed856bd2bb629e7ea1ce8f591aaec",
+  "sha_src": "relink",
+  "sha_stamped": "2026-12-06T12:44:38+08:00",
   "gen_outfit": "私服",
   "gen_version": "v4",
   "gen_fbx": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/智能网格/v4/朝武芳乃-私服-v4.fbx",
@@ -22,10 +22,10 @@
     "blend": "千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.blend",
     "glb": "千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.glb",
     "blend_mb": 2.1,
-    "glb_mb": 16.6,
+    "glb_mb": 6.7,
     "blend_sha": "c279471316c481ecb51e4b86401cdc2dfc134939591449263c94a2423b99d1d0",
-    "glb_sha": "8274ca2c8960c1e28bfc5afaf492907c23d9aea196748646a65888eb598fb732",
-    "sha_src": "freeze",
+    "glb_sha": "74d224ba3e0e5dbc06b5568b8a3af2e669d973c7346e6c0e234c05e122c26ef1",
+    "sha_src": "relink",
     "bind": "ok",
     "status": "PASS_WITH_LIMITS",
     "generated": "2026-12-01T23:36:04+08:00",
@@ -302,16 +302,39 @@
      "animations": [],
      "morph_targets": 0
     },
-    "stage": "S4"
+    "stage": "S4",
+    "sha_stamped": "2026-12-06T12:44:38+08:00",
+    "glb_tex": {
+     "pack": "贴图生成（2Kpbr）",
+     "res": "2048x2048",
+     "channels": {
+      "basecolor": {
+       "res": "2048x2048",
+       "sha256": "bdb9b563721423fdbd937d28232d3ac5b3406d634b22c6e58eccba001452dc23"
+      },
+      "normal": {
+       "res": "2048x2048",
+       "sha256": "49b7ddbaa36008af0511e3833643ed8ef9d3dab2b2bd3c052da3799de4124100"
+      },
+      "rough": {
+       "res": "2048x2048",
+       "sha256": "33b7b99c1eb850e0d2bf4cb536ee4594acd1af56417b1225f28753d865cdca64"
+      },
+      "metal": {
+       "res": "2048x2048",
+       "sha256": "eb6ab4361e9a3fa75e0353e515ced813c658f5ebad11396919e9990ead380cea"
+      }
+     }
+    }
    },
    "寝衣装": {
     "blend": "千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.blend",
     "glb": "千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.glb",
     "blend_mb": 2.0,
-    "glb_mb": 15.2,
+    "glb_mb": 15.9,
     "blend_sha": "30299a13779a0b6d65db950bb037839a1519142adfc052e5b015fe77cd4d9ae9",
-    "glb_sha": "1479b1deb6d2efa9d8a31a7adc1eaa793a439e3bb81edd4d68981defe4de6932",
-    "sha_src": "freeze",
+    "glb_sha": "c6985b8e69d18086fe3262f94219742a0244b602d055db347aa1c27a0f82c84d",
+    "sha_src": "relink",
     "bind": "ok",
     "status": "PASS_WITH_LIMITS",
     "generated": "2026-12-02T00:22:43+08:00",
@@ -594,13 +617,36 @@
      "animations": [],
      "morph_targets": 0
     },
-    "stage": "S4"
+    "stage": "S4",
+    "sha_stamped": "2026-12-06T12:44:38+08:00",
+    "glb_tex": {
+     "pack": "贴图生成",
+     "res": "4096x4096",
+     "channels": {
+      "basecolor": {
+       "res": "4096x4096",
+       "sha256": "8c9c6444e208d292660d52d5466aca5eea8f526bdd6dd5712e285f529d019ce7"
+      },
+      "normal": {
+       "res": "2048x2048",
+       "sha256": "d107786af9632c59ba892cb7c06d289dc313bc928acfdeb8bb23ca44c9b6ea6f"
+      },
+      "rough": {
+       "res": "4096x4096",
+       "sha256": "6e00d24c10ca6ea5ff05410341ef2b8ce8c4ec858c742f03e64324e0b6bc40a5"
+      },
+      "metal": {
+       "res": "4096x4096",
+       "sha256": "cd261ad48180486bae35ab8d057eb517fd04e58de0c4f233c2f3888c3d2c4db0"
+      }
+     }
+    }
    }
   },
   "stage": "S4",
   "archived": {
-  "千恋万花-朝武芳乃/校服/": "千恋万花-朝武芳乃/制服/",
-  "千恋万花-朝武芳乃/居家服/": "千恋万花-朝武芳乃/寝衣装/",
+   "千恋万花-朝武芳乃/校服/": "千恋万花-朝武芳乃/制服/",
+   "千恋万花-朝武芳乃/居家服/": "千恋万花-朝武芳乃/寝衣装/",
    "千恋万花-朝武芳乃/寝衣装/参考图/原始立绘/": "千恋万花-朝武芳乃/寝衣装/参考图/权威源立绘/",
    "千恋万花-朝武芳乃/寝衣装/参考图/views/": "千恋万花-朝武芳乃/寝衣装/参考图/三视图输入源/",
    "千恋万花-朝武芳乃/制服/参考图/原始立绘/": "千恋万花-朝武芳乃/制服/参考图/权威源立绘/",
@@ -622,7 +668,29 @@
    "千恋万花-朝武芳乃/绑定成品/朝武芳乃-居家服-v4-4k_rigged.glb": "千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.glb",
    "千恋万花-朝武芳乃/绑定成品/朝武芳乃-居家服-v4-4k_rigged.blend": "千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.blend"
   },
-  "stage_gen": "G4"
+  "stage_gen": "G4",
+  "glb_tex": {
+   "pack": "贴图生成（2Kpbr）",
+   "res": "2048x2048",
+   "channels": {
+    "basecolor": {
+     "res": "2048x2048",
+     "sha256": "bbebe1723f11318bffa445a070d19dd1e1eda19e2f2717a7e443d00558739caf"
+    },
+    "normal": {
+     "res": "2048x2048",
+     "sha256": "04dbd00169680a8fa9c8153e150596fa59218a89ef19884bfab20f9266ed4790"
+    },
+    "rough": {
+     "res": "2048x2048",
+     "sha256": "e4a9b1f98d7ff562625f2990afe8dc1e1939850a516e3a6a4f96663f9b97e045"
+    },
+    "metal": {
+     "res": "2048x2048",
+     "sha256": "949c3c72fcf9f014b032b3adbbcb53f8e278a49b69aff71bda0bc7e0c236ba02"
+    }
+   }
+  }
  },
  "bind": "ok",
  "known_limits": [

@@ -7,16 +7,16 @@
   "blend": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
   "glb": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.glb",
   "blend_mb": 11.4,
-  "glb_mb": 6.7,
-  "sha_src": "stamped",
+  "glb_mb": 8.3,
+  "sha_src": "relink",
   "primary_outfit": "常服",
   "stage": "S4",
   "vrm": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_vrm.glb",
   "vrm_mb": 6.7,
   "blend_sha": "41a8d2a4774873b2c67d9643f84412632fc0942302a16bea041f359e327b88e1",
-  "glb_sha": "0a62e9c059514884a66716bebb8e7170f67908204d83e9c994412f7b9e3ccdfc",
+  "glb_sha": "85cfce28f3e56fdbd56d9e3566a3e59bd59c8b2b1d72f4a16396ae7bc88b900b",
   "vrm_sha": "0d5bba9b300d5453174c7afa32fe87a4b010e0665ff16c70fcf6e2559383baf7",
-  "sha_stamped": "2026-12-02T19:44:19+08:00",
+  "sha_stamped": "2026-12-06T12:44:38+08:00",
   "archived": {
    "永不枯萎的世界与终焉之花-莲/常服/参考图/原始立绘/": "永不枯萎的世界与终焉之花-莲/常服/参考图/权威源立绘/",
    "永不枯萎的世界与终焉之花-莲/常服/参考图/views/": "永不枯萎的世界与终焉之花-莲/常服/参考图/三视图输入源/",
@@ -29,7 +29,29 @@
    "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_animated.blend": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
    "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_vrm.glb": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_vrm.glb"
   },
-  "stage_gen": "G4"
+  "stage_gen": "G4",
+  "glb_tex": {
+   "pack": "贴图生成（2Kpbr）",
+   "res": "2048x2048",
+   "channels": {
+    "basecolor": {
+     "res": "2048x2048",
+     "sha256": "c1e66e7f248de5c03961196d6aea9ba3b2e0629da3b8a81d17c70a044e9daf65"
+    },
+    "normal": {
+     "res": "2048x2048",
+     "sha256": "8f4cea1bd21fae95af979929f125dc2e6093ccf69cac7039be8cd8ca29dd5c68"
+    },
+    "rough": {
+     "res": "2048x2048",
+     "sha256": "93c1c8df92376b5db7324f247ddb6022b46f7ac43c7e389366796dde9e2b487c"
+    },
+    "metal": {
+     "res": "2048x2048",
+     "sha256": "729aee8f033743117c0a49e9b1677e831cae46ce90dda4bcdde4e0320a08ec6b"
+    }
+   }
+  }
  },
  "bind": "-",
  "known_limits": [

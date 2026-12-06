@@ -7,21 +7,21 @@
   "blend": "千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/congyu_sym_animated.blend",
   "glb": "千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/congyu_sym_animated.glb",
   "blend_mb": 2.9,
-  "glb_mb": 3.2,
+  "glb_mb": 7.2,
   "blend_sha": "c7d339ff334f9e0a443874e515b44ca699c4b67ba31a28d4e5e2ea7cdfbfa997",
-  "glb_sha": "ed005377a8b0ede71adac70740df4fbb5fa75f6f017cd3f98c4b06c903d2dc30",
-  "sha_src": "stamped",
-  "sha_stamped": "2026-12-01T07:59:14+08:00",
+  "glb_sha": "1abe0c91a176e1f4028ad0bd04eead5e04d95cfa29cb698414227fd5f5cea1da",
+  "sha_src": "relink",
+  "sha_stamped": "2026-12-06T12:44:38+08:00",
   "primary_outfit": "私服",
   "outfits": {
    "制服": {
     "blend": "千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.blend",
     "glb": "千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.glb",
     "blend_mb": 2.0,
-    "glb_mb": 18.5,
+    "glb_mb": 19.3,
     "blend_sha": "31c0b75f9a82420956cfc0a79fae3137667ebc2749d943cc6972061fc6941a7c",
-    "glb_sha": "e7da0bb9c3e9e0970992f80639d0758c433b2a412eb4ad8001206495a254ea85",
-    "sha_src": "freeze",
+    "glb_sha": "a8598ba441de0b7e53839d873b0d0d43dba5b3d325b503d6e6afa4160cc9ce7f",
+    "sha_src": "relink",
     "bind": "ok",
     "status": "PASS_WITH_LIMITS",
     "generated": "2026-12-02T01:33:42+08:00",
@@ -285,16 +285,39 @@
      "animations": [],
      "morph_targets": 0
     },
-    "stage": "S4"
+    "stage": "S4",
+    "sha_stamped": "2026-12-06T12:44:38+08:00",
+    "glb_tex": {
+     "pack": "智能网格",
+     "res": "4096x4096",
+     "channels": {
+      "basecolor": {
+       "res": "4096x4096",
+       "sha256": "41e97bb8fbecaebbc1c56612a57ad07150e417dae4f79af4e49ef88b2790a7d0"
+      },
+      "normal": {
+       "res": "4096x4096",
+       "sha256": "ad00fc2ec900b86e61dede49338527d1acea398d9d5a846bb6802772e3c9d076"
+      },
+      "rough": {
+       "res": "4096x4096",
+       "sha256": "515e1672f5eb8a5af0b74947947a333621d45293e4630e77a946430b06cc8daa"
+      },
+      "metal": {
+       "res": "4096x4096",
+       "sha256": "723f9aaf7eeafd76db61a5267762981a19f77aaecbaa95f3c3df53bbb697e2c4"
+      }
+     }
+    }
    },
    "刀服": {
     "blend": "千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.blend",
     "glb": "千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.glb",
     "blend_mb": 2.1,
-    "glb_mb": 7.5,
+    "glb_mb": 7.8,
     "blend_sha": "66e9ff6f06cbff4a5fd40a267bdba05b2d4ee34a85c9f560e51e655f3fd130c3",
-    "glb_sha": "9c6f6a397400f4f543d851810411d0ed63c0e37c175694a7b9c038b4f4dc0b84",
-    "sha_src": "freeze",
+    "glb_sha": "fd7dea7a73afac3e408cd0c2b0f2a4184ed7379f13259a0fed997d84bb79bfef",
+    "sha_src": "relink",
     "bind": "ok",
     "status": "PASS_WITH_LIMITS",
     "generated": "2026-12-02T01:48:25+08:00",
@@ -567,15 +590,38 @@
      "animations": [],
      "morph_targets": 0
     },
-    "stage": "S4"
+    "stage": "S4",
+    "sha_stamped": "2026-12-06T12:44:38+08:00",
+    "glb_tex": {
+     "pack": "智能网格",
+     "res": "2048x2048",
+     "channels": {
+      "basecolor": {
+       "res": "2048x2048",
+       "sha256": "00a495e8225bd0fec426aceb383c88fb3cfd38df629345b35ad6881b51153576"
+      },
+      "normal": {
+       "res": "2048x2048",
+       "sha256": "985f128a026bc6271d8cdd9e19e59b38b85919b2973d62d10ad789af2962a8db"
+      },
+      "rough": {
+       "res": "2048x2048",
+       "sha256": "d6dbdb4399ee3b79a8deb6a04819ebbf4111027692e9fbd3831aebdbb8f16ce5"
+      },
+      "metal": {
+       "res": "2048x2048",
+       "sha256": "ec4c52c9d52e8e49907b63bb92b158a953fbbd5c01b4b79e7d30584871aa37a1"
+      }
+     }
+    }
    }
   },
   "stage": "S5",
   "archived": {
-  "千恋万花-丛雨/校服/": "千恋万花-丛雨/制服/",
-  "千恋万花-丛雨/神刀服/": "千恋万花-丛雨/刀服/",
-  "千恋万花-丛雨/居家服/": "千恋万花-丛雨/寝間着/",
-  "千恋万花-丛雨/和服/": "千恋万花-丛雨/私服/",
+   "千恋万花-丛雨/校服/": "千恋万花-丛雨/制服/",
+   "千恋万花-丛雨/神刀服/": "千恋万花-丛雨/刀服/",
+   "千恋万花-丛雨/居家服/": "千恋万花-丛雨/寝間着/",
+   "千恋万花-丛雨/和服/": "千恋万花-丛雨/私服/",
    "千恋万花-丛雨/私服/参考图/原始立绘/": "千恋万花-丛雨/私服/参考图/权威源立绘/",
    "千恋万花-丛雨/私服/参考图/views/": "千恋万花-丛雨/私服/参考图/三视图输入源/",
    "千恋万花-丛雨/寝間着/参考图/原始立绘/": "千恋万花-丛雨/寝間着/参考图/权威源立绘/",
@@ -603,7 +649,29 @@
    "千恋万花-丛雨/绑定成品/congyu_jindoufu_v4.glb": "千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.glb",
    "千恋万花-丛雨/绑定成品/congyu_jindoufu_v4.blend": "千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.blend"
   },
-  "stage_gen": "G4"
+  "stage_gen": "G4",
+  "glb_tex": {
+   "pack": "贴图生成（2Kpbr）",
+   "res": "2048x2048",
+   "channels": {
+    "basecolor": {
+     "res": "2048x2048",
+     "sha256": "bb18aa22b32771812cf7eadd29ab2a094c23be535fb540f3e8a194b3f98dd9fd"
+    },
+    "normal": {
+     "res": "2048x2048",
+     "sha256": "0323f77175f0a15810c5c2ca4bcb9261f0bc5a9b850198dadd328fee8e425bce"
+    },
+    "rough": {
+     "res": "2048x2048",
+     "sha256": "9984fb4e35f0524a07f9b56692221e5d8fb4bc075423f3f20d7242f32c2c1c50"
+    },
+    "metal": {
+     "res": "2048x2048",
+     "sha256": "ca4d9db9521d1d493934be6b2e18aa1371975e3ba30131fc30867434ba05f9af"
+    }
+   }
+  }
  },
  "bind": "ok",
  "known_limits": [
