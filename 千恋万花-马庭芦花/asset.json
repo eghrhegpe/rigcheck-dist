@@ -7,15 +7,15 @@
   "blend": "千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.blend",
   "glb": "千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.glb",
   "blend_mb": 3.0,
-  "glb_mb": 10.2,
+  "glb_mb": 24.5,
   "blend_sha": "2d3e438c7ebb5750e39166325d0028d7fa0b20cbd9f576b9e74ef69bb2ed9230",
-  "glb_sha": "af87868acf73f52945fa3a4b2b28afbb83e7c0799a532142f22c2e79acde4bc5",
-  "sha_src": "stamped",
-  "sha_stamped": "2026-12-01T07:59:15+08:00",
+  "glb_sha": "a047bb7ea2ed35036eee5718ff8d47ef3655a41dea9f09468d81a93074ac34ee",
+  "sha_src": "relink",
+  "sha_stamped": "2026-12-06T12:44:38+08:00",
   "primary_outfit": "私服",
   "stage": "S5",
   "archived": {
-  "千恋万花-马庭芦花/和服/": "千恋万花-马庭芦花/私服/",
+   "千恋万花-马庭芦花/和服/": "千恋万花-马庭芦花/私服/",
    "千恋万花-马庭芦花/私服/参考图/原始立绘/": "千恋万花-马庭芦花/私服/参考图/权威源立绘/",
    "千恋万花-马庭芦花/私服/参考图/views/": "千恋万花-马庭芦花/私服/参考图/三视图输入源/",
    "千恋万花-马庭芦花/私服/参考图/三视图输入源/马庭芦花_T姿势_back.png": "千恋万花-马庭芦花/私服/参考图/三视图输入源/back.png",
@@ -24,7 +24,29 @@
    "千恋万花-马庭芦花/绑定成品/luhua_sym_animated.glb": "千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.glb",
    "千恋万花-马庭芦花/绑定成品/luhua_sym_animated.blend": "千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.blend"
   },
-  "stage_gen": "G4"
+  "stage_gen": "G4",
+  "glb_tex": {
+   "pack": "贴图生成（8Kpbr）",
+   "res": "8192x8192",
+   "channels": {
+    "basecolor": {
+     "res": "8192x8192",
+     "sha256": "52dbeb49e3832d4cdb9e511454cb5d9be71fe87764d7e0d88931f5bc1ea2b6be"
+    },
+    "normal": {
+     "res": "4096x4096",
+     "sha256": "a6f1e3535d974e7281823edf11281043609915d7dab8f974077c2376729ee139"
+    },
+    "rough": {
+     "res": "4096x4096",
+     "sha256": "4918ba54bf91af18660c22699bb1a3c72765913ce3781490566e42f0c94893d2"
+    },
+    "metal": {
+     "res": "4096x4096",
+     "sha256": "9333cf8e607ebc5cb34f4125a5bc571a11e563cc04edf25af343933209ceefd1"
+    }
+   }
+  }
  },
  "bind": "ok",
  "known_limits": [
@@ -206,7 +228,13 @@
    "peak_bone": "DEF-upper_arm.L",
    "peak_axis": "X",
    "peak_deg": -45.0,
-   "peak_gt_edge": 997
+   "peak_gt_edge": 997,
+   "verdict_failed_poses": 201,
+   "verdict_caliber": "p99>gate 或 max>2×gate",
+   "failed_poses_p99": 4,
+   "failed_poses_spike": 201,
+   "verdict_src_probe": "probe_frame_luhua_sym.json",
+   "verdict_src_generated": "2026-11-29T17:28:08+08:00"
   },
   "deform_pose": {
    "named_pose_runs": 42,

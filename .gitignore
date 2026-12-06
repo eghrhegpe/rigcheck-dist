@@ -7,3 +7,6 @@ in/
 *.obj
 *.fbx
 *.zip
+
+# 账本写入前的备份（texstamp/relink --stamp 生成），不入库
+*.json.bak

@@ -40,7 +40,8 @@
   "sha_src": "freeze",
   "primary_outfit": "幸福乐章",
   "deliverable_lost": "2026-12-04",
-  "stage_gen": "G4"
+  "stage_gen": "G4",
+  "gen_obj": "幸福乐章/生成源（tripo3d-p2）/贴图生成（4Kpbr）/独角兽-幸福乐章3-v1.obj"
  },
  "bind": "ok",
  "known_limits": [
@@ -213,7 +214,13 @@
    "peak_bone": "DEF-upper_arm.L",
    "peak_axis": "Z",
    "peak_deg": 45.0,
-   "peak_gt_edge": 85
+   "peak_gt_edge": 85,
+   "verdict_failed_poses": 76,
+   "verdict_caliber": "p99>gate 或 max>2×gate",
+   "failed_poses_p99": 0,
+   "failed_poses_spike": 76,
+   "verdict_src_probe": "碧蓝-指针今日probe.json",
+   "verdict_src_generated": "2026-12-02T13:13:54+08:00"
   },
   "deform_pose": {
    "named_pose_runs": 42,

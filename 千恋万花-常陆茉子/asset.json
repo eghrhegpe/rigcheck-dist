@@ -7,21 +7,21 @@
   "blend": "千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.blend",
   "glb": "千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.glb",
   "blend_mb": 10.0,
-  "glb_mb": 9.2,
+  "glb_mb": 22.8,
   "blend_sha": "2db98d1e41997aee13776da0d0af46f96b50a4d2b57273769cc2b644ee6b6ea6",
-  "glb_sha": "8a27c31655e79d9140de95b5b4e22ab223036cf48ccd42f8f5e1757a5b1f3526",
-  "sha_src": "stamped",
-  "sha_stamped": "2026-12-01T07:59:15+08:00",
+  "glb_sha": "0fa05c125001d52fcf91edc325e5391d5c3f86288454e76f6b2b4970d333381c",
+  "sha_src": "relink",
+  "sha_stamped": "2026-12-06T12:44:38+08:00",
   "primary_outfit": "制服",
   "outfits": {
    "忍者服": {
     "blend": "千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.blend",
     "glb": "千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.glb",
     "blend_mb": 1.9,
-    "glb_mb": 18.5,
+    "glb_mb": 19.4,
     "blend_sha": "9bde1eaff17293260315c0464b6c5a6429ecff4b3ea11ad22f898c32c1ca20da",
-    "glb_sha": "e05a604591bdaa512c61814fa8620d77386231cc2dda4fc3946aba6ace4b398a",
-    "sha_src": "freeze",
+    "glb_sha": "82a94d7576f1cb3549a4094c182db1e9f8307fa72839179be983a7dac26302e7",
+    "sha_src": "relink",
     "bind": "ok",
     "status": "PASS_WITH_LIMITS",
     "generated": "2026-12-02T04:19:51+08:00",
@@ -284,16 +284,39 @@
      "animations": [],
      "morph_targets": 0
     },
-    "stage": "S4"
+    "stage": "S4",
+    "sha_stamped": "2026-12-06T12:44:38+08:00",
+    "glb_tex": {
+     "pack": "贴图生成（4Kpbr）",
+     "res": "4096x4096",
+     "channels": {
+      "basecolor": {
+       "res": "4096x4096",
+       "sha256": "f5bb7a299aad6505561247f9a048300af96f0652b444889d4e572b064c4e51fb"
+      },
+      "normal": {
+       "res": "4096x4096",
+       "sha256": "43ae68e392ce0057ad6342db8edbc233aef056f533d1e8117adcde500939e5db"
+      },
+      "rough": {
+       "res": "4096x4096",
+       "sha256": "f81a87e53759e20513881654248fedc72fa0bbb4963b9e5028d10cc927fd8421"
+      },
+      "metal": {
+       "res": "4096x4096",
+       "sha256": "dc13dd59c5abf90377a4a0b892b7a69c64e835d318ef844c02f329be97a01d8e"
+      }
+     }
+    }
    },
    "私服2": {
     "blend": "千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.blend",
     "glb": "千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.glb",
     "blend_mb": 2.0,
-    "glb_mb": 14.0,
+    "glb_mb": 14.6,
     "blend_sha": "4c65379e3e402c498af99abec5289efcbf6826736429a375b4da8ddbd4304ccc",
-    "glb_sha": "c82d30e8742321984603c955ca052aa64766a787c8c6f9cc94e84d660259b8a2",
-    "sha_src": "freeze",
+    "glb_sha": "37b918de8d0c3977828aa63ab792679d826ca4f9fd7abfaf94a63b4faa4405b2",
+    "sha_src": "relink",
     "bind": "ok",
     "status": "PASS_WITH_LIMITS",
     "generated": "2026-12-02T04:25:08+08:00",
@@ -549,14 +572,37 @@
      "animations": [],
      "morph_targets": 0
     },
-    "stage": "S4"
+    "stage": "S4",
+    "sha_stamped": "2026-12-06T12:44:38+08:00",
+    "glb_tex": {
+     "pack": "贴图生成（4Kpbr-v1su）",
+     "res": "4096x4096",
+     "channels": {
+      "basecolor": {
+       "res": "4096x4096",
+       "sha256": "260915a44c69879595f97b9abfa5e125b7167c11066023fe4c687f30983cbb7e"
+      },
+      "normal": {
+       "res": "4096x4096",
+       "sha256": "dcd002bff456e6efd4b404a9256a84656356368a922fdb9817b2e22dc220e2e0"
+      },
+      "rough": {
+       "res": "4096x4096",
+       "sha256": "8fa7b7c91b307636a4da214d30ce09790e2a3d31c01d6ccfd2de69f6a4b62724"
+      },
+      "metal": {
+       "res": "4096x4096",
+       "sha256": "f8de333ea7968674543a72f92e222957555ef8c39ba4d2d997739607124384ca"
+      }
+     }
+    }
    }
   },
   "stage": "S5",
   "archived": {
-  "千恋万花-常陆茉子/校服/": "千恋万花-常陆茉子/制服/",
-  "千恋万花-常陆茉子/休闲服/": "千恋万花-常陆茉子/私服2/",
-  "千恋万花-常陆茉子/私服/": "千恋万花-常陆茉子/私服1/",
+   "千恋万花-常陆茉子/校服/": "千恋万花-常陆茉子/制服/",
+   "千恋万花-常陆茉子/休闲服/": "千恋万花-常陆茉子/私服2/",
+   "千恋万花-常陆茉子/私服/": "千恋万花-常陆茉子/私服1/",
    "千恋万花-常陆茉子/私服2/参考图/原始立绘/": "千恋万花-常陆茉子/私服2/参考图/权威源立绘/",
    "千恋万花-常陆茉子/私服2/参考图/views/": "千恋万花-常陆茉子/私服2/参考图/三视图输入源/",
    "千恋万花-常陆茉子/忍者服/参考图/原始立绘/": "千恋万花-常陆茉子/忍者服/参考图/权威源立绘/",
@@ -581,7 +627,29 @@
    "千恋万花-常陆茉子/绑定成品/matsuri_casual_tripo.glb": "千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.glb",
    "千恋万花-常陆茉子/绑定成品/matsuri_casual_tripo.blend": "千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.blend"
   },
-  "stage_gen": "G4"
+  "stage_gen": "G4",
+  "glb_tex": {
+   "pack": "贴图生成（8Kpbr）",
+   "res": "8192x8192",
+   "channels": {
+    "basecolor": {
+     "res": "8192x8192",
+     "sha256": "8f97f7ed16dd553ebfc870eb5372e12c5855f472399217e55f7cc757874c1486"
+    },
+    "normal": {
+     "res": "4096x4096",
+     "sha256": "2c881add4f6eacdbf4e9725108dc53c03824b464a6236153f7df5412ccc6856e"
+    },
+    "rough": {
+     "res": "4096x4096",
+     "sha256": "f6c4c5c5dc111b17b70851c2a70c63e71a18a65101f7b327d80c8ecb5ed23274"
+    },
+    "metal": {
+     "res": "4096x4096",
+     "sha256": "a0b0e7c505763bbacf23992bfc847d43c5f8e6052c878ee270378c9159dc89cd"
+    }
+   }
+  }
  },
  "bind": "ok",
  "known_limits": [
