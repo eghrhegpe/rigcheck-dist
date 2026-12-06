@@ -14,8 +14,7 @@
   "sha_stamped": "2026-12-06T12:44:38+08:00",
   "gen_outfit": "私服",
   "gen_version": "v4",
-  "gen_fbx": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/智能网格/v4/朝武芳乃-私服-v4.fbx",
-  "gen_obj": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/智能网格/v4/朝武芳乃-私服-v4.obj",
+  "gen_obj": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/贴图生成（2Kpbr）/朝武芳乃-私服-v4_2K.obj",
   "primary_outfit": "制服",
   "outfits": {
    "私服": {
@@ -276,7 +275,7 @@
      }
     },
     "known_limits": [
-     "私服线首次全链自动绑定（ARP smart→stageB）。known_limits: torso_twist 106mm 几何必然(docs/300)；DEF-breast 322mm 裙装无几何支撑；UV岛390>200禁本地采样取色；贴图basecolor+PBR来自Tripo 4Kpbr批"
+     "私服线首次全链自动绑定（ARP smart→stageB）。known_limits: torso_twist 106mm 几何必然(docs/300)；DEF-breast 322mm 裙装无几何支撑；UV岛390>200禁本地采样取色；贴图basecolor+PBR来自Tripo 2Kpbr批（贴图生成（2Kpbr））"
     ],
     "geometry": {
      "vertices": 32504,
