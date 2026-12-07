@@ -1,0 +1,65 @@
+{
+ "rev": 1,
+ "profile_rev": 1,
+ "src": {
+  "path": "千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/flow/01_parts.blend",
+  "sha256": "734262a543aa31d8"
+ },
+ "stages": [
+  {
+   "stage": "defrig",
+   "tool_rev": 1,
+   "params": {
+    "sleeve_l": "cloth_top_03",
+    "sleeve_r": "cloth_top_04",
+    "shoulder_mm": 65.0,
+    "upper_mm": 143.0,
+    "fore_mm": 107.0,
+    "hand_mm": 50.0
+   },
+   "out": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/flow_defrig3/01b_defrig.blend",
+   "sha256": "c64272d04e35115a"
+  },
+  {
+   "stage": "reheat",
+   "tool_rev": 1,
+   "params": {
+    "normalize": true,
+    "keep_hair": true
+   },
+   "out": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/flow_defrig3/02_reheat.blend",
+   "sha256": "3e899ab1809c9c16"
+  },
+  {
+   "stage": "audit",
+   "tool_rev": 1,
+   "params": {
+    "shots": false
+   },
+   "out": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/flow_defrig3/03_audit.json",
+   "sha256": "d61cdf83051791be"
+  }
+ ],
+ "params": {
+  "work": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/flow_defrig3",
+  "skip-split": "1",
+  "defrig": "L=cloth_top_03,R=cloth_top_04"
+ },
+ "input": {
+  "meshes": 48,
+  "verts": 25901,
+  "bones": 507
+ },
+ "head_follow": 1.0,
+ "verdict": [
+  "OK"
+ ],
+ "thresholds": {
+  "xtalk": 5.0,
+  "stretch_skin": 2.0,
+  "stretch_cloth": 3.0,
+  "stretch_hair": 3.0,
+  "sum": 1.0,
+  "slip": 20.0
+ }
+}

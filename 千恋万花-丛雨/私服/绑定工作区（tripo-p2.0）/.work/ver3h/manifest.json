@@ -1,0 +1,86 @@
+{
+ "rev": 1,
+ "profile_rev": 1,
+ "src": {
+  "path": "千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/ver3/01_parts.blend",
+  "sha256": "f987b96d69402815"
+ },
+ "stages": [
+  {
+   "stage": "defrig",
+   "tool_rev": 2,
+   "params": {
+    "sleeve_l": "arm_L_02",
+    "sleeve_r": "arm_R_02",
+    "shoulder_mm": 65.0,
+    "upper_mm": 143.0,
+    "fore_mm": 107.0,
+    "hand_mm": 50.0
+   },
+   "out": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/ver3h/01b_defrig.blend",
+   "sha256": "9bd8168bec71aa1a"
+  },
+  {
+   "stage": "reheat",
+   "tool_rev": 1,
+   "params": {
+    "normalize": true,
+    "keep_hair": true
+   },
+   "out": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/ver3h/02_reheat.blend",
+   "sha256": "b610d6e5dfeca58b"
+  },
+  {
+   "stage": "rigid",
+   "tool_rev": 1,
+   "params": {
+    "rigid": "arm_L_02=DEF-upper_arm.L,arm_R_02=DEF-upper_arm.R,head_01=DEF-spine.006"
+   },
+   "out": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/ver3h/02_reheat.blend",
+   "sha256": "e003c0275eae9f99"
+  },
+  {
+   "stage": "clav",
+   "tool_rev": 1,
+   "params": {
+    "pieces": "cloth_top_01",
+    "share": 0.55
+   },
+   "out": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/ver3h/02_reheat.blend",
+   "sha256": "4c2538e09c65a86d"
+  },
+  {
+   "stage": "audit",
+   "tool_rev": 1,
+   "params": {
+    "shots": false
+   },
+   "out": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/ver3h/03_audit.json",
+   "sha256": "5922bc78d47dcbe6"
+  }
+ ],
+ "params": {
+  "skip-split": "1",
+  "work": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/ver3h",
+  "defrig": "L=arm_L_02,R=arm_R_02",
+  "rigid": "arm_L_02=DEF-upper_arm.L,arm_R_02=DEF-upper_arm.R,head_01=DEF-spine.006",
+  "clav": "1"
+ },
+ "input": {
+  "meshes": 46,
+  "verts": 26344,
+  "bones": 507
+ },
+ "head_follow": 1.0,
+ "verdict": [
+  "OK"
+ ],
+ "thresholds": {
+  "xtalk": 5.0,
+  "stretch_skin": 2.0,
+  "stretch_cloth": 3.0,
+  "stretch_hair": 3.0,
+  "sum": 1.0,
+  "slip": 20.0
+ }
+}

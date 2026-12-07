@@ -1,0 +1,60 @@
+{
+ "rev": 1,
+ "profile_rev": 1,
+ "src": {
+  "path": "千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/ver1/00_src.blend",
+  "sha256": "ca4cf4ee6beec37c"
+ },
+ "stages": [
+  {
+   "stage": "split",
+   "tool_rev": 2,
+   "params": {
+    "hair-chain": "DEF-spine.006",
+    "segments": null
+   },
+   "out": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/ver1/01_parts.blend",
+   "sha256": "0c137722b6389124"
+  },
+  {
+   "stage": "reheat",
+   "tool_rev": 1,
+   "params": {
+    "normalize": true,
+    "keep_hair": true
+   },
+   "out": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/ver1/02_reheat.blend",
+   "sha256": "7a6c1ad83004dcb5"
+  },
+  {
+   "stage": "audit",
+   "tool_rev": 1,
+   "params": {
+    "shots": false
+   },
+   "out": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/ver1/03_audit.json",
+   "sha256": "376d5faf2b430cd9"
+  }
+ ],
+ "params": {
+  "work": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/ver1",
+  "hair-chain": "DEF-spine.006"
+ },
+ "input": {
+  "meshes": 1,
+  "verts": 25389,
+  "bones": 501
+ },
+ "head_follow": 1.0,
+ "verdict": [
+  "WEIGHT_SUM"
+ ],
+ "thresholds": {
+  "xtalk": 5.0,
+  "stretch_skin": 2.0,
+  "stretch_cloth": 3.0,
+  "stretch_hair": 3.0,
+  "sum": 1.0,
+  "slip": 20.0
+ }
+}

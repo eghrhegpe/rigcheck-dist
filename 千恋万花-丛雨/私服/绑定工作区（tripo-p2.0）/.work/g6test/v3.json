@@ -1,0 +1,80 @@
+{
+  "mode": "per-object",
+  "only_under": 0.9,
+  "voxel_m": 0.01,
+  "band": 0.012,
+  "pow": 3.0,
+  "max_inf": 4,
+  "seed_radius": 2,
+  "verts_total": 19573,
+  "verts_written": 5215,
+  "objects": [
+    {
+      "obj": "hair_long_L_01",
+      "verts": 13346,
+      "written": 5215,
+      "bones": 19
+    },
+    {
+      "obj": "leg_R_01",
+      "verts": 2828,
+      "written": 0,
+      "bones": 23
+    },
+    {
+      "obj": "cloth_long_R_01",
+      "verts": 1210,
+      "written": 0,
+      "bones": 15
+    },
+    {
+      "obj": "foot_R_01",
+      "verts": 882,
+      "written": 0,
+      "bones": 3
+    },
+    {
+      "obj": "foot_L_01",
+      "verts": 881,
+      "written": 0,
+      "bones": 6
+    },
+    {
+      "obj": "head_08",
+      "verts": 124,
+      "written": 0,
+      "bones": 2
+    },
+    {
+      "obj": "arm_L_01",
+      "verts": 70,
+      "written": 0,
+      "bones": 2
+    },
+    {
+      "obj": "head_10",
+      "verts": 62,
+      "written": 0,
+      "bones": 1
+    },
+    {
+      "obj": "head_12",
+      "verts": 61,
+      "written": 0,
+      "bones": 2
+    },
+    {
+      "obj": "head_13",
+      "verts": 60,
+      "written": 0,
+      "bones": 1
+    },
+    {
+      "obj": "head_16",
+      "verts": 49,
+      "written": 0,
+      "bones": 1
+    }
+  ],
+  "blend": "千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/.work/g6test/v3_hybrid.blend"
+}

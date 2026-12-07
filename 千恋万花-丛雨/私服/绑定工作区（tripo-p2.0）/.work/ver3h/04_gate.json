@@ -1,0 +1,88 @@
+{
+ "rev": 1,
+ "thresholds": {
+  "max_share": 0.4,
+  "min_cov": 0.99,
+  "min_move_mm": 2.0,
+  "min_moved_verts": 20,
+  "max_owner": 0.3,
+  "probe_deg": 20.0
+ },
+ "g1": {
+  "verdict": "OK",
+  "max_share": 0.2129,
+  "parts": 46,
+  "verts": 26344
+ },
+ "g2": {
+  "verdict": "OK",
+  "coverage": 0.9994,
+  "worst": [
+   "other_01",
+   8,
+   8
+  ]
+ },
+ "g3": {
+  "verdict": "OK",
+  "moves": {
+   "DEF-upper_arm.L": {
+    "max_mm": 111.4,
+    "n_moved": 3272
+   },
+   "DEF-upper_arm.R": {
+    "max_mm": 111.43,
+    "n_moved": 3146
+   },
+   "DEF-forearm.L": {
+    "max_mm": 66.05,
+    "n_moved": 1567
+   },
+   "DEF-forearm.R": {
+    "max_mm": 66.06,
+    "n_moved": 1568
+   },
+   "DEF-thigh.L": {
+    "max_mm": 190.03,
+    "n_moved": 5389
+   },
+   "DEF-thigh.R": {
+    "max_mm": 189.61,
+    "n_moved": 5080
+   },
+   "DEF-shin.L": {
+    "max_mm": 101.43,
+    "n_moved": 334
+   },
+   "DEF-shin.R": {
+    "max_mm": 101.37,
+    "n_moved": 332
+   },
+   "DEF-spine.006": {
+    "max_mm": 185.13,
+    "n_moved": 17543
+   }
+  },
+  "min_moved_verts": 20,
+  "dead": []
+ },
+ "g4": {
+  "verdict": "OK",
+  "owner": 0.253,
+  "top": [
+   [
+    "DEF-spine.006",
+    6660.71
+   ],
+   [
+    "DEF-thigh.L",
+    1877.7
+   ],
+   [
+    "DEF-thigh.R",
+    1655.24
+   ]
+  ]
+ },
+ "verdict": "OK"
+}

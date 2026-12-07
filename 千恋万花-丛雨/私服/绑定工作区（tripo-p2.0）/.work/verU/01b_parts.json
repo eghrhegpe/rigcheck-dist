@@ -1,0 +1,602 @@
+{
+ "tool_rev": 2,
+ "arm": "Congyu_Rig",
+ "src": "Body",
+ "height_m": 0.9995,
+ "parts": 50,
+ "by_zone": {
+  "hair_long": 1,
+  "leg": 2,
+  "cloth_long": 1,
+  "foot": 2,
+  "head": 24,
+  "hand": 5,
+  "body": 13,
+  "arm": 1,
+  "cloth_top": 1
+ },
+ "hair_bone": null,
+ "hair_fixed": [],
+ "hair_chain": null,
+ "chains": [],
+ "verify": {
+  "verts_src": 25429,
+  "verts_parts": 25429,
+  "verts_match": true,
+  "max_delta_mm": 0.0
+ },
+ "rows": [
+  {
+   "name": "hair_long_L_01",
+   "zone": "hair_long",
+   "side": "L",
+   "bone": "DEF-spine.006",
+   "verts": 13346,
+   "faces": 14542,
+   "z_lo": 0.3159,
+   "z_hi": 0.9995,
+   "head_gap_mm": 8.9
+  },
+  {
+   "name": "leg_R_01",
+   "zone": "leg",
+   "side": "R",
+   "bone": "DEF-thigh.R",
+   "verts": 2828,
+   "faces": 3444,
+   "z_lo": 0.4375,
+   "z_hi": 0.5991,
+   "head_gap_mm": 185.1
+  },
+  {
+   "name": "cloth_long_R_01",
+   "zone": "cloth_long",
+   "side": "R",
+   "bone": "DEF-thigh.R",
+   "verts": 1210,
+   "faces": 1212,
+   "z_lo": 0.0361,
+   "z_hi": 0.6338,
+   "head_gap_mm": 147.1
+  },
+  {
+   "name": "foot_R_01",
+   "zone": "foot",
+   "side": "R",
+   "bone": "DEF-foot.R",
+   "verts": 882,
+   "faces": 992,
+   "z_lo": 0.0,
+   "z_hi": 0.0801,
+   "head_gap_mm": 697.9
+  },
+  {
+   "name": "foot_L_01",
+   "zone": "foot",
+   "side": "L",
+   "bone": "DEF-foot.L",
+   "verts": 881,
+   "faces": 988,
+   "z_lo": -0.0,
+   "z_hi": 0.0801,
+   "head_gap_mm": 697.8
+  },
+  {
+   "name": "head_01",
+   "zone": "head",
+   "side": "R",
+   "bone": "DEF-spine.006",
+   "verts": 700,
+   "faces": 775,
+   "z_lo": 0.9053,
+   "z_hi": 0.9814,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "head_02",
+   "zone": "head",
+   "side": "L",
+   "bone": "DEF-spine.006",
+   "verts": 653,
+   "faces": 730,
+   "z_lo": 0.8652,
+   "z_hi": 0.9634,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "head_03",
+   "zone": "head",
+   "side": "R",
+   "bone": "DEF-spine.006",
+   "verts": 553,
+   "faces": 623,
+   "z_lo": 0.8716,
+   "z_hi": 0.9629,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "hand_L_01",
+   "zone": "hand",
+   "side": "L",
+   "bone": "DEF-thumb.03.L",
+   "verts": 440,
+   "faces": 461,
+   "z_lo": 0.2446,
+   "z_hi": 0.3867,
+   "head_gap_mm": 471.8
+  },
+  {
+   "name": "body_01",
+   "zone": "body",
+   "side": "L",
+   "bone": "DEF-spine.002",
+   "verts": 400,
+   "faces": 414,
+   "z_lo": 0.647,
+   "z_hi": 0.6733,
+   "head_gap_mm": 116.4
+  },
+  {
+   "name": "body_02",
+   "zone": "body",
+   "side": "L",
+   "bone": "DEF-spine.002",
+   "verts": 374,
+   "faces": 376,
+   "z_lo": 0.6514,
+   "z_hi": 0.6743,
+   "head_gap_mm": 116.1
+  },
+  {
+   "name": "head_04",
+   "zone": "head",
+   "side": "L",
+   "bone": "DEF-spine.006",
+   "verts": 281,
+   "faces": 288,
+   "z_lo": 0.9575,
+   "z_hi": 0.9697,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "body_03",
+   "zone": "body",
+   "side": "L",
+   "bone": "DEF-spine.003",
+   "verts": 199,
+   "faces": 195,
+   "z_lo": 0.7021,
+   "z_hi": 0.7446,
+   "head_gap_mm": 39.3
+  },
+  {
+   "name": "head_05",
+   "zone": "head",
+   "side": "L",
+   "bone": "DEF-spine.006",
+   "verts": 195,
+   "faces": 229,
+   "z_lo": 0.9409,
+   "z_hi": 0.9697,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "body_04",
+   "zone": "body",
+   "side": "L",
+   "bone": "DEF-spine.002",
+   "verts": 185,
+   "faces": 197,
+   "z_lo": 0.6641,
+   "z_hi": 0.6782,
+   "head_gap_mm": 112.0
+  },
+  {
+   "name": "head_06",
+   "zone": "head",
+   "side": "R",
+   "bone": "DEF-spine.006",
+   "verts": 176,
+   "faces": 181,
+   "z_lo": 0.8652,
+   "z_hi": 0.9639,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "head_07",
+   "zone": "head",
+   "side": "L",
+   "bone": "DEF-spine.006",
+   "verts": 176,
+   "faces": 204,
+   "z_lo": 0.96,
+   "z_hi": 0.9839,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "body_05",
+   "zone": "body",
+   "side": "L",
+   "bone": "DEF-spine.001",
+   "verts": 171,
+   "faces": 166,
+   "z_lo": 0.6265,
+   "z_hi": 0.6709,
+   "head_gap_mm": 117.7
+  },
+  {
+   "name": "head_08",
+   "zone": "head",
+   "side": "L",
+   "bone": "DEF-spine.005",
+   "verts": 124,
+   "faces": 135,
+   "z_lo": 0.8276,
+   "z_hi": 0.8335,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "body_06",
+   "zone": "body",
+   "side": "L",
+   "bone": "DEF-spine.002",
+   "verts": 120,
+   "faces": 117,
+   "z_lo": 0.6685,
+   "z_hi": 0.7173,
+   "head_gap_mm": 73.6
+  },
+  {
+   "name": "body_07",
+   "zone": "body",
+   "side": "R",
+   "bone": "DEF-spine.003",
+   "verts": 105,
+   "faces": 102,
+   "z_lo": 0.6685,
+   "z_hi": 0.7349,
+   "head_gap_mm": 64.7
+  },
+  {
+   "name": "hand_L_02",
+   "zone": "hand",
+   "side": "L",
+   "bone": "DEF-f_index.03.L",
+   "verts": 94,
+   "faces": 94,
+   "z_lo": 0.249,
+   "z_hi": 0.376,
+   "head_gap_mm": 481.6
+  },
+  {
+   "name": "hand_L_03",
+   "zone": "hand",
+   "side": "L",
+   "bone": "DEF-f_index.03.L",
+   "verts": 76,
+   "faces": 79,
+   "z_lo": 0.3306,
+   "z_hi": 0.3867,
+   "head_gap_mm": 494.0
+  },
+  {
+   "name": "leg_L_01",
+   "zone": "leg",
+   "side": "L",
+   "bone": "DEF-thigh.L.001",
+   "verts": 76,
+   "faces": 75,
+   "z_lo": 0.2881,
+   "z_hi": 0.3755,
+   "head_gap_mm": 477.6
+  },
+  {
+   "name": "head_09",
+   "zone": "head",
+   "side": "R",
+   "bone": "DEF-spine.006",
+   "verts": 70,
+   "faces": 69,
+   "z_lo": 0.8691,
+   "z_hi": 0.959,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "arm_L_01",
+   "zone": "arm",
+   "side": "L",
+   "bone": "DEF-forearm.L",
+   "verts": 70,
+   "faces": 66,
+   "z_lo": 0.3931,
+   "z_hi": 0.5947,
+   "head_gap_mm": 272.8
+  },
+  {
+   "name": "head_10",
+   "zone": "head",
+   "side": "L",
+   "bone": "DEF-spine.005",
+   "verts": 62,
+   "faces": 82,
+   "z_lo": 0.7983,
+   "z_hi": 0.8057,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "body_08",
+   "zone": "body",
+   "side": "L",
+   "bone": "DEF-spine.003",
+   "verts": 62,
+   "faces": 80,
+   "z_lo": 0.7036,
+   "z_hi": 0.7104,
+   "head_gap_mm": 72.4
+  },
+  {
+   "name": "body_09",
+   "zone": "body",
+   "side": "L",
+   "bone": "DEF-spine.001",
+   "verts": 62,
+   "faces": 80,
+   "z_lo": 0.6187,
+   "z_hi": 0.6255,
+   "head_gap_mm": 155.8
+  },
+  {
+   "name": "body_10",
+   "zone": "body",
+   "side": "L",
+   "bone": "DEF-spine.002",
+   "verts": 62,
+   "faces": 80,
+   "z_lo": 0.6694,
+   "z_hi": 0.6763,
+   "head_gap_mm": 106.9
+  },
+  {
+   "name": "body_11",
+   "zone": "body",
+   "side": "L",
+   "bone": "DEF-spine.002",
+   "verts": 61,
+   "faces": 80,
+   "z_lo": 0.6445,
+   "z_hi": 0.6514,
+   "head_gap_mm": 131.5
+  },
+  {
+   "name": "head_11",
+   "zone": "head",
+   "side": "L",
+   "bone": "DEF-spine.006",
+   "verts": 61,
+   "faces": 58,
+   "z_lo": 0.9155,
+   "z_hi": 0.9644,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "head_12",
+   "zone": "head",
+   "side": "L",
+   "bone": "DEF-spine.005",
+   "verts": 61,
+   "faces": 80,
+   "z_lo": 0.7764,
+   "z_hi": 0.7827,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "body_12",
+   "zone": "body",
+   "side": "L",
+   "bone": "DEF-spine.003",
+   "verts": 60,
+   "faces": 80,
+   "z_lo": 0.7251,
+   "z_hi": 0.7324,
+   "head_gap_mm": 51.5
+  },
+  {
+   "name": "head_13",
+   "zone": "head",
+   "side": "L",
+   "bone": "DEF-spine.005",
+   "verts": 60,
+   "faces": 79,
+   "z_lo": 0.7891,
+   "z_hi": 0.7964,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "body_13",
+   "zone": "body",
+   "side": "L",
+   "bone": "DEF-spine.003",
+   "verts": 59,
+   "faces": 79,
+   "z_lo": 0.6968,
+   "z_hi": 0.7036,
+   "head_gap_mm": 80.3
+  },
+  {
+   "name": "hand_L_04",
+   "zone": "hand",
+   "side": "L",
+   "bone": "DEF-f_index.03.L",
+   "verts": 58,
+   "faces": 57,
+   "z_lo": 0.3789,
+   "z_hi": 0.4155,
+   "head_gap_mm": 507.4
+  },
+  {
+   "name": "head_14",
+   "zone": "head",
+   "side": "L",
+   "bone": "DEF-spine.006",
+   "verts": 53,
+   "faces": 51,
+   "z_lo": 0.8931,
+   "z_hi": 0.959,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "hand_L_05",
+   "zone": "hand",
+   "side": "L",
+   "bone": "DEF-f_index.03.L",
+   "verts": 50,
+   "faces": 51,
+   "z_lo": 0.3179,
+   "z_hi": 0.3506,
+   "head_gap_mm": 594.1
+  },
+  {
+   "name": "head_15",
+   "zone": "head",
+   "side": "R",
+   "bone": "DEF-spine.006",
+   "verts": 49,
+   "faces": 48,
+   "z_lo": 0.853,
+   "z_hi": 0.8765,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "head_16",
+   "zone": "head",
+   "side": "L",
+   "bone": "DEF-spine.006",
+   "verts": 49,
+   "faces": 48,
+   "z_lo": 0.853,
+   "z_hi": 0.8765,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "head_17",
+   "zone": "head",
+   "side": "R",
+   "bone": "DEF-spine.006",
+   "verts": 30,
+   "faces": 21,
+   "z_lo": 0.8789,
+   "z_hi": 0.8833,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "head_18",
+   "zone": "head",
+   "side": "L",
+   "bone": "DEF-spine.006",
+   "verts": 22,
+   "faces": 14,
+   "z_lo": 0.8799,
+   "z_hi": 0.8833,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "head_19",
+   "zone": "head",
+   "side": "R",
+   "bone": "DEF-spine.006",
+   "verts": 21,
+   "faces": 20,
+   "z_lo": 0.8682,
+   "z_hi": 0.8716,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "head_20",
+   "zone": "head",
+   "side": "L",
+   "bone": "DEF-spine.006",
+   "verts": 21,
+   "faces": 20,
+   "z_lo": 0.8682,
+   "z_hi": 0.8716,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "head_21",
+   "zone": "head",
+   "side": "L",
+   "bone": "DEF-spine.006",
+   "verts": 21,
+   "faces": 20,
+   "z_lo": 0.8687,
+   "z_hi": 0.8716,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "head_22",
+   "zone": "head",
+   "side": "L",
+   "bone": "DEF-spine.005",
+   "verts": 21,
+   "faces": 22,
+   "z_lo": 0.8281,
+   "z_hi": 0.8359,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "head_23",
+   "zone": "head",
+   "side": "L",
+   "bone": "DEF-spine.005",
+   "verts": 20,
+   "faces": 22,
+   "z_lo": 0.8281,
+   "z_hi": 0.8359,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "head_24",
+   "zone": "head",
+   "side": "R",
+   "bone": "DEF-spine.005",
+   "verts": 14,
+   "faces": 18,
+   "z_lo": 0.8521,
+   "z_hi": 0.854,
+   "head_gap_mm": 0.0
+  },
+  {
+   "name": "cloth_top_01",
+   "zone": "cloth_top",
+   "side": "R",
+   "bone": "DEF-shoulder.R",
+   "verts": 5,
+   "faces": 6,
+   "z_lo": 0.7656,
+   "z_hi": 0.7686,
+   "head_gap_mm": 39.7
+  }
+ ],
+ "largest": [
+  [
+   "hair_long_L_01",
+   13346
+  ],
+  [
+   "leg_R_01",
+   2828
+  ],
+  [
+   "cloth_long_R_01",
+   1210
+  ],
+  [
+   "foot_R_01",
+   882
+  ],
+  [
+   "foot_L_01",
+   881
+  ]
+ ]
+}
