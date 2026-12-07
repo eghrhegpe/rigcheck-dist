@@ -10,3 +10,10 @@ in/
 
 # 账本写入前的备份（texstamp/relink --stamp 生成），不入库
 *.json.bak
+
+# 12-07：.work 是一次性试验工作区（ver1…verU2 / flow_defrig2 / shots / split_parts 都是
+# 同一件的迭代过程）。二进制派生物不入库：实测 dist 未跟踪件 242 png + 88 blend + 13 blend1
+# = 335 MB，而同一批里的文本读数只 236 KB。已跟踪的 .work/animfix 工程件不受影响。
+**/.work/**/*.blend
+**/.work/**/*.blend1
+**/.work/**/*.png
