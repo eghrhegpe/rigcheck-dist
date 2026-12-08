@@ -63,7 +63,14 @@
     "character_art": "甜品店服/参考图/权威源立绘/小春六花-甜品店服-权威源立绘.jpg"
    },
    "制服": {
-    "character_art": "制服/参考图/权威源立绘/鞍马小春-制服-权威源立绘.webp"
+    "character_art": "制服/参考图/权威源立绘/鞍马小春-制服-权威源立绘.webp",
+    "views": {
+     "front": "制服/参考图/三视图输入源/front.png",
+     "left": "制服/参考图/三视图输入源/left.png",
+     "right": "制服/参考图/三视图输入源/right.png",
+     "back": "制服/参考图/三视图输入源/back.png",
+     "tpose": "制服/参考图/补充参考/鞍马小春-制服-tpose-4096.png"
+    }
    }
   }
  },
