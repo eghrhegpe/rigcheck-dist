@@ -1018,7 +1018,9 @@
           "影响数口径: glTF 允许 JOINTS_1/WEIGHTS_1 承载第 5+ 影响(非规范禁令);4 是当前导入链路上限(glTFast 5.0 每顶点 4/UE Interchange 截断 4,UE-392966/Godot 4 支持 4 或 8/Unity 原生 Rig 可到 32)。A1 按 4 交付;若目标导入器吃 8,放开第 5 影响比加环线便宜",
           "候选路径记录(未采纳不等于判死): ①高度带硬切已试否——final15 35 尖峰/77mm/3193 超线边(.work/noWeld/final15_walk.blend) ②第 5 影响待引擎口径确认 ③corrective/PSD 与加环线均未采纳,属下一阶段专项(动拓扑,需重跑九闸/贴图/manifest)",
           "第5影响探针(final16, 不入交付): 仅把 skirt_03/09 恢复未截断权重(最大 6 影响, 823 顶点>4) → deform PASS 0/198, 尖峰 22.2→15.8mm, >2×gate 归零;GLB 全影响导出实测写出 JOINTS_1/WEIGHTS_1 于 2 个 primitive, 体积 +54,292B(+1.9%)。前提: 目标导入器真读第二组;当前 4 上限不变,故 final14 仍是交付件",
-          "第5影响A/B(均不入交付): 同网格裁回4影响(无平滑)=deform FAIL 10 尖峰/max 24.8; 5-6影响(未平滑)final16=deform PASS max 15.8 但 G6t 3.08x FAIL; 5-6影响+12轮平滑 final17=deform PASS max 13.0 仍 G6t 3.08x FAIL → 截断同时是极角阻尼,换成多影响不能净赚。回读 final16_allinf.glb:149件/30214v/最大影响6, spine X-45 最坏 12.2mm(与 .blend 12.18 一致,导出保真)"
+          "第5影响A/B(均不入交付): 同网格裁回4影响(无平滑)=deform FAIL 10 尖峰/max 24.8; 5-6影响(未平滑)final16=deform PASS max 15.8 但 G6t 3.08x FAIL; 5-6影响+12轮平滑 final17=deform PASS max 13.0 仍 G6t 3.08x FAIL → 截断同时是极角阻尼,换成多影响不能净赚。回读 final16_allinf.glb:149件/30214v/最大影响6, spine X-45 最坏 12.2mm(与 .blend 12.18 一致,导出保真)",
+          "G6t 对影响数敏感(阈值 3.00): 同资产同姿态 4 影响 2.86x、5–6 影响 3.08x; 多影响把裙腰拉伸摊到更大面积, deform 尖峰降但 p99.9 升。即 4 影响截断不只是省数据, 同时充当极角阻尼——final14 与 final16/17 各挂一红是此消彼长, 不是巧合",
+          "视觉复核口径(2026-12-09): shots_compare 出三态图(静息/现状/预期), 逐边 |Δ| 与 probe_deform 同口径(压缩也算超线); 复现 spine X-45 红2/橙41=gt43、max 22.2mm, thigh Z45 红2/橙4=gt6、max 19.8mm。腰部加 1 环代理预期: 22.2→17.4(红线 0)、thigh 19.8→10.1; 代理仅方向验证, 未采纳、不改交付, 图在 .work/noWeld/shots_cmp/ 与 _体检图/验证_影响数4vs6_腰部对照.png"
         ],
         "geometry": {
           "vertices": 30172,
