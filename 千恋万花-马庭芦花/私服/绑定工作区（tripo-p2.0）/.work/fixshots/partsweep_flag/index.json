@@ -1,0 +1,42 @@
+{
+ "pose": "DEF-upper_arm.L:y:-90",
+ "parts": [
+  {
+   "idx": "p00",
+   "part": "arm_L_01",
+   "verts": 1640,
+   "dominant": "DEF-upper_arm.L",
+   "p95_mm": 22.9,
+   "R": 0.294,
+   "file_rest": "p00_arm_L_01_rest.png",
+   "file_pose": "p00_arm_L_01_pose.png"
+  },
+  {
+   "idx": "p01",
+   "part": "body_02",
+   "verts": 198,
+   "dominant": "DEF-spine.004",
+   "p95_mm": 0.0,
+   "R": 0.0,
+   "file_rest": "p01_body_02_rest.png",
+   "file_pose": "p01_body_02_pose.png"
+  },
+  {
+   "idx": "p02",
+   "part": "hair_long_R_01",
+   "verts": 4625,
+   "dominant": "DEF-spine.006",
+   "p95_mm": 0.0,
+   "R": 0.0,
+   "file_rest": "p02_hair_long_R_01_rest.png",
+   "file_pose": "p02_hair_long_R_01_pose.png"
+  }
+ ],
+ "sheets": [
+  {
+   "file": "sheet_00.png",
+   "from": "p00",
+   "to": "p02"
+  }
+ ]
+}

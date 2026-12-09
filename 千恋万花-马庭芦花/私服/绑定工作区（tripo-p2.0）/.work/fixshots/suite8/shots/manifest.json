@@ -1,0 +1,75 @@
+{
+ "schema_rev": 1,
+ "entries": [
+  {
+   "tool": "bind_views(tpose)",
+   "tool_rev": 4,
+   "blend": {
+    "path": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+    "sha": "94df8292c9cb"
+   },
+   "cam": {
+    "ortho_scale": 1.29125,
+    "loc": [
+     4.0061,
+     0.0,
+     0.4965
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     1.5708
+    ]
+   },
+   "view": "front,side",
+   "pose": "T(清basis+全静音+臂链对齐+CX)",
+   "res": [
+    720,
+    900
+   ],
+   "extra": {
+    "preset": "tpose",
+    "mute": true
+   },
+   "file": "tpose_front.png",
+   "sha": "68d2049f9cae0a90",
+   "pix": "7b06dc933c17c44b",
+   "bytes": 522220
+  },
+  {
+   "tool": "bind_views(tpose)",
+   "tool_rev": 4,
+   "blend": {
+    "path": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+    "sha": "94df8292c9cb"
+   },
+   "cam": {
+    "ortho_scale": 1.29125,
+    "loc": [
+     4.0061,
+     0.0,
+     0.4965
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     1.5708
+    ]
+   },
+   "view": "front,side",
+   "pose": "T(清basis+全静音+臂链对齐+CX)",
+   "res": [
+    720,
+    900
+   ],
+   "extra": {
+    "preset": "tpose",
+    "mute": true
+   },
+   "file": "tpose_side.png",
+   "sha": "576af700ec0a2d58",
+   "pix": "93242f4b469d7ac0",
+   "bytes": 463876
+  }
+ ]
+}

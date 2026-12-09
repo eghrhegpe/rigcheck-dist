@@ -1,0 +1,661 @@
+{
+ "tool_rev": 1,
+ "tol_m": 0.08,
+ "meshes": [
+  {
+   "name": "arm_L_01",
+   "verts": 1640,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "arm_L_02",
+   "verts": 888,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "body_01",
+   "verts": 625,
+   "over": 272,
+   "over_pct": 43.52
+  },
+  {
+   "name": "body_02",
+   "verts": 198,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "cloth_long_L_01",
+   "verts": 1900,
+   "over": 1775,
+   "over_pct": 93.42
+  },
+  {
+   "name": "cloth_top_01",
+   "verts": 905,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "cloth_top_02",
+   "verts": 411,
+   "over": 25,
+   "over_pct": 6.08
+  },
+  {
+   "name": "cloth_top_03",
+   "verts": 387,
+   "over": 47,
+   "over_pct": 12.14
+  },
+  {
+   "name": "cloth_top_04",
+   "verts": 227,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "cloth_top_05",
+   "verts": 99,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "cloth_top_06",
+   "verts": 78,
+   "over": 78,
+   "over_pct": 100.0
+  },
+  {
+   "name": "cloth_top_07",
+   "verts": 75,
+   "over": 75,
+   "over_pct": 100.0
+  },
+  {
+   "name": "cloth_top_08",
+   "verts": 70,
+   "over": 70,
+   "over_pct": 100.0
+  },
+  {
+   "name": "cloth_top_09",
+   "verts": 69,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "cloth_top_10",
+   "verts": 69,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "cloth_top_11",
+   "verts": 67,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "cloth_top_12",
+   "verts": 65,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "cloth_top_13",
+   "verts": 57,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "cloth_top_14",
+   "verts": 48,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "cloth_top_15",
+   "verts": 15,
+   "over": 15,
+   "over_pct": 100.0
+  },
+  {
+   "name": "coat_01",
+   "verts": 4625,
+   "over": 1101,
+   "over_pct": 23.81
+  },
+  {
+   "name": "foot_L_01",
+   "verts": 2035,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "foot_L_02",
+   "verts": 40,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "foot_L_03",
+   "verts": 35,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "foot_L_04",
+   "verts": 35,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "foot_L_05",
+   "verts": 34,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "foot_R_01",
+   "verts": 2060,
+   "over": 600,
+   "over_pct": 29.13
+  },
+  {
+   "name": "foot_R_02",
+   "verts": 38,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "foot_R_03",
+   "verts": 37,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "foot_R_04",
+   "verts": 35,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "foot_R_05",
+   "verts": 35,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "hand_L_01",
+   "verts": 794,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "hand_L_02",
+   "verts": 86,
+   "over": 24,
+   "over_pct": 27.91
+  },
+  {
+   "name": "hand_R_01",
+   "verts": 794,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_01",
+   "verts": 6078,
+   "over": 2392,
+   "over_pct": 39.36
+  },
+  {
+   "name": "head_02",
+   "verts": 368,
+   "over": 363,
+   "over_pct": 98.64
+  },
+  {
+   "name": "head_03",
+   "verts": 149,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_04",
+   "verts": 125,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_05",
+   "verts": 79,
+   "over": 79,
+   "over_pct": 100.0
+  },
+  {
+   "name": "head_06",
+   "verts": 74,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_07",
+   "verts": 63,
+   "over": 63,
+   "over_pct": 100.0
+  },
+  {
+   "name": "head_08",
+   "verts": 62,
+   "over": 7,
+   "over_pct": 11.29
+  },
+  {
+   "name": "head_09",
+   "verts": 48,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_10",
+   "verts": 48,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_11",
+   "verts": 35,
+   "over": 29,
+   "over_pct": 82.86
+  },
+  {
+   "name": "head_12",
+   "verts": 33,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_13",
+   "verts": 30,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_14",
+   "verts": 26,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_15",
+   "verts": 20,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_16",
+   "verts": 16,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_17",
+   "verts": 15,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_18",
+   "verts": 11,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_19",
+   "verts": 6,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_20",
+   "verts": 6,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_21",
+   "verts": 6,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_22",
+   "verts": 5,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_23",
+   "verts": 5,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "head_24",
+   "verts": 5,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "hip_01",
+   "verts": 28,
+   "over": 28,
+   "over_pct": 100.0
+  },
+  {
+   "name": "leg_L_01",
+   "verts": 214,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "leg_L_02",
+   "verts": 161,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "leg_L_03",
+   "verts": 160,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "leg_L_04",
+   "verts": 35,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "leg_L_05",
+   "verts": 10,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "leg_L_06",
+   "verts": 10,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "leg_R_01",
+   "verts": 322,
+   "over": 18,
+   "over_pct": 5.59
+  },
+  {
+   "name": "leg_R_02",
+   "verts": 214,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "leg_R_03",
+   "verts": 71,
+   "over": 63,
+   "over_pct": 88.73
+  },
+  {
+   "name": "leg_R_04",
+   "verts": 34,
+   "over": 0,
+   "over_pct": 0.0
+  },
+  {
+   "name": "leg_R_05",
+   "verts": 28,
+   "over": 28,
+   "over_pct": 100.0
+  },
+  {
+   "name": "leg_R_06",
+   "verts": 10,
+   "over": 4,
+   "over_pct": 40.0
+  },
+  {
+   "name": "leg_R_07",
+   "verts": 10,
+   "over": 10,
+   "over_pct": 100.0
+  }
+ ],
+ "arm": "Luhua_Rig",
+ "n_bones": 501,
+ "total_verts": 27196,
+ "over_total": 7166,
+ "over_pct": 26.35,
+ "bones": [
+  {
+   "name": "DEF-thigh.R",
+   "over": 1319,
+   "dominant_verts": 1879,
+   "max_dist_mm": 326.3
+  },
+  {
+   "name": "DEF-thigh.L",
+   "over": 1223,
+   "dominant_verts": 1513,
+   "max_dist_mm": 322.9
+  },
+  {
+   "name": "DEF-spine.006",
+   "over": 2522,
+   "dominant_verts": 5611,
+   "max_dist_mm": 132.5
+  },
+  {
+   "name": "DEF-spine.004",
+   "over": 121,
+   "dominant_verts": 561,
+   "max_dist_mm": 132.4
+  },
+  {
+   "name": "DEF-breast.R",
+   "over": 140,
+   "dominant_verts": 1418,
+   "max_dist_mm": 125.7
+  },
+  {
+   "name": "DEF-toe.R",
+   "over": 600,
+   "dominant_verts": 1691,
+   "max_dist_mm": 124.0
+  },
+  {
+   "name": "DEF-breast.L",
+   "over": 170,
+   "dominant_verts": 1185,
+   "max_dist_mm": 119.6
+  },
+  {
+   "name": "DEF-spine.001",
+   "over": 295,
+   "dominant_verts": 523,
+   "max_dist_mm": 109.0
+  },
+  {
+   "name": "DEF-spine.002",
+   "over": 102,
+   "dominant_verts": 195,
+   "max_dist_mm": 107.4
+  },
+  {
+   "name": "DEF-pelvis.R",
+   "over": 58,
+   "dominant_verts": 143,
+   "max_dist_mm": 106.4
+  },
+  {
+   "name": "DEF-spine",
+   "over": 51,
+   "dominant_verts": 130,
+   "max_dist_mm": 104.7
+  },
+  {
+   "name": "DEF-spine.005",
+   "over": 509,
+   "dominant_verts": 2066,
+   "max_dist_mm": 102.9
+  },
+  {
+   "name": "DEF-pelvis.L",
+   "over": 24,
+   "dominant_verts": 100,
+   "max_dist_mm": 99.6
+  },
+  {
+   "name": "DEF-shin.R.001",
+   "over": 32,
+   "dominant_verts": 522,
+   "max_dist_mm": 85.2
+  },
+  {
+   "name": "DEF-spine.003",
+   "over": 0,
+   "dominant_verts": 86,
+   "max_dist_mm": 79.7
+  },
+  {
+   "name": "DEF-forearm.R.001",
+   "over": 0,
+   "dominant_verts": 162,
+   "max_dist_mm": 79.2
+  },
+  {
+   "name": "DEF-shin.L",
+   "over": 0,
+   "dominant_verts": 130,
+   "max_dist_mm": 78.7
+  },
+  {
+   "name": "DEF-upper_arm.L",
+   "over": 0,
+   "dominant_verts": 2612,
+   "max_dist_mm": 73.8
+  },
+  {
+   "name": "DEF-foot.L",
+   "over": 0,
+   "dominant_verts": 1319,
+   "max_dist_mm": 72.0
+  },
+  {
+   "name": "DEF-palm.04.R",
+   "over": 0,
+   "dominant_verts": 731,
+   "max_dist_mm": 71.6
+  },
+  {
+   "name": "DEF-shin.R",
+   "over": 0,
+   "dominant_verts": 129,
+   "max_dist_mm": 69.6
+  },
+  {
+   "name": "DEF-foot.R",
+   "over": 0,
+   "dominant_verts": 435,
+   "max_dist_mm": 69.4
+  },
+  {
+   "name": "DEF-thigh.L.001",
+   "over": 0,
+   "dominant_verts": 14,
+   "max_dist_mm": 62.0
+  },
+  {
+   "name": "DEF-upper_arm.R",
+   "over": 0,
+   "dominant_verts": 59,
+   "max_dist_mm": 58.4
+  },
+  {
+   "name": "DEF-forearm.R",
+   "over": 0,
+   "dominant_verts": 121,
+   "max_dist_mm": 52.1
+  },
+  {
+   "name": "DEF-upper_arm.R.001",
+   "over": 0,
+   "dominant_verts": 69,
+   "max_dist_mm": 51.5
+  },
+  {
+   "name": "DEF-shoulder.R",
+   "over": 0,
+   "dominant_verts": 1327,
+   "max_dist_mm": 51.1
+  },
+  {
+   "name": "DEF-forearm.L.001",
+   "over": 0,
+   "dominant_verts": 200,
+   "max_dist_mm": 50.2
+  },
+  {
+   "name": "DEF-upper_arm.L.001",
+   "over": 0,
+   "dominant_verts": 73,
+   "max_dist_mm": 50.1
+  },
+  {
+   "name": "DEF-forearm.L",
+   "over": 0,
+   "dominant_verts": 111,
+   "max_dist_mm": 49.6
+  },
+  {
+   "name": "DEF-thigh.R.001",
+   "over": 0,
+   "dominant_verts": 18,
+   "max_dist_mm": 48.7
+  },
+  {
+   "name": "DEF-shoulder.L",
+   "over": 0,
+   "dominant_verts": 63,
+   "max_dist_mm": 48.4
+  },
+  {
+   "name": "DEF-palm.04.L",
+   "over": 0,
+   "dominant_verts": 431,
+   "max_dist_mm": 48.3
+  },
+  {
+   "name": "DEF-shin.L.001",
+   "over": 0,
+   "dominant_verts": 1306,
+   "max_dist_mm": 43.0
+  },
+  {
+   "name": "DEF-palm.03.L",
+   "over": 0,
+   "dominant_verts": 118,
+   "max_dist_mm": 39.5
+  },
+  {
+   "name": "DEF-palm.02.L",
+   "over": 0,
+   "dominant_verts": 145,
+   "max_dist_mm": 28.3
+  }
+ ]
+}

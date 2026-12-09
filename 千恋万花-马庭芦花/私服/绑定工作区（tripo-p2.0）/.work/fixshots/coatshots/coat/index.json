@@ -1,0 +1,22 @@
+{
+ "pose": "DEF-upper_arm.L:y:-90",
+ "parts": [
+  {
+   "idx": "p00",
+   "part": "coat_01",
+   "verts": 4625,
+   "dominant": "DEF-spine.005",
+   "p95_mm": 235.0,
+   "R": 3.018,
+   "file_rest": "p00_coat_01_rest.png",
+   "file_pose": "p00_coat_01_pose.png"
+  }
+ ],
+ "sheets": [
+  {
+   "file": "sheet_00.png",
+   "from": "p00",
+   "to": "p00"
+  }
+ ]
+}

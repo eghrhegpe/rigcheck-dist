@@ -1,0 +1,177 @@
+{
+ "schema_rev": 1,
+ "blend": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+ "out": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite8",
+ "verdict": "FAIL silhouette",
+ "stages": [
+  {
+   "id": "splitgate",
+   "level": "critical",
+   "desc": "拆件形态：件数/最大件占比/材质/UV",
+   "rc": 0,
+   "verdict": "OK",
+   "sec": 7.3,
+   "tail": [
+    "[split_gate.py]   6.9s  exit=0",
+    "    == 拆分形态门禁 rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend (rev 3) ==",
+    "    件数=72 材质=1(记账) UV重叠=0 最大件顶点=22% 最大件面数=23% 无绑定=0",
+    "    [INFO] G3m 材质数 1（单图集只记账，不拦）：换皮靠 UV 岛分离",
+    "    [WARN] G4 EYE_PAINTED_NO_ISLAND：没有独立眼件（眼睛画在脸贴图上）；本闸不拦交付形态，开合/表情另由 `run.py eyeprobe` + S5 观感判",
+    "    判词: SPLIT_PASS"
+   ]
+  },
+  {
+   "id": "bindgate",
+   "level": "critical",
+   "desc": "G1–G8：覆盖/死骨/单骨吞权重/边长拉伸/穿透/真实动作参与",
+   "rc": 0,
+   "verdict": "OK",
+   "sec": 10.6,
+   "tail": [
+    "    GATE G4 owner_share OK 最大骨 DEF-spine.006 占 19.9%（阈值 ≤30%）｜前三 DEF-spine.006 19.9%, DEF-spine.005 8.1%, DEF-foot.L 5.4%",
+    "    GATE G5 bone_extent OK 可疑骨 0 根｜阈值 长>0.35H（身高 994mm）",
+    "    GATE G6 deform_live OK 10 格 × 72 件｜skin p99.9 1.01x（arm_L_01），cloth p99.9 2.96x（coat_01）｜阈值 skin≤2.00 hair≤3.00 cloth≤3.00",
+    "    GATE G7 deform_penetration SKIP｜贴合点对 1050｜hair 变号 0（拖 0/卡 0，限 3）｜总变号 0｜最深 -｜无 hair 类件，判据无处落",
+    "    GATE G8 clip_motion OK｜clips walk_cycle,afraid_retarget｜DEAD 0｜SUSPECT 0｜",
+    "    GATE verdict OK"
+   ]
+  },
+  {
+   "id": "weights",
+   "level": "advisory",
+   "desc": "按链摆骨 45° 的权重精确率（只看不该动的没动）",
+   "rc": 0,
+   "verdict": "OK",
+   "sec": 4.3,
+   "tail": [
+    "[weight_probe.py]   3.9s  exit=0",
+    "    CHAIN arm.L driver=upper_arm_fk.L moved=4207 pure=3661 (87.0%) seize=546 far=42 d90=59.1mm disp90=233.9mm L=55.1mm → CLEAN",
+    "    CHAIN arm.R driver=upper_arm_fk.R moved=3598 pure=3132 (87.0%) seize=466 far=31 d90=55.8mm disp90=235.7mm L=54.7mm → CLEAN",
+    "    CHAIN leg.L driver=thigh_fk.L moved=4919 pure=3982 (81.0%) seize=937 far=392 d90=85.7mm disp90=420.7mm L=122.6mm → CLEAN",
+    "    CHAIN leg.R driver=thigh_fk.R moved=5256 pure=4426 (84.2%) seize=830 far=365 d90=95.9mm disp90=427.7mm L=127.1mm → CLEAN",
+    "    PROBE OK 0/4"
+   ]
+  },
+  {
+   "id": "audit",
+   "level": "advisory",
+   "desc": "越区距离：顶点离自己主导骨多远（>tol 占比）",
+   "rc": 0,
+   "verdict": "OK",
+   "sec": 7.0,
+   "tail": [
+    "== 权重分布（硬分段还是平滑）==",
+    "  [weight_audit.py]   3.4s  exit=0",
+    "== 错绑（顶点离主导骨 > 80mm）==",
+    "  [misbind_audit.py]   3.2s  exit=0"
+   ]
+  },
+  {
+   "id": "response",
+   "level": "advisory",
+   "desc": "召回：该跟的骨跟没跟上（OWNER_OFF / RIGID / CLASS_HINT）",
+   "rc": 0,
+   "verdict": "OK",
+   "sec": 5.4,
+   "tail": [
+    "[response_probe.py]   5.1s  exit=0"
+   ]
+  },
+  {
+   "id": "limits",
+   "level": "advisory",
+   "desc": "动画 clip 关节角合规",
+   "rc": 0,
+   "verdict": "OK",
+   "sec": 6.0,
+   "tail": [
+    "[anim_limits.py]   5.7s  exit=0",
+    "    CLIP afraid_retarget        膝0..0           肘7..14          髋0..0           踝0..0           LR+0.00 幅度0mm 骨长0.00% → FROZEN",
+    "    CLIP agree_retarget         膝0..0           肘7..14          髋0..0           踝0..0           LR+0.00 幅度0mm 骨长0.00% → FROZEN",
+    "    CLIP angry_01_retarget      膝0..0           肘7..14          髋0..0           踝0..0           LR+0.00 幅度0mm 骨长0.00% → FROZEN",
+    "    CLIP idle                   膝-0..0          肘7..14          髋-0..0          踝-0..0          LR+1.00 幅度3mm 骨长0.00% → FROZEN",
+    "    CLIP walk_cycle             膝-3..3          肘1..20          髋-2..2          踝-1..1          LR+1.00 幅度13mm 骨长0.09% → NEAR_STATIC"
+   ]
+  },
+  {
+   "id": "playback",
+   "level": "advisory",
+   "desc": "clip 是否能正常播放",
+   "rc": 0,
+   "verdict": "OK",
+   "sec": 4.9,
+   "tail": [
+    "[anim_playback.py]   4.5s  exit=0",
+    "    ARM Luhua_Rig 骨501 网格72 IKFK存盘{'thigh_parent.L': 0.0, 'thigh_parent.R': 0.0, 'upper_arm_parent.L': 0.0, 'upper_arm_parent.R': 0.0}",
+    "    CLIP idle                   ch=20   slot=OBMatsuri_Rig    目标=悬空           腿=   3.5 臂=   3.3 脚摆=   0.0 → PLAYS",
+    "    CLIP walk_cycle             ch=28   slot=OBMatsuri_Rig    目标=悬空           腿=  27.7 臂=  21.0 脚摆=   0.0 → NO_LIFT"
+   ]
+  },
+  {
+   "id": "tpose_shot",
+   "level": "advisory",
+   "desc": "真 T 姿出图",
+   "rc": 0,
+   "verdict": "OK",
+   "sec": 5.2,
+   "tail": [
+    "00:04.492  render           | Saved: '/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite8/shots/tpose_side.png'",
+    "Blender 5.2.5 LTS (hash 5f2fd03c4701 built 2026-11-24 02:15:05)",
+    "scripts disabled for \"/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend\", skipping 'RIG-Metarig_ui.py'",
+    "SHOT /home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite8/shots/tpose_front.png",
+    "SHOT /home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite8/shots/tpose_side.png",
+    "MANIFEST /home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite8/shots/manifest.json"
+   ]
+  },
+  {
+   "id": "shot_audit",
+   "level": "advisory",
+   "desc": "出图清单：覆盖/指纹/血缘/机位",
+   "rc": 0,
+   "verdict": "OK",
+   "sec": 0.0,
+   "tail": [
+    "SHOT_AUDIT /home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite8/shots：条目 2 / 硬错 0 / 告警 0",
+    "SHOT_AUDIT /home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite8/silhouette：条目 14 / 硬错 0 / 告警 0"
+   ]
+  },
+  {
+   "id": "silhouette",
+   "level": "critical",
+   "desc": "源 OBJ 截图回归（rest↔源、T↔源、对称）",
+   "rc": 1,
+   "verdict": "FAIL",
+   "sec": 10.9,
+   "tail": [
+    "SILHOUETTE rest_iou=0.7002  t_iou=0.7300  sym_t=0.7986  sym_src_t=0.9445",
+    "VERDICT FAIL REST_IOU T_IOU SYM_IOU",
+    "OUT /home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite8/silhouette/silhouette.json",
+    "MANIFEST /home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite8/silhouette/manifest.json",
+    "Failed to open dir (No such file or directory): ",
+    "Failed to open dir (No such file or directory):"
+   ]
+  },
+  {
+   "id": "priority",
+   "level": "advisory",
+   "desc": "绑定对象优先级：S0 骨架 / P0–P4 件级层级与违规",
+   "rc": 2,
+   "verdict": "BLOCKED",
+   "sec": 3.2,
+   "tail": [
+    "  P0  head_23          n=    5 DEF-spine.005/1.00           R_OVER(1.08>1.00)",
+    "  P0  head_24          n=    5 DEF-spine.005/1.00           R_OVER(1.11>1.00)",
+    "  P1  cloth_top_08     n=   70 DEF-breast.L/1.00            R_OVER(2.11>2.00)",
+    "  P1  cloth_top_15     n=   15 DEF-breast.R/1.00            R_OVER(3.96>2.00)",
+    "  P2  coat_01          n= 4625 DEF-shoulder.R/0.28          SHELL_MIXED",
+    "PRIORITY_OUT /home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite8/priority/priority.json"
+   ]
+  }
+ ],
+ "fatal": [
+  "silhouette"
+ ],
+ "warn": [
+  "priority"
+ ]
+}

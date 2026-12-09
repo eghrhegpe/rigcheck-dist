@@ -1,0 +1,221 @@
+{
+ "rev": 3,
+ "thresholds": {
+  "max_share": 0.4,
+  "min_cov": 0.99,
+  "min_move_mm": 2.0,
+  "min_moved_verts": 20,
+  "max_owner": 0.3,
+  "probe_deg": 20.0
+ },
+ "g1": {
+  "verdict": "OK",
+  "max_share": 0.2235,
+  "parts": 72,
+  "verts": 27196
+ },
+ "g2": {
+  "verdict": "OK",
+  "coverage": 1.0,
+  "worst": null
+ },
+ "g3": {
+  "verdict": "OK",
+  "moves": {
+   "DEF-upper_arm.L": {
+    "max_mm": 61.03,
+    "n_moved": 3516
+   },
+   "DEF-upper_arm.R": {
+    "max_mm": 22.42,
+    "n_moved": 1719
+   },
+   "DEF-forearm.L": {
+    "max_mm": 101.01,
+    "n_moved": 794
+   },
+   "DEF-forearm.R": {
+    "max_mm": 131.66,
+    "n_moved": 794
+   },
+   "DEF-thigh.L": {
+    "max_mm": 51.57,
+    "n_moved": 3920
+   },
+   "DEF-thigh.R": {
+    "max_mm": 80.88,
+    "n_moved": 3894
+   },
+   "DEF-shin.L": {
+    "max_mm": 99.79,
+    "n_moved": 2769
+   },
+   "DEF-shin.R": {
+    "max_mm": 116.68,
+    "n_moved": 2795
+   },
+   "DEF-spine.006": {
+    "max_mm": 500.69,
+    "n_moved": 11882
+   }
+  },
+  "min_moved_verts": 20,
+  "dead": []
+ },
+ "g4": {
+  "verdict": "WARN",
+  "owner": 0.3686,
+  "top": [
+   [
+    "DEF-spine.006",
+    10024.19
+   ],
+   [
+    "DEF-spine.005",
+    1919.72
+   ],
+   [
+    "DEF-foot.L",
+    1479.09
+   ]
+  ]
+ },
+ "g5": {
+  "verdict": "OK",
+  "height_m": 0.9945,
+  "bones": []
+ },
+ "g6": {
+  "verdict": "OK",
+  "worst": {
+   "skin": {
+    "p999": 1.017,
+    "max": 1.064,
+    "part": "arm_L_01"
+   },
+   "hair": {
+    "p999": 1.0,
+    "max": 1.0,
+    "part": "hair_long_R_01"
+   },
+   "cloth": {
+    "p999": 1.644,
+    "max": 1.646,
+    "part": "cloth_top_12"
+   }
+  },
+  "cells": 708
+ },
+ "g7": {
+  "verdict": "FAIL",
+  "hair_dragged": 8,
+  "hair_stuck": 0,
+  "cells": {
+   "DEF-upper_arm.L|+60|+0": {
+    "bone": "DEF-upper_arm.L",
+    "x": 60.0,
+    "z": 0.0,
+    "flips": 23,
+    "by_klass": {
+     "skin": 17,
+     "hair": 3,
+     "cloth": 3
+    },
+    "hair_dragged": 3,
+    "hair_stuck": 0,
+    "max_mm": 21.97,
+    "over1mm": 17,
+    "worst": [
+     "arm_L_01",
+     "head_01",
+     21.97
+    ]
+   },
+   "DEF-upper_arm.L|-60|+0": {
+    "bone": "DEF-upper_arm.L",
+    "x": -60.0,
+    "z": 0.0,
+    "flips": 30,
+    "by_klass": {
+     "skin": 21,
+     "hair": 3,
+     "cloth": 6
+    },
+    "hair_dragged": 3,
+    "hair_stuck": 0,
+    "max_mm": 42.88,
+    "over1mm": 23,
+    "worst": [
+     "hand_L_01",
+     "hair_long_R_01",
+     42.88
+    ]
+   },
+   "DEF-upper_arm.R|+60|+0": {
+    "bone": "DEF-upper_arm.R",
+    "x": 60.0,
+    "z": 0.0,
+    "flips": 6,
+    "by_klass": {
+     "skin": 0,
+     "hair": 2,
+     "cloth": 4
+    },
+    "hair_dragged": 2,
+    "hair_stuck": 0,
+    "max_mm": 2.2,
+    "over1mm": 3,
+    "worst": [
+     "cloth_top_01",
+     "hair_long_R_01",
+     2.2
+    ]
+   },
+   "DEF-thigh.L|+45|+0": {
+    "bone": "DEF-thigh.L",
+    "x": 45.0,
+    "z": 0.0,
+    "flips": 0,
+    "by_klass": {
+     "skin": 0,
+     "hair": 0,
+     "cloth": 0
+    },
+    "hair_dragged": 0,
+    "hair_stuck": 0,
+    "max_mm": 0.0,
+    "over1mm": 0,
+    "worst": [
+     "head_01",
+     "head_07",
+     0.0
+    ]
+   }
+  },
+  "worst": {
+   "bone": "DEF-upper_arm.L",
+   "x": -60.0,
+   "z": 0.0,
+   "flips": 30,
+   "by_klass": {
+    "skin": 21,
+    "hair": 3,
+    "cloth": 6
+   },
+   "hair_dragged": 3,
+   "hair_stuck": 0,
+   "max_mm": 42.88,
+   "over1mm": 23,
+   "worst": [
+    "hand_L_01",
+    "hair_long_R_01",
+    42.88
+   ]
+  },
+  "hair": 8,
+  "total": 59,
+  "limit": 3,
+  "reason": null
+ },
+ "verdict": "FAIL"
+}

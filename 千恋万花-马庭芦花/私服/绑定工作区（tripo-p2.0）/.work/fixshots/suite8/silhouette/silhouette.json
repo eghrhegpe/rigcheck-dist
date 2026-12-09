@@ -1,0 +1,150 @@
+{
+ "tool_rev": 3,
+ "files": {
+  "rest": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite8/silhouette/rest.png",
+  "geom_rest": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite8/silhouette/geom_rest.png",
+  "t": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite8/silhouette/tpose.png",
+  "geom_t": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite8/silhouette/geom_t.png"
+ },
+ "threshold": 0.95,
+ "rest_iou": 0.7002,
+ "rest_src_rot": 0,
+ "rest_scale": 0.977,
+ "rest_geom": {
+  "diff_px": 27868,
+  "union_px": 92965,
+  "ratio": 0.2998,
+  "diff_mm2": 62129.1,
+  "mm_per_px": 1.4931,
+  "components_n": 42,
+  "components": [
+   {
+    "px": 9799,
+    "mm2": 21846.0,
+    "bbox_px": [
+     244,
+     343,
+     315,
+     674
+    ],
+    "size_mm": [
+     107.5,
+     495.7
+    ],
+    "center_mm": [
+     -109.7,
+     -88.1
+    ]
+   },
+   {
+    "px": 8165,
+    "mm2": 18203.1,
+    "bbox_px": [
+     399,
+     229,
+     462,
+     563
+    ],
+    "size_mm": [
+     95.6,
+     500.2
+    ],
+    "center_mm": [
+     115.7,
+     79.9
+    ]
+   },
+   {
+    "px": 4026,
+    "mm2": 8975.6,
+    "bbox_px": [
+     289,
+     654,
+     372,
+     782
+    ],
+    "size_mm": [
+     125.4,
+     192.6
+    ],
+    "center_mm": [
+     -33.6,
+     -400.9
+    ]
+   }
+  ],
+  "overlay": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite8/silhouette/geom_rest.png"
+ },
+ "mm_per_px": 1.493,
+ "sym_t": 0.7986,
+ "t_iou": 0.73,
+ "t_src_rot": 90,
+ "t_scale": 0.977,
+ "sym_src_t": 0.9445,
+ "t_geom": {
+  "diff_px": 39334,
+  "union_px": 145698,
+  "ratio": 0.27,
+  "diff_mm2": 87691.5,
+  "mm_per_px": 1.4931,
+  "components_n": 70,
+  "components": [
+   {
+    "px": 7995,
+    "mm2": 17824.1,
+    "bbox_px": [
+     441,
+     252,
+     614,
+     346
+    ],
+    "size_mm": [
+     259.8,
+     141.8
+    ],
+    "center_mm": [
+     239.6,
+     224.7
+    ]
+   },
+   {
+    "px": 6649,
+    "mm2": 14823.3,
+    "bbox_px": [
+     164,
+     170,
+     320,
+     340
+    ],
+    "size_mm": [
+     234.4,
+     255.3
+    ],
+    "center_mm": [
+     -186.6,
+     290.4
+    ]
+   },
+   {
+    "px": 4896,
+    "mm2": 10915.2,
+    "bbox_px": [
+     362,
+     653,
+     421,
+     782
+    ],
+    "size_mm": [
+     89.6,
+     194.1
+    ],
+    "center_mm": [
+     36.6,
+     -400.2
+    ]
+   }
+  ],
+  "overlay": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite8/silhouette/geom_t.png"
+ },
+ "verdict": "FAIL REST_IOU T_IOU SYM_IOU"
+}

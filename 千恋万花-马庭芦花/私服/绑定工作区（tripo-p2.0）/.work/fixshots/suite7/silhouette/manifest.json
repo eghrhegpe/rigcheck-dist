@@ -1,0 +1,509 @@
+{
+ "schema_rev": 1,
+ "entries": [
+  {
+   "tool": "silhouette_regress",
+   "tool_rev": 3,
+   "blend": {
+    "path": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+    "sha": "94df8292c9cb"
+   },
+   "cam": {
+    "ortho_scale": 1.34246,
+    "loc": [
+     0.0208,
+     4.0,
+     0.4971
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     -3.1416
+    ]
+   },
+   "view": "front",
+   "pose": "rest+T(逐根对齐)",
+   "res": [
+    720,
+    900
+   ],
+   "extra": {
+    "obj_a": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/动作生成/马庭芦花-v3.obj",
+    "obj_t": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/贴图生成（8Kpbr）/马庭芦花v3-v1.obj",
+    "threshold": 0.95
+   },
+   "file": "A_rot0.png",
+   "sha": "bd08933f487ee18b",
+   "pix": "f28d24284d770042",
+   "bytes": 236211
+  },
+  {
+   "tool": "silhouette_regress",
+   "tool_rev": 3,
+   "blend": {
+    "path": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+    "sha": "94df8292c9cb"
+   },
+   "cam": {
+    "ortho_scale": 1.34246,
+    "loc": [
+     0.0208,
+     4.0,
+     0.4971
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     -3.1416
+    ]
+   },
+   "view": "front",
+   "pose": "rest+T(逐根对齐)",
+   "res": [
+    720,
+    900
+   ],
+   "extra": {
+    "obj_a": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/动作生成/马庭芦花-v3.obj",
+    "obj_t": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/贴图生成（8Kpbr）/马庭芦花v3-v1.obj",
+    "threshold": 0.95
+   },
+   "file": "A_rot180.png",
+   "sha": "8a9834588d4aadbb",
+   "pix": "5b20cd508c19d269",
+   "bytes": 236341
+  },
+  {
+   "tool": "silhouette_regress",
+   "tool_rev": 3,
+   "blend": {
+    "path": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+    "sha": "94df8292c9cb"
+   },
+   "cam": {
+    "ortho_scale": 1.34246,
+    "loc": [
+     0.0208,
+     4.0,
+     0.4971
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     -3.1416
+    ]
+   },
+   "view": "front",
+   "pose": "rest+T(逐根对齐)",
+   "res": [
+    720,
+    900
+   ],
+   "extra": {
+    "obj_a": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/动作生成/马庭芦花-v3.obj",
+    "obj_t": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/贴图生成（8Kpbr）/马庭芦花v3-v1.obj",
+    "threshold": 0.95
+   },
+   "file": "A_rot270.png",
+   "sha": "9cdbc8e534c72d78",
+   "pix": "8f42610d2e4282ac",
+   "bytes": 245777
+  },
+  {
+   "tool": "silhouette_regress",
+   "tool_rev": 3,
+   "blend": {
+    "path": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+    "sha": "94df8292c9cb"
+   },
+   "cam": {
+    "ortho_scale": 1.34246,
+    "loc": [
+     0.0208,
+     4.0,
+     0.4971
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     -3.1416
+    ]
+   },
+   "view": "front",
+   "pose": "rest+T(逐根对齐)",
+   "res": [
+    720,
+    900
+   ],
+   "extra": {
+    "obj_a": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/动作生成/马庭芦花-v3.obj",
+    "obj_t": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/贴图生成（8Kpbr）/马庭芦花v3-v1.obj",
+    "threshold": 0.95
+   },
+   "file": "A_rot90.png",
+   "sha": "7c9ce7abb9539e73",
+   "pix": "d383297e982d89ff",
+   "bytes": 245398
+  },
+  {
+   "tool": "silhouette_regress",
+   "tool_rev": 3,
+   "blend": {
+    "path": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+    "sha": "94df8292c9cb"
+   },
+   "cam": {
+    "ortho_scale": 1.34246,
+    "loc": [
+     0.0208,
+     4.0,
+     0.4971
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     -3.1416
+    ]
+   },
+   "view": "front",
+   "pose": "rest+T(逐根对齐)",
+   "res": [
+    720,
+    900
+   ],
+   "extra": {
+    "obj_a": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/动作生成/马庭芦花-v3.obj",
+    "obj_t": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/贴图生成（8Kpbr）/马庭芦花v3-v1.obj",
+    "threshold": 0.95
+   },
+   "file": "T_rot0.png",
+   "sha": "a84be3c4638a835f",
+   "pix": "f28d24284d770042",
+   "bytes": 236211
+  },
+  {
+   "tool": "silhouette_regress",
+   "tool_rev": 3,
+   "blend": {
+    "path": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+    "sha": "94df8292c9cb"
+   },
+   "cam": {
+    "ortho_scale": 1.34246,
+    "loc": [
+     0.0208,
+     4.0,
+     0.4971
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     -3.1416
+    ]
+   },
+   "view": "front",
+   "pose": "rest+T(逐根对齐)",
+   "res": [
+    720,
+    900
+   ],
+   "extra": {
+    "obj_a": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/动作生成/马庭芦花-v3.obj",
+    "obj_t": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/贴图生成（8Kpbr）/马庭芦花v3-v1.obj",
+    "threshold": 0.95
+   },
+   "file": "T_rot180.png",
+   "sha": "0a74501a4bc832c7",
+   "pix": "5b20cd508c19d269",
+   "bytes": 236341
+  },
+  {
+   "tool": "silhouette_regress",
+   "tool_rev": 3,
+   "blend": {
+    "path": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+    "sha": "94df8292c9cb"
+   },
+   "cam": {
+    "ortho_scale": 1.34246,
+    "loc": [
+     0.0208,
+     4.0,
+     0.4971
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     -3.1416
+    ]
+   },
+   "view": "front",
+   "pose": "rest+T(逐根对齐)",
+   "res": [
+    720,
+    900
+   ],
+   "extra": {
+    "obj_a": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/动作生成/马庭芦花-v3.obj",
+    "obj_t": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/贴图生成（8Kpbr）/马庭芦花v3-v1.obj",
+    "threshold": 0.95
+   },
+   "file": "T_rot270.png",
+   "sha": "4bf66f93fd19f6eb",
+   "pix": "8f42610d2e4282ac",
+   "bytes": 245777
+  },
+  {
+   "tool": "silhouette_regress",
+   "tool_rev": 3,
+   "blend": {
+    "path": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+    "sha": "94df8292c9cb"
+   },
+   "cam": {
+    "ortho_scale": 1.34246,
+    "loc": [
+     0.0208,
+     4.0,
+     0.4971
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     -3.1416
+    ]
+   },
+   "view": "front",
+   "pose": "rest+T(逐根对齐)",
+   "res": [
+    720,
+    900
+   ],
+   "extra": {
+    "obj_a": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/动作生成/马庭芦花-v3.obj",
+    "obj_t": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/贴图生成（8Kpbr）/马庭芦花v3-v1.obj",
+    "threshold": 0.95
+   },
+   "file": "T_rot90.png",
+   "sha": "6b9501c15d23e576",
+   "pix": "d383297e982d89ff",
+   "bytes": 245398
+  },
+  {
+   "tool": "silhouette_regress",
+   "tool_rev": 3,
+   "blend": {
+    "path": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+    "sha": "94df8292c9cb"
+   },
+   "cam": {
+    "ortho_scale": 1.34246,
+    "loc": [
+     0.0208,
+     4.0,
+     0.4971
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     -3.1416
+    ]
+   },
+   "view": "front",
+   "pose": "rest+T(逐根对齐)",
+   "res": [
+    720,
+    900
+   ],
+   "extra": {
+    "obj_a": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/动作生成/马庭芦花-v3.obj",
+    "obj_t": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/贴图生成（8Kpbr）/马庭芦花v3-v1.obj",
+    "threshold": 0.95
+   },
+   "file": "geom_rest.png",
+   "sha": "19f1b9ad436188f3",
+   "pix": "935beae3df05cfcb",
+   "bytes": 18761
+  },
+  {
+   "tool": "silhouette_regress",
+   "tool_rev": 3,
+   "blend": {
+    "path": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+    "sha": "94df8292c9cb"
+   },
+   "cam": {
+    "ortho_scale": 1.34246,
+    "loc": [
+     0.0208,
+     4.0,
+     0.4971
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     -3.1416
+    ]
+   },
+   "view": "front",
+   "pose": "rest+T(逐根对齐)",
+   "res": [
+    720,
+    900
+   ],
+   "extra": {
+    "obj_a": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/动作生成/马庭芦花-v3.obj",
+    "obj_t": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/贴图生成（8Kpbr）/马庭芦花v3-v1.obj",
+    "threshold": 0.95
+   },
+   "file": "geom_t.png",
+   "sha": "ad6ff7241e957184",
+   "pix": "be0f3925fb4b82fc",
+   "bytes": 20868
+  },
+  {
+   "tool": "silhouette_regress",
+   "tool_rev": 3,
+   "blend": {
+    "path": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+    "sha": "94df8292c9cb"
+   },
+   "cam": {
+    "ortho_scale": 1.34246,
+    "loc": [
+     0.0208,
+     4.0,
+     0.4971
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     -3.1416
+    ]
+   },
+   "view": "front",
+   "pose": "rest+T(逐根对齐)",
+   "res": [
+    720,
+    900
+   ],
+   "extra": {
+    "obj_a": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/动作生成/马庭芦花-v3.obj",
+    "obj_t": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/贴图生成（8Kpbr）/马庭芦花v3-v1.obj",
+    "threshold": 0.95
+   },
+   "file": "rest.png",
+   "sha": "1cf2ba151897ed61",
+   "pix": "f860cb3cdd32bfd1",
+   "bytes": 238800
+  },
+  {
+   "tool": "silhouette_regress",
+   "tool_rev": 3,
+   "blend": {
+    "path": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+    "sha": "94df8292c9cb"
+   },
+   "cam": {
+    "ortho_scale": 1.34246,
+    "loc": [
+     0.0208,
+     4.0,
+     0.4971
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     -3.1416
+    ]
+   },
+   "view": "front",
+   "pose": "rest+T(逐根对齐)",
+   "res": [
+    720,
+    900
+   ],
+   "extra": {
+    "obj_a": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/动作生成/马庭芦花-v3.obj",
+    "obj_t": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/贴图生成（8Kpbr）/马庭芦花v3-v1.obj",
+    "threshold": 0.95
+   },
+   "file": "src_a.png",
+   "sha": "e2989ebb906f87a3",
+   "pix": "f28d24284d770042",
+   "bytes": 236211
+  },
+  {
+   "tool": "silhouette_regress",
+   "tool_rev": 3,
+   "blend": {
+    "path": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+    "sha": "94df8292c9cb"
+   },
+   "cam": {
+    "ortho_scale": 1.34246,
+    "loc": [
+     0.0208,
+     4.0,
+     0.4971
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     -3.1416
+    ]
+   },
+   "view": "front",
+   "pose": "rest+T(逐根对齐)",
+   "res": [
+    720,
+    900
+   ],
+   "extra": {
+    "obj_a": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/动作生成/马庭芦花-v3.obj",
+    "obj_t": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/贴图生成（8Kpbr）/马庭芦花v3-v1.obj",
+    "threshold": 0.95
+   },
+   "file": "src_t.png",
+   "sha": "40e6ef07e9337c78",
+   "pix": "d383297e982d89ff",
+   "bytes": 245398
+  },
+  {
+   "tool": "silhouette_regress",
+   "tool_rev": 3,
+   "blend": {
+    "path": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/split_parts/luhua_coat3.fix.blend",
+    "sha": "94df8292c9cb"
+   },
+   "cam": {
+    "ortho_scale": 1.34246,
+    "loc": [
+     0.0208,
+     4.0,
+     0.4971
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     -3.1416
+    ]
+   },
+   "view": "front",
+   "pose": "rest+T(逐根对齐)",
+   "res": [
+    720,
+    900
+   ],
+   "extra": {
+    "obj_a": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/动作生成/马庭芦花-v3.obj",
+    "obj_t": "/home/user/dev/AI-3d-model-library/rigcheck-assets/千恋万花-马庭芦花/私服/生成源（tripo3d-p2）/贴图生成（8Kpbr）/马庭芦花v3-v1.obj",
+    "threshold": 0.95
+   },
+   "file": "tpose.png",
+   "sha": "f10fff5b4e2906c2",
+   "pix": "48b48f34b63f32a1",
+   "bytes": 253489
+  }
+ ]
+}

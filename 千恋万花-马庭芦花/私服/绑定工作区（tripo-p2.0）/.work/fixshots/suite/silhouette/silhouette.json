@@ -1,0 +1,16 @@
+{
+ "files": {
+  "rest": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite/silhouette/rest.png",
+  "t": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/.work/fixshots/suite/silhouette/tpose.png"
+ },
+ "threshold": 0.95,
+ "rest_iou": 0.7009,
+ "rest_src_rot": 0,
+ "rest_scale": 0.979,
+ "sym_t": 0.7262,
+ "t_iou": 0.7318,
+ "t_src_rot": 270,
+ "t_scale": 0.979,
+ "sym_src_t": 0.646,
+ "verdict": "FAIL REST_IOU T_IOU"
+}

@@ -1,0 +1,127 @@
+{
+ "rev": 4,
+ "thresholds": {
+  "max_share": 0.4,
+  "min_cov": 0.99,
+  "min_move_mm": 2.0,
+  "min_moved_verts": 20,
+  "max_owner": 0.3,
+  "probe_deg": 20.0
+ },
+ "g1": {
+  "verdict": "OK",
+  "max_share": 0.2235,
+  "parts": 72,
+  "verts": 27196
+ },
+ "g2": {
+  "verdict": "OK",
+  "coverage": 1.0,
+  "worst": null
+ },
+ "g3": {
+  "verdict": "OK",
+  "moves": {
+   "DEF-upper_arm.L": {
+    "max_mm": 67.01,
+    "n_moved": 4209
+   },
+   "DEF-upper_arm.R": {
+    "max_mm": 26.63,
+    "n_moved": 3548
+   },
+   "DEF-forearm.L": {
+    "max_mm": 101.01,
+    "n_moved": 1301
+   },
+   "DEF-forearm.R": {
+    "max_mm": 131.4,
+    "n_moved": 1333
+   },
+   "DEF-thigh.L": {
+    "max_mm": 52.26,
+    "n_moved": 5203
+   },
+   "DEF-thigh.R": {
+    "max_mm": 80.88,
+    "n_moved": 5691
+   },
+   "DEF-shin.L": {
+    "max_mm": 100.53,
+    "n_moved": 2769
+   },
+   "DEF-shin.R": {
+    "max_mm": 117.61,
+    "n_moved": 2795
+   },
+   "DEF-spine.006": {
+    "max_mm": 162.19,
+    "n_moved": 7606
+   }
+  },
+  "min_moved_verts": 20,
+  "dead": []
+ },
+ "g4": {
+  "verdict": "OK",
+  "owner": 0.1985,
+  "top": [
+   [
+    "DEF-spine.006",
+    5399.67
+   ],
+   [
+    "DEF-spine.005",
+    2212.06
+   ],
+   [
+    "DEF-foot.L",
+    1479.55
+   ]
+  ]
+ },
+ "g5": {
+  "verdict": "OK",
+  "height_m": 0.9945,
+  "bones": []
+ },
+ "g8": {
+  "verdict": "OK",
+  "clips": [
+   "walk_cycle",
+   "afraid_retarget"
+  ],
+  "dead": [],
+  "big_suspect": [],
+  "reason": null
+ },
+ "g6": {
+  "verdict": "OK",
+  "worst": {
+   "skin": {
+    "p999": 1.008,
+    "max": 1.07,
+    "part": "arm_L_01"
+   },
+   "hair": null,
+   "cloth": {
+    "p999": 2.961,
+    "max": 6.251,
+    "part": "coat_01"
+   }
+  },
+  "cells": 708
+ },
+ "g7": {
+  "verdict": "SKIP",
+  "hair_dragged": null,
+  "hair_stuck": null,
+  "cells": {},
+  "worst": null,
+  "hair": 0,
+  "total": 0,
+  "limit": 3,
+  "reason": "无 hair 类件，判据无处落"
+ },
+ "verdict": "OK"
+}

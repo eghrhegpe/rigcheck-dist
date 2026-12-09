@@ -1,0 +1,268 @@
+{
+ "tool_rev": 1,
+ "meshes": [
+  "arm_L_01",
+  "arm_L_02",
+  "body_01",
+  "body_02",
+  "cloth_long_L_01",
+  "cloth_top_01",
+  "cloth_top_02",
+  "cloth_top_03",
+  "cloth_top_04",
+  "cloth_top_05",
+  "cloth_top_06",
+  "cloth_top_07",
+  "cloth_top_08",
+  "cloth_top_09",
+  "cloth_top_10",
+  "cloth_top_11",
+  "cloth_top_12",
+  "cloth_top_13",
+  "cloth_top_14",
+  "cloth_top_15",
+  "coat_01",
+  "foot_L_01",
+  "foot_L_02",
+  "foot_L_03",
+  "foot_L_04",
+  "foot_L_05",
+  "foot_R_01",
+  "foot_R_02",
+  "foot_R_03",
+  "foot_R_04",
+  "foot_R_05",
+  "hand_L_01",
+  "hand_L_02",
+  "hand_R_01",
+  "head_01",
+  "head_02",
+  "head_03",
+  "head_04",
+  "head_05",
+  "head_06",
+  "head_07",
+  "head_08",
+  "head_09",
+  "head_10",
+  "head_11",
+  "head_12",
+  "head_13",
+  "head_14",
+  "head_15",
+  "head_16",
+  "head_17",
+  "head_18",
+  "head_19",
+  "head_20",
+  "head_21",
+  "head_22",
+  "head_23",
+  "head_24",
+  "hip_01",
+  "leg_L_01",
+  "leg_L_02",
+  "leg_L_03",
+  "leg_L_04",
+  "leg_L_05",
+  "leg_L_06",
+  "leg_R_01",
+  "leg_R_02",
+  "leg_R_03",
+  "leg_R_04",
+  "leg_R_05",
+  "leg_R_06",
+  "leg_R_07"
+ ],
+ "pure_w": 0.2,
+ "deg": 45.0,
+ "thr_mm": 2.0,
+ "expect": {
+  "hand": [
+   80.0,
+   50.0
+  ],
+  "arm": [
+   80.0,
+   50.0
+  ],
+  "leg": [
+   55.0,
+   30.0
+  ]
+ },
+ "chains": [
+  {
+   "chain": "arm",
+   "side": "L",
+   "driver": "upper_arm_fk.L",
+   "moved": 4207,
+   "pure": 3661,
+   "purity": 87.0,
+   "seize": 546,
+   "far": 42,
+   "dist_p50_mm": 41.5,
+   "dist_p90_mm": 59.1,
+   "bone_len_mm": 55.1,
+   "dyn_p50_mm": 16.6,
+   "dyn_p90_mm": 233.9,
+   "top_dom": [
+    [
+     "DEF-upper_arm.L",
+     2611
+    ],
+    [
+     "DEF-palm.04.L",
+     431
+    ],
+    [
+     "DEF-forearm.L.001",
+     200
+    ],
+    [
+     "DEF-thigh.L",
+     176
+    ],
+    [
+     "DEF-breast.L",
+     165
+    ]
+   ],
+   "verdict": "CLEAN",
+   "tried": [
+    "upper_arm_fk.L",
+    "upper_arm.L",
+    "DEF-upper_arm.L"
+   ]
+  },
+  {
+   "chain": "arm",
+   "side": "R",
+   "driver": "upper_arm_fk.R",
+   "moved": 3598,
+   "pure": 3132,
+   "purity": 87.0,
+   "seize": 466,
+   "far": 31,
+   "dist_p50_mm": 40.6,
+   "dist_p90_mm": 55.8,
+   "bone_len_mm": 54.7,
+   "dyn_p50_mm": 10.3,
+   "dyn_p90_mm": 235.7,
+   "top_dom": [
+    [
+     "DEF-shoulder.R",
+     1279
+    ],
+    [
+     "DEF-breast.R",
+     881
+    ],
+    [
+     "DEF-palm.04.R",
+     731
+    ],
+    [
+     "DEF-thigh.R",
+     208
+    ],
+    [
+     "DEF-forearm.R.001",
+     162
+    ]
+   ],
+   "verdict": "CLEAN",
+   "tried": [
+    "upper_arm_fk.R",
+    "upper_arm.R",
+    "DEF-upper_arm.R"
+   ]
+  },
+  {
+   "chain": "leg",
+   "side": "L",
+   "driver": "thigh_fk.L",
+   "moved": 4919,
+   "pure": 3982,
+   "purity": 81.0,
+   "seize": 937,
+   "far": 392,
+   "dist_p50_mm": 49.5,
+   "dist_p90_mm": 85.7,
+   "bone_len_mm": 122.6,
+   "dyn_p50_mm": 353.5,
+   "dyn_p90_mm": 420.7,
+   "top_dom": [
+    [
+     "DEF-thigh.L",
+     1477
+    ],
+    [
+     "DEF-foot.L",
+     1319
+    ],
+    [
+     "DEF-shin.L.001",
+     1306
+    ],
+    [
+     "DEF-thigh.R",
+     344
+    ],
+    [
+     "DEF-shin.L",
+     130
+    ]
+   ],
+   "verdict": "CLEAN",
+   "tried": [
+    "thigh_fk.L",
+    "thigh.L",
+    "DEF-thigh.L"
+   ]
+  },
+  {
+   "chain": "leg",
+   "side": "R",
+   "driver": "thigh_fk.R",
+   "moved": 5256,
+   "pure": 4426,
+   "purity": 84.2,
+   "seize": 830,
+   "far": 365,
+   "dist_p50_mm": 67.5,
+   "dist_p90_mm": 95.9,
+   "bone_len_mm": 127.1,
+   "dyn_p50_mm": 315.6,
+   "dyn_p90_mm": 427.7,
+   "top_dom": [
+    [
+     "DEF-thigh.R",
+     1776
+    ],
+    [
+     "DEF-toe.R",
+     1691
+    ],
+    [
+     "DEF-shin.R.001",
+     522
+    ],
+    [
+     "DEF-foot.R",
+     435
+    ],
+    [
+     "DEF-thigh.L",
+     319
+    ]
+   ],
+   "verdict": "CLEAN",
+   "tried": [
+    "thigh_fk.R",
+    "thigh.R",
+    "DEF-thigh.R"
+   ]
+  }
+ ]
+}

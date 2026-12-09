@@ -1,0 +1,70 @@
+{
+  "rev": 1,
+  "arm": "Luhua_Rig",
+  "ikfk_saved": {
+    "thigh_parent.L": 0.0,
+    "thigh_parent.R": 0.0,
+    "upper_arm_parent.L": 0.0,
+    "upper_arm_parent.R": 0.0
+  },
+  "clips": [
+    {
+      "bindable": true,
+      "leg_channels": false,
+      "slot": "OBMatsuri_Rig",
+      "target_id": null,
+      "channels": 20,
+      "bones": [
+        "chest",
+        "head",
+        "hips",
+        "upper_arm_fk.L",
+        "upper_arm_fk.R"
+      ],
+      "max_mm": 6.3,
+      "leg_mm": 3.5,
+      "arm_mm": 3.3,
+      "foot_swing_mm": 0.0,
+      "verdict": "PLAYS",
+      "frames": 61,
+      "name": "idle",
+      "ikfk_saved": {
+        "thigh_parent.L": 0.0,
+        "thigh_parent.R": 0.0,
+        "upper_arm_parent.L": 0.0,
+        "upper_arm_parent.R": 0.0
+      }
+    },
+    {
+      "bindable": true,
+      "leg_channels": true,
+      "slot": "OBMatsuri_Rig",
+      "target_id": null,
+      "channels": 28,
+      "bones": [
+        "shin_fk.L",
+        "shin_fk.R",
+        "thigh_fk.L",
+        "thigh_fk.R",
+        "torso",
+        "upper_arm_fk.L",
+        "upper_arm_fk.R"
+      ],
+      "max_mm": 38.9,
+      "leg_mm": 27.7,
+      "arm_mm": 21.0,
+      "foot_swing_mm": 0.0,
+      "verdict": "NO_LIFT",
+      "frames": 31,
+      "name": "walk_cycle",
+      "ikfk_saved": {
+        "thigh_parent.L": 0.0,
+        "thigh_parent.R": 0.0,
+        "upper_arm_parent.L": 0.0,
+        "upper_arm_parent.R": 0.0
+      }
+    }
+  ],
+  "clips_after_fix": null,
+  "renamed": []
+}

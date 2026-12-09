@@ -1,357 +1,1373 @@
 {
- "asset": "千恋万花-鞍马小春",
- "kind": "character",
- "source": "",
- "generated": "2026-12-05T07:02:45+08:00",
- "files": {
-  "blend": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.blend",
-  "glb": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb",
-  "blend_mb": 2.6,
-  "glb_mb": 12.8,
-  "sha_stamped": "2026-12-06T12:44:38+08:00",
-  "stage": "S4",
-  "archived": {
-   "千恋万花-鞍马小春/和服/": "千恋万花-鞍马小春/私服/",
-   "千恋万花-鞍马小春/私服/参考图/原始立绘/": "千恋万花-鞍马小春/私服/参考图/权威源立绘/",
-   "千恋万花-鞍马小春/私服/参考图/views/": "千恋万花-鞍马小春/私服/参考图/三视图输入源/",
-   "千恋万花-鞍马小春/私服/参考图/三视图输入源/T姿态_侧面.png": "千恋万花-鞍马小春/私服/参考图/三视图输入源/left.png",
-   "千恋万花-鞍马小春/私服/参考图/三视图输入源/T姿态_正面.png": "千恋万花-鞍马小春/私服/参考图/三视图输入源/front.png",
-   "千恋万花-鞍马小春/私服/参考图/三视图输入源/T姿态_背面.png": "千恋万花-鞍马小春/私服/参考图/三视图输入源/back.png",
-   "千恋万花-鞍马小春/私服/参考图/三视图输入源/鞍马小春-T姿态.png": "千恋万花-鞍马小春/私服/参考图/三视图输入源/tpose.png",
-   "千恋万花-鞍马小春/私服/参考图/三视图输入源/鞍马小春_T姿态_三视图.png": "千恋万花-鞍马小春/私服/参考图/整件三视图/鞍马小春_T姿态_三视图.png",
-   "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.glb": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_sym_animated.glb",
-   "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.blend": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_sym_animated.blend"
+  "asset": "千恋万花-鞍马小春",
+  "kind": "character",
+  "source": "",
+  "generated": "2026-12-05T07:02:45+08:00",
+  "files": {
+    "blend": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.blend",
+    "glb": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb",
+    "blend_mb": 2.6,
+    "glb_mb": 12.8,
+    "sha_stamped": "2026-12-06T12:44:38+08:00",
+    "stage": "S4",
+    "archived": {
+      "千恋万花-鞍马小春/和服/": "千恋万花-鞍马小春/私服/",
+      "千恋万花-鞍马小春/私服/参考图/原始立绘/": "千恋万花-鞍马小春/私服/参考图/权威源立绘/",
+      "千恋万花-鞍马小春/私服/参考图/views/": "千恋万花-鞍马小春/私服/参考图/三视图输入源/",
+      "千恋万花-鞍马小春/私服/参考图/三视图输入源/T姿态_侧面.png": "千恋万花-鞍马小春/私服/参考图/三视图输入源/left.png",
+      "千恋万花-鞍马小春/私服/参考图/三视图输入源/T姿态_正面.png": "千恋万花-鞍马小春/私服/参考图/三视图输入源/front.png",
+      "千恋万花-鞍马小春/私服/参考图/三视图输入源/T姿态_背面.png": "千恋万花-鞍马小春/私服/参考图/三视图输入源/back.png",
+      "千恋万花-鞍马小春/私服/参考图/三视图输入源/鞍马小春-T姿态.png": "千恋万花-鞍马小春/私服/参考图/三视图输入源/tpose.png",
+      "千恋万花-鞍马小春/私服/参考图/三视图输入源/鞍马小春_T姿态_三视图.png": "千恋万花-鞍马小春/私服/参考图/整件三视图/鞍马小春_T姿态_三视图.png",
+      "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.glb": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_sym_animated.glb",
+      "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.blend": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_sym_animated.blend"
+    },
+    "blend_sha": "fd24430fc211ee0645c2e9db0fe0aeded93fe179913fd9432637cba729a21b39",
+    "glb_sha": "8f95c9c790719d65c24655928c012f81e85a88820d1776d468ad99e963fa1e5e",
+    "sha_src": "relink",
+    "primary_outfit": "私服",
+    "vrm": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm.glb",
+    "vrm_mb": 38.0,
+    "vrm_sha": "0dd2133c25873589eb1fd3fc494c0e7a3731e7ce5da24313f283806fd7e57ae5",
+    "vrm_spring": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm_spring.glb",
+    "vrm_spring_mb": 38.1,
+    "vrm_spring_sha": "57596f5490647f085d31f8edc6a860df26505d4b676ae1fa84921f8b4170e803",
+    "glb_tex": {
+      "pack": "内嵌 鞍马小春-带贴图.glb",
+      "res": "4096x4096",
+      "channels": {
+        "basecolor": {
+          "res": "4096x4096",
+          "sha256": "91dba52b67990e35c82c7a2bfdc4f6279ff2374a0e686ab75b4245affa66dcb8"
+        }
+      }
+    },
+    "outfits": {
+      "甜品店服": {
+        "blend": "千恋万花-鞍马小春/甜品店服/绑定工作区（tripo-p2.0）/koharu_dessert_2k_refit_bind.blend",
+        "glb": "千恋万花-鞍马小春/甜品店服/绑定工作区（tripo-p2.0）/koharu_dessert_2k_refit_bind.glb",
+        "blend_mb": 4.84,
+        "glb_mb": 4.19,
+        "blend_sha": "ed26192aa684",
+        "glb_sha": "968bb84f845f",
+        "sha_src": "freeze",
+        "stage": "S6",
+        "bind": "ok",
+        "status": "PASS_WITH_LIMITS",
+        "generated": "2026-12-09T10:43:58",
+        "checks": {
+          "glb_gate": {
+            "verdict": "WARN",
+            "findings": [
+              {
+                "level": "WARN",
+                "code": "EMPTY_CHAIN",
+                "msg": "toe 整族 0 权重：这条链在引擎里不会动"
+              }
+            ],
+            "tool_rev": 1,
+            "rule_deps": {
+              "rig_families": "2026-12-04"
+            },
+            "src_sha256": "73982ee704582da8"
+          },
+          "split": {
+            "verdict": "SPLIT_PASS",
+            "tool_rev": null,
+            "file": "koharu_dessert_2k_refit_bind.blend",
+            "stats": {
+              "parts": 62,
+              "topo": {
+                "edges": 111708,
+                "faces": 73714,
+                "nonmanifold": 292,
+                "degenerate": 0,
+                "nonmanifold_pct": 0.26,
+                "degenerate_pct": 0.0,
+                "watertight": false
+              },
+              "materials": 1,
+              "uv": {
+                "cells": 50870,
+                "overlap_cells": 0,
+                "parts_with_uv": 51,
+                "pairs_total": 0
+              },
+              "max_vert_share": 0.358,
+              "max_tri_share": 0.365,
+              "unbound": 0,
+              "eyes": [],
+              "eye_mode": "painted",
+              "errors": 0,
+              "implied": 0
+            },
+            "codes": [
+              {
+                "code": "G3m",
+                "level": "INFO",
+                "msg": "材质数 1（单图集只记账，不拦）：换皮靠 UV 岛分离"
+              },
+              {
+                "code": "G4",
+                "level": "WARN",
+                "msg": "EYE_PAINTED_NO_ISLAND：没有独立眼件（眼睛画在脸贴图上）；本闸不拦交付形态，开合/表情另由 `run.py eyeprobe` + S5 观感判"
+              },
+              {
+                "code": "G9",
+                "level": "INFO",
+                "msg": "边界边 2499/111708（2.2%）：开放壳常态，不判破洞"
+              },
+              {
+                "code": "G10",
+                "level": "INFO",
+                "msg": "非流形边 292/111708（0.3%）：低于 5%，记数不拦"
+              }
+            ]
+          },
+          "deform_probe": {
+            "armature": "Koharu_Tripo_Refit_Rig",
+            "blend": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-鞍马小春/甜品店服/绑定工作区（tripo-p2.0）/koharu_dessert_2k_refit_bind.glb",
+            "tool_rev": "2026-12-06c",
+            "measured_from": "glb",
+            "non_exported_modifiers": [],
+            "double_deform_fixed": [],
+            "poses_run": 216,
+            "failed_poses": 95,
+            "over_total": 8966,
+            "over_poses_listed": 216,
+            "peak_mm": 90.81,
+            "peak_bone": "DEF-spine",
+            "peak_axis": "Z",
+            "peak_deg": 45.0,
+            "peak_gt_edge": 955,
+            "src_report": "千恋万花-鞍马小春_甜品店服_deform.json",
+            "probe_generated": "2026-12-09T07:45:28+08:00",
+            "poses_blocked": 0,
+            "blocked_bones": [],
+            "gate_mm": 10.47,
+            "height_m": 1.1634,
+            "worst": [
+              {
+                "bone": "DEF-spine",
+                "axis": "X",
+                "deg": 45.0,
+                "max_mm": 90.27,
+                "p99_mm": 9.63,
+                "gt_edge": 1055,
+                "gt_2x": 297,
+                "max_strain": 17.126,
+                "p99_strain": 1.005,
+                "p99_mm_w": 14.62,
+                "p99_strain_w": 0.921,
+                "verdict_w": "FAIL",
+                "verdict_reason_w": "p99+spike",
+                "verdict": "FAIL",
+                "verdict_reason": "spike",
+                "over_by_obj": {
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.017": 809,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.022": 9,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.025": 237
+                },
+                "over_long": 171,
+                "over_short": 884,
+                "over_rest_median_mm": 11.2
+              },
+              {
+                "bone": "DEF-spine",
+                "axis": "Z",
+                "deg": 45.0,
+                "max_mm": 90.81,
+                "p99_mm": 9.21,
+                "gt_edge": 955,
+                "gt_2x": 337,
+                "max_strain": 17.23,
+                "p99_strain": 0.884,
+                "p99_mm_w": 14.18,
+                "p99_strain_w": 0.905,
+                "verdict_w": "FAIL",
+                "verdict_reason_w": "p99+spike",
+                "verdict": "FAIL",
+                "verdict_reason": "spike",
+                "over_by_obj": {
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.017": 684,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.022": 15,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.024": 4,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.025": 252
+                },
+                "over_long": 175,
+                "over_short": 780,
+                "over_rest_median_mm": 11.3
+              },
+              {
+                "bone": "DEF-spine",
+                "axis": "Z",
+                "deg": -45.0,
+                "max_mm": 83.41,
+                "p99_mm": 7.78,
+                "gt_edge": 729,
+                "gt_2x": 227,
+                "max_strain": 15.826,
+                "p99_strain": 0.764,
+                "p99_mm_w": 13.27,
+                "p99_strain_w": 0.769,
+                "verdict_w": "FAIL",
+                "verdict_reason_w": "p99+spike",
+                "verdict": "FAIL",
+                "verdict_reason": "spike",
+                "over_by_obj": {
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.017": 508,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.022": 17,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.025": 204
+                },
+                "over_long": 177,
+                "over_short": 552,
+                "over_rest_median_mm": 12.3
+              },
+              {
+                "bone": "DEF-spine.001",
+                "axis": "X",
+                "deg": 45.0,
+                "max_mm": 69.46,
+                "p99_mm": 7.16,
+                "gt_edge": 628,
+                "gt_2x": 162,
+                "max_strain": 13.178,
+                "p99_strain": 0.716,
+                "p99_mm_w": 12.21,
+                "p99_strain_w": 0.689,
+                "verdict_w": "FAIL",
+                "verdict_reason_w": "p99+spike",
+                "verdict": "FAIL",
+                "verdict_reason": "spike",
+                "over_by_obj": {
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.017": 441,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.022": 1,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.025": 186
+                },
+                "over_long": 126,
+                "over_short": 502,
+                "over_rest_median_mm": 11.4
+              },
+              {
+                "bone": "DEF-spine",
+                "axis": "X",
+                "deg": -45.0,
+                "max_mm": 84.06,
+                "p99_mm": 6.79,
+                "gt_edge": 608,
+                "gt_2x": 257,
+                "max_strain": 15.948,
+                "p99_strain": 0.653,
+                "p99_mm_w": 11.26,
+                "p99_strain_w": 0.636,
+                "verdict_w": "FAIL",
+                "verdict_reason_w": "p99+spike",
+                "verdict": "FAIL",
+                "verdict_reason": "spike",
+                "over_by_obj": {
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.017": 377,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.025": 231
+                },
+                "over_long": 100,
+                "over_short": 508,
+                "over_rest_median_mm": 10.0
+              }
+            ],
+            "bone_axis_outside": [
+              {
+                "bone": "DEF-breast.R",
+                "outside": 5,
+                "stations": 5,
+                "max_dist_mm": 393.11
+              },
+              {
+                "bone": "DEF-breast.L",
+                "outside": 5,
+                "stations": 5,
+                "max_dist_mm": 385.8
+              },
+              {
+                "bone": "DEF-toe.R",
+                "outside": 5,
+                "stations": 5,
+                "max_dist_mm": 105.32
+              },
+              {
+                "bone": "DEF-toe.L",
+                "outside": 5,
+                "stations": 5,
+                "max_dist_mm": 104.11
+              },
+              {
+                "bone": "DEF-hand.R",
+                "outside": 5,
+                "stations": 5,
+                "max_dist_mm": 81.19
+              },
+              {
+                "bone": "DEF-forearm.R.001",
+                "outside": 5,
+                "stations": 5,
+                "max_dist_mm": 80.94
+              }
+            ],
+            "roll_flags": [],
+            "verdict_failed_poses": 43,
+            "verdict_caliber": "p99>gate 或 max>2×gate",
+            "failed_poses_p99": 0,
+            "failed_poses_spike": 43,
+            "over_by_obj": {
+              "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.017": 6580,
+              "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.025": 2276,
+              "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.022": 50,
+              "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.055": 30,
+              "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.016": 19,
+              "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.032": 7
+            },
+            "over_long": 2981,
+            "over_short": 5985
+          },
+          "deform_pose": {
+            "named_pose_runs": 42,
+            "named_pose_failed": 34,
+            "named_pose_skipped": 1,
+            "named_pose_blocked": 0,
+            "tool_rev": "2026-12-06c",
+            "worst": [
+              {
+                "pose": "torso_twist",
+                "bones": [
+                  "DEF-spine",
+                  "DEF-spine.001",
+                  "DEF-spine.002",
+                  "DEF-spine.003",
+                  "DEF-spine.004",
+                  "DEF-spine.005",
+                  "DEF-spine.006"
+                ],
+                "axis": "X",
+                "deg": -45.0,
+                "max_mm": 144.84,
+                "p99_mm": 17.65,
+                "gt_edge": 2609,
+                "gt_2x": 894,
+                "max_strain": 27.481,
+                "p99_strain": 1.73,
+                "p99_mm_w": 25.24,
+                "p99_strain_w": 1.755,
+                "verdict_w": "FAIL",
+                "verdict_reason_w": "p99+spike",
+                "verdict": "FAIL",
+                "verdict_reason": "p99+spike",
+                "over_by_obj": {
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.017": 2189,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.018": 65,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.022": 17,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.025": 325,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.048": 13
+                },
+                "over_long": 938,
+                "over_short": 1671,
+                "over_rest_median_mm": 13.8
+              },
+              {
+                "pose": "torso_twist",
+                "bones": [
+                  "DEF-spine",
+                  "DEF-spine.001",
+                  "DEF-spine.002",
+                  "DEF-spine.003",
+                  "DEF-spine.004",
+                  "DEF-spine.005",
+                  "DEF-spine.006"
+                ],
+                "axis": "Z",
+                "deg": 45.0,
+                "max_mm": 159.64,
+                "p99_mm": 17.07,
+                "gt_edge": 2419,
+                "gt_2x": 882,
+                "max_strain": 30.289,
+                "p99_strain": 1.804,
+                "p99_mm_w": 26.74,
+                "p99_strain_w": 1.823,
+                "verdict_w": "FAIL",
+                "verdict_reason_w": "p99+spike",
+                "verdict": "FAIL",
+                "verdict_reason": "p99+spike",
+                "over_by_obj": {
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.017": 1893,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.018": 19,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.022": 56,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.024": 12,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.025": 415,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.048": 14,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.049": 10
+                },
+                "over_long": 704,
+                "over_short": 1715,
+                "over_rest_median_mm": 12.2
+              },
+              {
+                "pose": "torso_twist",
+                "bones": [
+                  "DEF-spine",
+                  "DEF-spine.001",
+                  "DEF-spine.002",
+                  "DEF-spine.003",
+                  "DEF-spine.004",
+                  "DEF-spine.005",
+                  "DEF-spine.006"
+                ],
+                "axis": "Z",
+                "deg": -45.0,
+                "max_mm": 173.36,
+                "p99_mm": 16.49,
+                "gt_edge": 2365,
+                "gt_2x": 823,
+                "max_strain": 32.891,
+                "p99_strain": 1.705,
+                "p99_mm_w": 26.46,
+                "p99_strain_w": 1.685,
+                "verdict_w": "FAIL",
+                "verdict_reason_w": "p99+spike",
+                "verdict": "FAIL",
+                "verdict_reason": "p99+spike",
+                "over_by_obj": {
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.017": 1813,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.018": 19,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.022": 147,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.024": 15,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.025": 371
+                },
+                "over_long": 698,
+                "over_short": 1667,
+                "over_rest_median_mm": 12.7
+              },
+              {
+                "pose": "torso_twist",
+                "bones": [
+                  "DEF-spine",
+                  "DEF-spine.001",
+                  "DEF-spine.002",
+                  "DEF-spine.003",
+                  "DEF-spine.004",
+                  "DEF-spine.005",
+                  "DEF-spine.006"
+                ],
+                "axis": "X",
+                "deg": 45.0,
+                "max_mm": 166.99,
+                "p99_mm": 15.89,
+                "gt_edge": 2083,
+                "gt_2x": 782,
+                "max_strain": 31.683,
+                "p99_strain": 1.523,
+                "p99_mm_w": 28.32,
+                "p99_strain_w": 1.635,
+                "verdict_w": "FAIL",
+                "verdict_reason_w": "p99+spike",
+                "verdict": "FAIL",
+                "verdict_reason": "p99+spike",
+                "over_by_obj": {
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.017": 1668,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.018": 75,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.022": 29,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.025": 311
+                },
+                "over_long": 698,
+                "over_short": 1385,
+                "over_rest_median_mm": 13.0
+              },
+              {
+                "pose": "torso_twist",
+                "bones": [
+                  "DEF-spine",
+                  "DEF-spine.001",
+                  "DEF-spine.002",
+                  "DEF-spine.003",
+                  "DEF-spine.004",
+                  "DEF-spine.005",
+                  "DEF-spine.006"
+                ],
+                "axis": "Y",
+                "deg": 45.0,
+                "max_mm": 35.03,
+                "p99_mm": 7.78,
+                "gt_edge": 559,
+                "gt_2x": 50,
+                "max_strain": 5.514,
+                "p99_strain": 0.492,
+                "p99_mm_w": 13.86,
+                "p99_strain_w": 0.591,
+                "verdict_w": "FAIL",
+                "verdict_reason_w": "p99+spike",
+                "verdict": "FAIL",
+                "verdict_reason": "spike",
+                "over_by_obj": {
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.017": 416,
+                  "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.022": 143
+                },
+                "over_long": 288,
+                "over_short": 271,
+                "over_rest_median_mm": 20.3
+              }
+            ]
+          },
+          "anim_probe": {
+            "armature": "Koharu_Tripo_Refit_Rig",
+            "gate_mm": 10.47,
+            "tool_rev": "2026-12-04",
+            "frames_sampled": 38,
+            "by_action": {
+              "idle": {
+                "max_mm": 1.6,
+                "frames_sampled": 25,
+                "worst_frame": 20,
+                "frames": 25,
+                "edges_over_gate": 0,
+                "edges_total": 116709
+              },
+              "walk_cycle": {
+                "max_mm": 7.8,
+                "frames_sampled": 13,
+                "worst_frame": 16,
+                "frames": 13,
+                "edges_over_gate": 0,
+                "edges_total": 116709
+              }
+            }
+          },
+          "s3gate": {
+            "verdict": "PASS_WITH_LIMITS",
+            "rc": 0,
+            "tool_rev": 2,
+            "src_file": "koharu_dessert_2k_refit_bind.glb",
+            "src_sha256": "e304bdb5e3424084",
+            "checks": [
+              {
+                "code": "PART_WARN",
+                "level": "PASS_WITH_LIMITS",
+                "detail": "可疑件 6/62（非流形6）",
+                "action": "薄壳/非流形占比级提醒：裙片发片属正常开放薄面（docs/712），目检定夺"
+              },
+              {
+                "code": "RIGGED_NOTE",
+                "level": "PASS_WITH_LIMITS",
+                "detail": "已绑（skin 1 / joints 35）",
+                "action": "有权重禁焊/改拓扑（耀星教训）；交付判定走 deliver + glb_probe，别用 s3gate"
+              },
+              {
+                "code": "UV_GATE",
+                "level": "PASS_WITH_LIMITS",
+                "detail": "UV 岛 411（判读 PASS）",
+                "action": ""
+              }
+            ],
+            "readouts": {
+              "verts": 31778,
+              "tri": 51258,
+              "parts_total": 62,
+              "shells": 62,
+              "shell_merges": 0,
+              "suspect": 6,
+              "uv_islands": 411,
+              "boundary_edges": 2403,
+              "nonmanifold_edges": 292,
+              "lineage_guess": "tripo_split",
+              "strata": {
+                "lineage": "tripo_split",
+                "n_files": 115,
+                "n_parts": 8156,
+                "small_n": false,
+                "metrics": {
+                  "shells_per_1k": {
+                    "value": 1.21,
+                    "p50": 1.77,
+                    "p95": 3.54,
+                    "p99": 10.41,
+                    "max": 11.21
+                  },
+                  "bnd_per_1k": {
+                    "value": 46.88,
+                    "p50": 83.42,
+                    "p95": 199.07,
+                    "p99": 365.62,
+                    "max": 458.87
+                  },
+                  "nm_per_1k": {
+                    "value": 5.7,
+                    "p50": 25.61,
+                    "p95": 73.47,
+                    "p99": 110.72,
+                    "max": 246.23
+                  }
+                }
+              }
+            },
+            "topk": [
+              {
+                "part": 44,
+                "score": 0.965,
+                "nm_pct": 0.97,
+                "hole_pct": 0.54,
+                "faces": 34,
+                "verts": 20,
+                "nm_edges": 5,
+                "hole_ratio": 0.24,
+                "suspect": "非流形25%",
+                "bbox": [
+                  0.058,
+                  0.062,
+                  1.041,
+                  1.045,
+                  0.056,
+                  0.057
+                ],
+                "y_band": 0.89
+              },
+              {
+                "part": 42,
+                "score": 0.955,
+                "nm_pct": 0.95,
+                "hole_pct": 0.53,
+                "faces": 44,
+                "verts": 26,
+                "nm_edges": 4,
+                "hole_ratio": 0.23,
+                "suspect": "非流形15%",
+                "bbox": [
+                  -0.009,
+                  -0.005,
+                  1.041,
+                  1.045,
+                  0.058,
+                  0.06
+                ],
+                "y_band": 0.89
+              },
+              {
+                "part": 14,
+                "score": 0.902,
+                "nm_pct": 0.9,
+                "hole_pct": 0.29,
+                "faces": 717,
+                "verts": 378,
+                "nm_edges": 17,
+                "hole_ratio": 0.1,
+                "suspect": "非流形4%",
+                "bbox": [
+                  0.067,
+                  0.101,
+                  0.06,
+                  0.141,
+                  0.027,
+                  0.051
+                ],
+                "y_band": 0.08
+              }
+            ]
+          }
+        },
+        "known_limits": [
+          "2K 仅 baseColor（PBR_INCOMPLETE）；62 壳拆件；裤袜(.016) 髋带 z0.36–0.68 细分 2 刀 + 带内平滑 6 轮；上衣裙(.017) 8 影响压 4 后补 12 轮平滑；裙区挂单根 DEF-skirt（joints 36），walk/idle 已烘裙摆（最大 8°，前摆腿驱动，3 帧平滑，门槛余量 10.47→7.8mm）；heat 覆盖 99.0% + 最近骨补；delight=off",
+          "2026-12-09 腰/裙区扩带平滑（.017 z0.42–0.62，6 轮）：腰前屈 48.7→22.8、裙前摆 29.8→14.8、GLB walk 7.80→5.88、idle 1.60→0.80，逐部位套件 FAIL 12→8",
+          "2026-12-09 腰带上细分 1 刀（.017 z0.66–0.76）：腰后屈 30.1→18.2（FAIL→NEAR）、腰内 24.9→10.9/13.0，GLB walk 5.88 / idle 0.80 不变，逐部位套件 FAIL 8→7；几何 41155 顶点 / 80262 三角",
+          "2026-12-09 裙折痕带再细分 1 刀（.017 z0.36–0.48）：腰前屈 22.8→19.1、内30 13.0→10.8（PASS/NEAR），腰部 6 条全脱 FAIL；GLB walk 5.88 / idle 0.80 不变；套件 FAIL 7→6（只剩肩 3 + 肘 3）",
+          "2026-12-09 袖区修复：.017 长边(30 条>80mm/18 条>150mm)迭代细分至 5cm + 袖区权重平滑(3 轮 λ0.5)；套件 90 动作 FAIL 6→0（最坏 19.9 肩内90，全部 NEAR/PASS）；GLB walk 5.88 / idle 0.80 不变",
+          "2026-12-09 脚趾不可动：DEF-toe.L/R 在鞋跟外/地面下（y 0.051→0.091, z 0→−0.011），鞋网格 y −0.124…0.028、脚尖 −Y；DEF-foot 带 STRETCH_TO→ORG-toe，移 toe 会拉长脚骨（实测踝 10.8→15.5）。套件判 N/A。修法=整条脚链 refit（结构性，未做）",
+          "2026-12-09 骨-网格兼容性体检（_rigcheck/fit_probe.py，预警器不阻塞）：DEF 36 骨 / 蒙皮件 62；硬缺陷仅 DEF-toe.L/R（EMPTY）；DRAPE 低置信 4 根（forearm.L.001/hand.L/forearm.R.001/hand.R，权重沿骨轴铺开 3.7–5.9 倍骨长，疑宽袍垂坠）；软预警 3 根（spine.004、forearm.L/R，51–54mm）；verdict=REVIEW。报告 .work/bind_2026-12-08/diag/fit_probe.json"
+        ],
+        "geometry": {
+          "vertices": 44648,
+          "triangles": 87215,
+          "height_m": 1.1634
+        },
+        "rig": {
+          "skins": 1,
+          "joints": 36,
+          "max_influences": 4,
+          "weight_sum_range": [
+            1.0,
+            1.0
+          ],
+          "unweighted_vertices": 0,
+          "animations": [
+            "idle",
+            "walk_cycle"
+          ],
+          "morph_targets": 0
+        },
+        "reasons": [
+          "形变超线：43 个单骨姿态判定为坏（尾线 0 + 尖峰 43；旧口径任一边超线会报 95），明细见 checks.deform_probe",
+          "部位套件 90 动作 FAIL 0（最坏 19.9mm 肩内90）；脚趾因骨位错判 N/A"
+        ]
+      },
+      "制服": {
+        "blend": "千恋万花-鞍马小春/制服/.work/noWeld/final12_walk.blend",
+        "glb": "千恋万花-鞍马小春/制服/.work/noWeld/final12.glb",
+        "blend_mb": 2.9,
+        "glb_mb": 2.7,
+        "blend_sha": "c89d06042aebcd183389d3465274cb2dda8ce241cb332145095ab148da75a00a",
+        "glb_sha": "8e6f567f8ff8eb5f92ae109333116fcc58456973635d689dbb7a17bc6b7900ba",
+        "sha_src": "freeze",
+        "gen_obj": "rigcheck-assets/千恋万花-鞍马小春/制服/生成源（tripo3d-p2）/智能网格/全身/v2/鞍马小春-制服-全身-v2-2k.glb",
+        "gen_version": "v2",
+        "gen_outfit": "制服",
+        "stage": "S5",
+        "bind": "ok",
+        "status": "PASS_WITH_LIMITS",
+        "generated": "2026-12-09T11:00:17+08:00",
+        "checks": {
+          "glb_gate": {
+            "verdict": "WARN",
+            "findings": [
+              {
+                "level": "WARN",
+                "code": "EMPTY_CHAIN",
+                "msg": "clavicle 整族 0 权重：这条链在引擎里不会动"
+              }
+            ],
+            "tool_rev": 1,
+            "rule_deps": {
+              "rig_families": "2026-12-04"
+            },
+            "src_sha256": "8e6f567f8ff8eb5f"
+          },
+          "split": {
+            "verdict": "SPLIT_PASS",
+            "tool_rev": null,
+            "file": "final12_walk.blend",
+            "stats": {
+              "parts": 148,
+              "topo": {
+                "edges": 80407,
+                "faces": 50513,
+                "nonmanifold": 0,
+                "degenerate": 31,
+                "nonmanifold_pct": 0.0,
+                "degenerate_pct": 0.06,
+                "watertight": false
+              },
+              "materials": 1,
+              "uv": {
+                "cells": 50493,
+                "overlap_cells": 0,
+                "parts_with_uv": 125,
+                "pairs_total": 0
+              },
+              "max_vert_share": 0.053,
+              "max_tri_share": 0.057,
+              "unbound": 0,
+              "eyes": [
+                "eye_L",
+                "eye_L_02",
+                "eye_L_03",
+                "eye_L_04",
+                "eye_L_05",
+                "eye_L_06",
+                "eye_L_07",
+                "eye_L_08"
+              ],
+              "eye_mode": "parts",
+              "errors": 0,
+              "implied": 0
+            },
+            "codes": [
+              {
+                "code": "G3m",
+                "level": "INFO",
+                "msg": "材质数 1（单图集只记账，不拦）：换皮靠 UV 岛分离"
+              },
+              {
+                "code": "G9",
+                "level": "INFO",
+                "msg": "边界边 9275/80407（11.5%）：开放壳常态，不判破洞"
+              },
+              {
+                "code": "G11",
+                "level": "INFO",
+                "msg": "零面积面 31/50513（0.1%）：低于 2%，记数不拦"
+              }
+            ]
+          },
+          "deform_probe": {
+            "armature": "Koharu_Tripo_Refit_Rig",
+            "blend": "rigcheck-assets/千恋万花-鞍马小春/制服/.work/noWeld/final12_walk.blend",
+            "src_sha": "c89d06042aebcd18",
+            "tool_rev": "2026-12-06c",
+            "measured_from": "blend",
+            "non_exported_modifiers": [],
+            "double_deform_fixed": [],
+            "poses_run": 210,
+            "failed_poses": 46,
+            "over_total": 923,
+            "over_poses_listed": 210,
+            "peak_mm": 39.34,
+            "peak_bone": "DEF-spine",
+            "peak_axis": "Z",
+            "peak_deg": -45.0,
+            "peak_gt_edge": 240,
+            "src_report": "千恋万花-鞍马小春_制服_deform.json",
+            "probe_generated": "2026-12-09T11:00:09+08:00",
+            "poses_blocked": 0,
+            "blocked_bones": [],
+            "gate_mm": 9.0,
+            "height_m": 1.0,
+            "worst": [
+              {
+                "bone": "DEF-spine",
+                "axis": "Z",
+                "deg": -45.0,
+                "max_mm": 39.34,
+                "p99_mm": 5.78,
+                "gt_edge": 240,
+                "gt_2x": 19,
+                "max_strain": 3.964,
+                "p99_strain": 0.378,
+                "p99_mm_w": 9.13,
+                "p99_strain_w": 0.615,
+                "verdict_w": "FAIL",
+                "verdict_reason_w": "p99+spike",
+                "verdict": "FAIL",
+                "verdict_reason": "spike",
+                "over_by_obj": {
+                  "cloth_top_01": 4,
+                  "cloth_top_23": 68,
+                  "cloth_top_26": 91,
+                  "skirt_03": 22,
+                  "skirt_06": 3,
+                  "skirt_09": 52
+                },
+                "over_long": 69,
+                "over_short": 171,
+                "over_rest_median_mm": 18.1
+              },
+              {
+                "bone": "DEF-spine",
+                "axis": "X",
+                "deg": 45.0,
+                "max_mm": 37.65,
+                "p99_mm": 4.06,
+                "gt_edge": 155,
+                "gt_2x": 18,
+                "max_strain": 3.361,
+                "p99_strain": 0.304,
+                "p99_mm_w": 8.11,
+                "p99_strain_w": 0.486,
+                "verdict_w": "FAIL",
+                "verdict_reason_w": "spike",
+                "verdict": "FAIL",
+                "verdict_reason": "spike",
+                "over_by_obj": {
+                  "cloth_top_01": 1,
+                  "cloth_top_23": 21,
+                  "cloth_top_26": 93,
+                  "skirt_03": 17,
+                  "skirt_09": 23
+                },
+                "over_long": 61,
+                "over_short": 94,
+                "over_rest_median_mm": 19.0
+              },
+              {
+                "bone": "DEF-spine",
+                "axis": "Z",
+                "deg": 45.0,
+                "max_mm": 30.61,
+                "p99_mm": 5.25,
+                "gt_edge": 127,
+                "gt_2x": 4,
+                "max_strain": 2.248,
+                "p99_strain": 0.355,
+                "p99_mm_w": 8.14,
+                "p99_strain_w": 0.513,
+                "verdict_w": "FAIL",
+                "verdict_reason_w": "spike",
+                "verdict": "FAIL",
+                "verdict_reason": "spike",
+                "over_by_obj": {
+                  "cloth_top_01": 5,
+                  "cloth_top_23": 19,
+                  "cloth_top_26": 29,
+                  "skirt_03": 60,
+                  "skirt_04": 1,
+                  "skirt_09": 13
+                },
+                "over_long": 62,
+                "over_short": 65,
+                "over_rest_median_mm": 19.8
+              },
+              {
+                "bone": "DEF-spine.001",
+                "axis": "Z",
+                "deg": -45.0,
+                "max_mm": 29.13,
+                "p99_mm": 3.3,
+                "gt_edge": 68,
+                "gt_2x": 3,
+                "max_strain": 2.896,
+                "p99_strain": 0.246,
+                "p99_mm_w": 5.52,
+                "p99_strain_w": 0.421,
+                "verdict_w": "FAIL",
+                "verdict_reason_w": "spike",
+                "verdict": "FAIL",
+                "verdict_reason": "spike",
+                "over_by_obj": {
+                  "cloth_top_23": 29,
+                  "cloth_top_26": 39
+                },
+                "over_long": 10,
+                "over_short": 58,
+                "over_rest_median_mm": 16.6
+              },
+              {
+                "bone": "DEF-spine",
+                "axis": "X",
+                "deg": -45.0,
+                "max_mm": 28.41,
+                "p99_mm": 3.99,
+                "gt_edge": 66,
+                "gt_2x": 5,
+                "max_strain": 2.995,
+                "p99_strain": 0.281,
+                "p99_mm_w": 6.88,
+                "p99_strain_w": 0.407,
+                "verdict_w": "FAIL",
+                "verdict_reason_w": "spike",
+                "verdict": "FAIL",
+                "verdict_reason": "spike",
+                "over_by_obj": {
+                  "cloth_top_23": 10,
+                  "cloth_top_26": 13,
+                  "skirt_03": 18,
+                  "skirt_09": 25
+                },
+                "over_long": 33,
+                "over_short": 33,
+                "over_rest_median_mm": 20.1
+              }
+            ],
+            "bone_axis_outside": [
+              {
+                "bone": "DEF-breast.R",
+                "outside": 5,
+                "stations": 5,
+                "max_dist_mm": 347.23
+              },
+              {
+                "bone": "DEF-breast.L",
+                "outside": 5,
+                "stations": 5,
+                "max_dist_mm": 345.14
+              },
+              {
+                "bone": "DEF-pelvis.L",
+                "outside": 5,
+                "stations": 5,
+                "max_dist_mm": 268.33
+              },
+              {
+                "bone": "DEF-pelvis.R",
+                "outside": 5,
+                "stations": 5,
+                "max_dist_mm": 267.9
+              },
+              {
+                "bone": "DEF-shoulder.R",
+                "outside": 5,
+                "stations": 5,
+                "max_dist_mm": 225.74
+              },
+              {
+                "bone": "DEF-shoulder.L",
+                "outside": 5,
+                "stations": 5,
+                "max_dist_mm": 224.78
+              }
+            ],
+            "roll_flags": [],
+            "verdict_failed_poses": 12,
+            "verdict_caliber": "p99>gate 或 max>2×gate",
+            "failed_poses_p99": 0,
+            "failed_poses_spike": 12,
+            "over_by_obj": {
+              "cloth_top_26": 368,
+              "cloth_top_23": 170,
+              "skirt_03": 165,
+              "skirt_09": 158,
+              "arm_L_03": 33,
+              "cloth_top_01": 15
+            },
+            "over_long": 330,
+            "over_short": 593
+          },
+          "anim_probe": {
+            "armature": "Koharu_Tripo_Refit_Rig",
+            "gate_mm": 9.0,
+            "tool_rev": "2026-12-04",
+            "frames_sampled": 7,
+            "by_action": {
+              "walk_cycle": {
+                "max_mm": 4.98,
+                "frames_sampled": 7,
+                "worst_frame": 17,
+                "frames": 7,
+                "edges_over_gate": 0,
+                "edges_total": 80408
+              }
+            }
+          }
+        },
+        "known_limits": [
+          "final12: 腿链重建/手刚化/上臂段刚性绑 upper_arm(arm_L_01/R_01 100% 单骨)/布件影响≤4",
+          "腕阈 60° 为本资产同机位实测(非通用规范);90° 记 known_limit",
+          "影响数: cloth p99.9 2.70x、尖刺 0.15%(cloth_top_26 70°) 是把 5–6 骨压到 4 骨的固有残差(sm4 以分布换尖刺),PC/vrchat-pc 档接受;mobile(≤2)未收口,待评",
+          "A4 受控豁免(exportassert --waiver): DEF-shoulder.L/R 长 0.77H 且整族 0 权重(clavicle EMPTY_CHAIN→WARN);scope=肩链;trigger=出现 90° 腕或 CG 特写需求即转必修(开 repaired 分支重走 rigfit);0.35H 为本项目自定义口径",
+          "交付覆盖: pc + vrchat-pc 已验;mobile 待评(16118 顶点影响>2)"
+        ],
+        "geometry": {
+          "vertices": 30172,
+          "triangles": 50513,
+          "materials": 1,
+          "images": 1,
+          "height_m": 1,
+          "up_extent": [
+            0.2662,
+            1,
+            0.8447
+          ]
+        },
+        "rig": {
+          "skins": 1,
+          "joints": 35,
+          "max_influences": 4,
+          "weight_sum_range": [
+            1.0,
+            1.0
+          ],
+          "unweighted_vertices": 0,
+          "animations": [
+            "walk_cycle"
+          ],
+          "morph_targets": 0
+        },
+        "reasons": [
+          "形变超线：12 个单骨姿态判定为坏（尾线 0 + 尖峰 12；旧口径任一边超线会报 46），明细见 checks.deform_probe"
+        ]
+      }
+    }
   },
-  "blend_sha": "fd24430fc211ee0645c2e9db0fe0aeded93fe179913fd9432637cba729a21b39",
-  "glb_sha": "8f95c9c790719d65c24655928c012f81e85a88820d1776d468ad99e963fa1e5e",
-  "sha_src": "relink",
-  "primary_outfit": "私服",
-  "vrm": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm.glb",
-  "vrm_mb": 38.0,
-  "vrm_sha": "0dd2133c25873589eb1fd3fc494c0e7a3731e7ce5da24313f283806fd7e57ae5",
-  "vrm_spring": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm_spring.glb",
-  "vrm_spring_mb": 38.1,
-  "vrm_spring_sha": "57596f5490647f085d31f8edc6a860df26505d4b676ae1fa84921f8b4170e803",
-  "glb_tex": {
-   "pack": "内嵌 鞍马小春-带贴图.glb",
-   "res": "4096x4096",
-   "channels": {
-    "basecolor": {
-     "res": "4096x4096",
-     "sha256": "91dba52b67990e35c82c7a2bfdc4f6279ff2374a0e686ab75b4245affa66dcb8"
+  "bind": "ok",
+  "known_limits": [
+    "C路线重绑+动画(docs/755 §7.1):sym metarig模板+refit网格,LR镜像,35 DEF骨heat全覆盖,手指1088顶点刚性绑hand;idle/walk程序打键,walk缩幅0.42×过闸(9.88mm);动画挂接改active action不建NLA轨(glTF导出器NLA influence写0,重导入不blend;active action引擎按名驱动,walk_cycle实测15°抬腿);峰值124.7mm=DEF-spine几何必然",
+    "VRM 双形态交付(docs/755 §7.6.8-7.6.11):纯 humanoid VRM 已登记 vrm/vrm_mb/vrm_sha(E1-E7 全过);spring bone 版已登记 vrm_spring/vrm_spring_mb/vrm_spring_sha(v6:倒挂链+外部 capsule 防穿+真动画移植+链根挂 DEF-spine,E1-E7 全过、walk 裙摆 6° 侧摆被 spine 驱动;坐姿穿模 #1464 为已知盲区低优先)"
+  ],
+  "refs": {
+    "character_art": "私服/参考图/权威源立绘/鞍马小春-原立绘.png",
+    "outfits": {
+      "私服": {
+        "views": {
+          "left": "私服/参考图/三视图输入源/left.png",
+          "front": "私服/参考图/三视图输入源/front.png",
+          "back": "私服/参考图/三视图输入源/back.png",
+          "tpose": "私服/参考图/三视图输入源/tpose.png"
+        }
+      },
+      "甜品店服": {
+        "character_art": "甜品店服/参考图/权威源立绘/小春六花-甜品店服-权威源立绘.jpg"
+      },
+      "制服": {
+        "character_art": "制服/参考图/权威源立绘/鞍马小春-制服-权威源立绘.webp",
+        "views": {
+          "front": "制服/参考图/三视图输入源/front.png",
+          "left": "制服/参考图/三视图输入源/left.png",
+          "right": "制服/参考图/三视图输入源/right.png",
+          "back": "制服/参考图/三视图输入源/back.png",
+          "tpose": "制服/参考图/补充参考/鞍马小春-制服-tpose-4096.png"
+        }
+      }
     }
-   }
-  }
- },
- "bind": "ok",
- "known_limits": [
-  "C路线重绑+动画(docs/755 §7.1):sym metarig模板+refit网格,LR镜像,35 DEF骨heat全覆盖,手指1088顶点刚性绑hand;idle/walk程序打键,walk缩幅0.42×过闸(9.88mm);动画挂接改active action不建NLA轨(glTF导出器NLA influence写0,重导入不blend;active action引擎按名驱动,walk_cycle实测15°抬腿);峰值124.7mm=DEF-spine几何必然",
-  "VRM 双形态交付(docs/755 §7.6.8-7.6.11):纯 humanoid VRM 已登记 vrm/vrm_mb/vrm_sha(E1-E7 全过);spring bone 版已登记 vrm_spring/vrm_spring_mb/vrm_spring_sha(v6:倒挂链+外部 capsule 防穿+真动画移植+链根挂 DEF-spine,E1-E7 全过、walk 裙摆 6° 侧摆被 spine 驱动;坐姿穿模 #1464 为已知盲区低优先)"
- ],
- "refs": {
-  "character_art": "私服/参考图/权威源立绘/鞍马小春-原立绘.png",
-  "outfits": {
-   "私服": {
-    "views": {
-     "left": "私服/参考图/三视图输入源/left.png",
-     "front": "私服/参考图/三视图输入源/front.png",
-     "back": "私服/参考图/三视图输入源/back.png",
-     "tpose": "私服/参考图/三视图输入源/tpose.png"
+  },
+  "geometry": {
+    "vertices": 179874,
+    "triangles": 59968,
+    "materials": 1,
+    "images": 3,
+    "height_m": 1.1673,
+    "up_extent": [
+      0.9241,
+      1.1673,
+      0.2658
+    ]
+  },
+  "rig": {
+    "skins": 1,
+    "joints": 35,
+    "max_influences": 4,
+    "weight_sum_range": [
+      1.0,
+      1.0
+    ],
+    "unweighted_vertices": 0,
+    "animations": [
+      "idle",
+      "walk_cycle"
+    ],
+    "morph_targets": 0
+  },
+  "checks": {
+    "glb_gate": {
+      "verdict": "WARN",
+      "findings": [
+        {
+          "level": "WARN",
+          "code": "EMPTY_CHAIN",
+          "msg": "toe 整族 0 权重：这条链在引擎里不会动"
+        }
+      ],
+      "tool_rev": 1,
+      "rule_deps": {
+        "rig_families": "2026-12-04"
+      },
+      "src_sha256": "95afd67261012433"
+    },
+    "deform_probe": {
+      "armature": "Koharu_Tripo_Refit_Rig",
+      "tool_rev": "2026-12-03",
+      "measured_from": "glb",
+      "non_exported_modifiers": [],
+      "double_deform_fixed": [],
+      "poses_run": 210,
+      "failed_poses": 152,
+      "over_total": 59716,
+      "over_poses_listed": 210,
+      "peak_mm": 124.68,
+      "peak_bone": "DEF-spine",
+      "peak_axis": "Z",
+      "peak_deg": 45.0,
+      "peak_gt_edge": 5235,
+      "src_report": "千恋万花-鞍马小春_deform.json",
+      "probe_generated": "2026-12-05T07:02:39+08:00",
+      "poses_blocked": 0,
+      "blocked_bones": [],
+      "gate_mm": 10.51,
+      "height_m": 1.1673,
+      "worst": [
+        {
+          "bone": "DEF-spine",
+          "axis": "X",
+          "deg": 45.0,
+          "max_mm": 114.98,
+          "p99_mm": 27.93,
+          "gt_edge": 5452,
+          "gt_2x": 2648
+        },
+        {
+          "bone": "DEF-spine",
+          "axis": "Z",
+          "deg": 45.0,
+          "max_mm": 124.68,
+          "p99_mm": 25.05,
+          "gt_edge": 5235,
+          "gt_2x": 2342
+        },
+        {
+          "bone": "DEF-spine",
+          "axis": "Z",
+          "deg": -45.0,
+          "max_mm": 106.36,
+          "p99_mm": 25.91,
+          "gt_edge": 5230,
+          "gt_2x": 2416
+        },
+        {
+          "bone": "DEF-spine",
+          "axis": "X",
+          "deg": -45.0,
+          "max_mm": 90.92,
+          "p99_mm": 21.94,
+          "gt_edge": 4386,
+          "gt_2x": 1928
+        },
+        {
+          "bone": "DEF-spine.001",
+          "axis": "X",
+          "deg": 45.0,
+          "max_mm": 83.95,
+          "p99_mm": 19.88,
+          "gt_edge": 3980,
+          "gt_2x": 1626
+        }
+      ],
+      "bone_axis_outside": [
+        {
+          "bone": "DEF-breast.R",
+          "outside": 5,
+          "stations": 5,
+          "max_dist_mm": 388.64
+        },
+        {
+          "bone": "DEF-breast.L",
+          "outside": 5,
+          "stations": 5,
+          "max_dist_mm": 386.46
+        },
+        {
+          "bone": "DEF-toe.R",
+          "outside": 5,
+          "stations": 5,
+          "max_dist_mm": 84.89
+        },
+        {
+          "bone": "DEF-toe.L",
+          "outside": 5,
+          "stations": 5,
+          "max_dist_mm": 83.69
+        },
+        {
+          "bone": "DEF-hand.L",
+          "outside": 5,
+          "stations": 5,
+          "max_dist_mm": 14.75
+        },
+        {
+          "bone": "DEF-upper_arm.R",
+          "outside": 5,
+          "stations": 5,
+          "max_dist_mm": 3.32
+        }
+      ],
+      "roll_flags": []
+    },
+    "deform_pose": {
+      "named_pose_runs": 42,
+      "named_pose_failed": 40,
+      "named_pose_skipped": 1,
+      "named_pose_blocked": 0,
+      "tool_rev": "2026-12-03",
+      "worst": [
+        {
+          "pose": "torso_twist",
+          "bones": [
+            "DEF-spine",
+            "DEF-spine.001",
+            "DEF-spine.002",
+            "DEF-spine.003",
+            "DEF-spine.004",
+            "DEF-spine.005",
+            "DEF-spine.006"
+          ],
+          "axis": "Z",
+          "deg": -45.0,
+          "max_mm": 237.0,
+          "p99_mm": 51.89,
+          "gt_edge": 10468,
+          "gt_2x": 5597
+        },
+        {
+          "pose": "torso_twist",
+          "bones": [
+            "DEF-spine",
+            "DEF-spine.001",
+            "DEF-spine.002",
+            "DEF-spine.003",
+            "DEF-spine.004",
+            "DEF-spine.005",
+            "DEF-spine.006"
+          ],
+          "axis": "Z",
+          "deg": 45.0,
+          "max_mm": 282.37,
+          "p99_mm": 50.09,
+          "gt_edge": 10428,
+          "gt_2x": 5481
+        },
+        {
+          "pose": "torso_twist",
+          "bones": [
+            "DEF-spine",
+            "DEF-spine.001",
+            "DEF-spine.002",
+            "DEF-spine.003",
+            "DEF-spine.004",
+            "DEF-spine.005",
+            "DEF-spine.006"
+          ],
+          "axis": "X",
+          "deg": -45.0,
+          "max_mm": 199.31,
+          "p99_mm": 43.87,
+          "gt_edge": 9716,
+          "gt_2x": 5238
+        },
+        {
+          "pose": "torso_twist",
+          "bones": [
+            "DEF-spine",
+            "DEF-spine.001",
+            "DEF-spine.002",
+            "DEF-spine.003",
+            "DEF-spine.004",
+            "DEF-spine.005",
+            "DEF-spine.006"
+          ],
+          "axis": "X",
+          "deg": 45.0,
+          "max_mm": 156.18,
+          "p99_mm": 40.65,
+          "gt_edge": 8472,
+          "gt_2x": 4250
+        },
+        {
+          "pose": "torso_twist",
+          "bones": [
+            "DEF-spine",
+            "DEF-spine.001",
+            "DEF-spine.002",
+            "DEF-spine.003",
+            "DEF-spine.004",
+            "DEF-spine.005",
+            "DEF-spine.006"
+          ],
+          "axis": "Y",
+          "deg": 45.0,
+          "max_mm": 60.13,
+          "p99_mm": 12.92,
+          "gt_edge": 2490,
+          "gt_2x": 528
+        }
+      ]
+    },
+    "anim_probe": {
+      "armature": "Koharu_Tripo_Refit_Rig",
+      "gate_mm": 10.51,
+      "tool_rev": "2026-12-04",
+      "frames_sampled": 38,
+      "by_action": {
+        "idle": {
+          "max_mm": 0.95,
+          "frames_sampled": 25,
+          "worst_frame": 24,
+          "frames": 25,
+          "edges_over_gate": 0,
+          "edges_total": 179889
+        },
+        "walk_cycle": {
+          "max_mm": 22.85,
+          "frames_sampled": 13,
+          "worst_frame": 36,
+          "frames": 13,
+          "edges_over_gate": 656,
+          "edges_total": 179889
+        }
+      }
     }
-   },
-   "甜品店服": {
-    "character_art": "甜品店服/参考图/权威源立绘/小春六花-甜品店服-权威源立绘.jpg"
-   },
-   "制服": {
-    "character_art": "制服/参考图/权威源立绘/鞍马小春-制服-权威源立绘.webp",
-    "views": {
-     "front": "制服/参考图/三视图输入源/front.png",
-     "left": "制服/参考图/三视图输入源/left.png",
-     "right": "制服/参考图/三视图输入源/right.png",
-     "back": "制服/参考图/三视图输入源/back.png",
-     "tpose": "制服/参考图/补充参考/鞍马小春-制服-tpose-4096.png"
-    }
-   }
-  }
- },
- "geometry": {
-  "vertices": 179874,
-  "triangles": 59968,
-  "materials": 1,
-  "images": 3,
-  "height_m": 1.1673,
-  "up_extent": [
-   0.9241,
-   1.1673,
-   0.2658
+  },
+  "status": "BLOCKED",
+  "reasons": [
+    "文件自带动作本身超线：walk_cycle 帧 36 达 23mm（gate 10.5mm）",
+    "形变超线：152 个单骨姿态超 gate，明细见 checks.deform_probe"
   ]
- },
- "rig": {
-  "skins": 1,
-  "joints": 35,
-  "max_influences": 4,
-  "weight_sum_range": [
-   1.0,
-   1.0
-  ],
-  "unweighted_vertices": 0,
-  "animations": [
-   "idle",
-   "walk_cycle"
-  ],
-  "morph_targets": 0
- },
- "checks": {
-  "glb_gate": {
-   "verdict": "WARN",
-   "findings": [
-    {
-     "level": "WARN",
-     "code": "EMPTY_CHAIN",
-     "msg": "toe 整族 0 权重：这条链在引擎里不会动"
-    }
-   ],
-   "tool_rev": 1,
-   "rule_deps": {
-    "rig_families": "2026-12-04"
-   },
-   "src_sha256": "95afd67261012433"
-  },
-  "deform_probe": {
-   "armature": "Koharu_Tripo_Refit_Rig",
-   "tool_rev": "2026-12-03",
-   "measured_from": "glb",
-   "non_exported_modifiers": [],
-   "double_deform_fixed": [],
-   "poses_run": 210,
-   "failed_poses": 152,
-   "over_total": 59716,
-   "over_poses_listed": 210,
-   "peak_mm": 124.68,
-   "peak_bone": "DEF-spine",
-   "peak_axis": "Z",
-   "peak_deg": 45.0,
-   "peak_gt_edge": 5235,
-   "src_report": "千恋万花-鞍马小春_deform.json",
-   "probe_generated": "2026-12-05T07:02:39+08:00",
-   "poses_blocked": 0,
-   "blocked_bones": [],
-   "gate_mm": 10.51,
-   "height_m": 1.1673,
-   "worst": [
-    {
-     "bone": "DEF-spine",
-     "axis": "X",
-     "deg": 45.0,
-     "max_mm": 114.98,
-     "p99_mm": 27.93,
-     "gt_edge": 5452,
-     "gt_2x": 2648
-    },
-    {
-     "bone": "DEF-spine",
-     "axis": "Z",
-     "deg": 45.0,
-     "max_mm": 124.68,
-     "p99_mm": 25.05,
-     "gt_edge": 5235,
-     "gt_2x": 2342
-    },
-    {
-     "bone": "DEF-spine",
-     "axis": "Z",
-     "deg": -45.0,
-     "max_mm": 106.36,
-     "p99_mm": 25.91,
-     "gt_edge": 5230,
-     "gt_2x": 2416
-    },
-    {
-     "bone": "DEF-spine",
-     "axis": "X",
-     "deg": -45.0,
-     "max_mm": 90.92,
-     "p99_mm": 21.94,
-     "gt_edge": 4386,
-     "gt_2x": 1928
-    },
-    {
-     "bone": "DEF-spine.001",
-     "axis": "X",
-     "deg": 45.0,
-     "max_mm": 83.95,
-     "p99_mm": 19.88,
-     "gt_edge": 3980,
-     "gt_2x": 1626
-    }
-   ],
-   "bone_axis_outside": [
-    {
-     "bone": "DEF-breast.R",
-     "outside": 5,
-     "stations": 5,
-     "max_dist_mm": 388.64
-    },
-    {
-     "bone": "DEF-breast.L",
-     "outside": 5,
-     "stations": 5,
-     "max_dist_mm": 386.46
-    },
-    {
-     "bone": "DEF-toe.R",
-     "outside": 5,
-     "stations": 5,
-     "max_dist_mm": 84.89
-    },
-    {
-     "bone": "DEF-toe.L",
-     "outside": 5,
-     "stations": 5,
-     "max_dist_mm": 83.69
-    },
-    {
-     "bone": "DEF-hand.L",
-     "outside": 5,
-     "stations": 5,
-     "max_dist_mm": 14.75
-    },
-    {
-     "bone": "DEF-upper_arm.R",
-     "outside": 5,
-     "stations": 5,
-     "max_dist_mm": 3.32
-    }
-   ],
-   "roll_flags": []
-  },
-  "deform_pose": {
-   "named_pose_runs": 42,
-   "named_pose_failed": 40,
-   "named_pose_skipped": 1,
-   "named_pose_blocked": 0,
-   "tool_rev": "2026-12-03",
-   "worst": [
-    {
-     "pose": "torso_twist",
-     "bones": [
-      "DEF-spine",
-      "DEF-spine.001",
-      "DEF-spine.002",
-      "DEF-spine.003",
-      "DEF-spine.004",
-      "DEF-spine.005",
-      "DEF-spine.006"
-     ],
-     "axis": "Z",
-     "deg": -45.0,
-     "max_mm": 237.0,
-     "p99_mm": 51.89,
-     "gt_edge": 10468,
-     "gt_2x": 5597
-    },
-    {
-     "pose": "torso_twist",
-     "bones": [
-      "DEF-spine",
-      "DEF-spine.001",
-      "DEF-spine.002",
-      "DEF-spine.003",
-      "DEF-spine.004",
-      "DEF-spine.005",
-      "DEF-spine.006"
-     ],
-     "axis": "Z",
-     "deg": 45.0,
-     "max_mm": 282.37,
-     "p99_mm": 50.09,
-     "gt_edge": 10428,
-     "gt_2x": 5481
-    },
-    {
-     "pose": "torso_twist",
-     "bones": [
-      "DEF-spine",
-      "DEF-spine.001",
-      "DEF-spine.002",
-      "DEF-spine.003",
-      "DEF-spine.004",
-      "DEF-spine.005",
-      "DEF-spine.006"
-     ],
-     "axis": "X",
-     "deg": -45.0,
-     "max_mm": 199.31,
-     "p99_mm": 43.87,
-     "gt_edge": 9716,
-     "gt_2x": 5238
-    },
-    {
-     "pose": "torso_twist",
-     "bones": [
-      "DEF-spine",
-      "DEF-spine.001",
-      "DEF-spine.002",
-      "DEF-spine.003",
-      "DEF-spine.004",
-      "DEF-spine.005",
-      "DEF-spine.006"
-     ],
-     "axis": "X",
-     "deg": 45.0,
-     "max_mm": 156.18,
-     "p99_mm": 40.65,
-     "gt_edge": 8472,
-     "gt_2x": 4250
-    },
-    {
-     "pose": "torso_twist",
-     "bones": [
-      "DEF-spine",
-      "DEF-spine.001",
-      "DEF-spine.002",
-      "DEF-spine.003",
-      "DEF-spine.004",
-      "DEF-spine.005",
-      "DEF-spine.006"
-     ],
-     "axis": "Y",
-     "deg": 45.0,
-     "max_mm": 60.13,
-     "p99_mm": 12.92,
-     "gt_edge": 2490,
-     "gt_2x": 528
-    }
-   ]
-  },
-  "anim_probe": {
-   "armature": "Koharu_Tripo_Refit_Rig",
-   "gate_mm": 10.51,
-   "tool_rev": "2026-12-04",
-   "frames_sampled": 38,
-   "by_action": {
-    "idle": {
-     "max_mm": 0.95,
-     "frames_sampled": 25,
-     "worst_frame": 24,
-     "frames": 25,
-     "edges_over_gate": 0,
-     "edges_total": 179889
-    },
-    "walk_cycle": {
-     "max_mm": 22.85,
-     "frames_sampled": 13,
-     "worst_frame": 36,
-     "frames": 13,
-     "edges_over_gate": 656,
-     "edges_total": 179889
-    }
-   }
-  }
- },
- "status": "PASS_WITH_LIMITS",
- "reasons": [
-  "文件自带动作本身超线：walk_cycle 帧 36 达 23mm（gate 10.5mm）",
-  "形变超线：152 个单骨姿态超 gate，明细见 checks.deform_probe"
- ]
 }
