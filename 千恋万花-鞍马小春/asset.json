@@ -1016,7 +1016,8 @@
           "cloth p99.9 2.86x(mobile 不达标): 5–6 骨压到 4 骨的固有残差;mobile ≤2 不支持",
           "交付覆盖: pc + vrchat-pc 已验;mobile 不支持",
           "影响数口径: glTF 允许 JOINTS_1/WEIGHTS_1 承载第 5+ 影响(非规范禁令);4 是当前导入链路上限(glTFast 5.0 每顶点 4/UE Interchange 截断 4,UE-392966/Godot 4 支持 4 或 8/Unity 原生 Rig 可到 32)。A1 按 4 交付;若目标导入器吃 8,放开第 5 影响比加环线便宜",
-          "候选路径记录(未采纳不等于判死): ①高度带硬切已试否——final15 35 尖峰/77mm/3193 超线边(.work/noWeld/final15_walk.blend) ②第 5 影响待引擎口径确认 ③corrective/PSD 与加环线均未采纳,属下一阶段专项(动拓扑,需重跑九闸/贴图/manifest)"
+          "候选路径记录(未采纳不等于判死): ①高度带硬切已试否——final15 35 尖峰/77mm/3193 超线边(.work/noWeld/final15_walk.blend) ②第 5 影响待引擎口径确认 ③corrective/PSD 与加环线均未采纳,属下一阶段专项(动拓扑,需重跑九闸/贴图/manifest)",
+          "第5影响探针(final16, 不入交付): 仅把 skirt_03/09 恢复未截断权重(最大 6 影响, 823 顶点>4) → deform PASS 0/198, 尖峰 22.2→15.8mm, >2×gate 归零;GLB 全影响导出实测写出 JOINTS_1/WEIGHTS_1 于 2 个 primitive, 体积 +54,292B(+1.9%)。前提: 目标导入器真读第二组;当前 4 上限不变,故 final14 仍是交付件"
         ],
         "geometry": {
           "vertices": 30172,
