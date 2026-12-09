@@ -1053,7 +1053,8 @@
   "bind": "ok",
   "known_limits": [
     "C路线重绑+动画(docs/755 §7.1):sym metarig模板+refit网格,LR镜像,35 DEF骨heat全覆盖,手指1088顶点刚性绑hand;idle/walk程序打键,walk缩幅0.42×过闸(9.88mm);动画挂接改active action不建NLA轨(glTF导出器NLA influence写0,重导入不blend;active action引擎按名驱动,walk_cycle实测15°抬腿);峰值124.7mm=DEF-spine几何必然",
-    "VRM 双形态交付(docs/755 §7.6.8-7.6.11):纯 humanoid VRM 已登记 vrm/vrm_mb/vrm_sha(E1-E7 全过);spring bone 版已登记 vrm_spring/vrm_spring_mb/vrm_spring_sha(v6:倒挂链+外部 capsule 防穿+真动画移植+链根挂 DEF-spine,E1-E7 全过、walk 裙摆 6° 侧摆被 spine 驱动;坐姿穿模 #1464 为已知盲区低优先)"
+    "VRM 双形态交付(docs/755 §7.6.8-7.6.11):纯 humanoid VRM 已登记 vrm/vrm_mb/vrm_sha(E1-E7 全过);spring bone 版已登记 vrm_spring/vrm_spring_mb/vrm_spring_sha(v6:倒挂链+外部 capsule 防穿+真动画移植+链根挂 DEF-spine,E1-E7 全过、walk 裙摆 6° 侧摆被 spine 驱动;坐姿穿模 #1464 为已知盲区低优先)",
+    "私服 = donor/legacy: 移出交付判词集合,骨架与贴图原位保持可引用;它是 1 件整模,splitgate 判 SPLIT_FAIL_REGEN 且 deliver 口不设豁免,故顶层 BLOCKED 是当前政策的正确输出,不是陈旧读数,也不代表制服不合格"
   ],
   "refs": {
     "character_art": "私服/参考图/权威源立绘/鞍马小春-原立绘.png",
