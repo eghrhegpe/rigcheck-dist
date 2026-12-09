@@ -704,12 +704,12 @@
         ]
       },
       "制服": {
-        "blend": "千恋万花-鞍马小春/制服/.work/noWeld/final12_walk.blend",
-        "glb": "千恋万花-鞍马小春/制服/.work/noWeld/final12.glb",
+        "blend": "千恋万花-鞍马小春/制服/.work/noWeld/final13_walk.blend",
+        "glb": "千恋万花-鞍马小春/制服/.work/noWeld/final13.glb",
         "blend_mb": 2.9,
         "glb_mb": 2.7,
-        "blend_sha": "c89d06042aebcd183389d3465274cb2dda8ce241cb332145095ab148da75a00a",
-        "glb_sha": "8e6f567f8ff8eb5f92ae109333116fcc58456973635d689dbb7a17bc6b7900ba",
+        "blend_sha": "057987c077fdc459ab443a373620678ff6cd1e9b7cc143dab6f47b60daf301ce",
+        "glb_sha": "0bf4ed00943c9a304e4cdaad1ecfe8875a6f7d48169b6c3dc3a46b8e39649ebf",
         "sha_src": "freeze",
         "gen_obj": "rigcheck-assets/千恋万花-鞍马小春/制服/生成源（tripo3d-p2）/智能网格/全身/v2/鞍马小春-制服-全身-v2-2k.glb",
         "gen_version": "v2",
@@ -717,7 +717,7 @@
         "stage": "S5",
         "bind": "ok",
         "status": "PASS_WITH_LIMITS",
-        "generated": "2026-12-09T11:00:17+08:00",
+        "generated": "2026-12-09T11:22:41+08:00",
         "checks": {
           "glb_gate": {
             "verdict": "WARN",
@@ -732,12 +732,12 @@
             "rule_deps": {
               "rig_families": "2026-12-04"
             },
-            "src_sha256": "8e6f567f8ff8eb5f"
+            "src_sha256": "0bf4ed00943c9a30"
           },
           "split": {
             "verdict": "SPLIT_PASS",
             "tool_rev": null,
-            "file": "final12_walk.blend",
+            "file": "final13_walk.blend",
             "stats": {
               "parts": 148,
               "topo": {
@@ -793,23 +793,23 @@
           },
           "deform_probe": {
             "armature": "Koharu_Tripo_Refit_Rig",
-            "blend": "rigcheck-assets/千恋万花-鞍马小春/制服/.work/noWeld/final12_walk.blend",
-            "src_sha": "c89d06042aebcd18",
+            "blend": "rigcheck-assets/千恋万花-鞍马小春/制服/.work/noWeld/final13_walk.blend",
+            "src_sha": "057987c077fdc459",
             "tool_rev": "2026-12-06c",
             "measured_from": "blend",
             "non_exported_modifiers": [],
             "double_deform_fixed": [],
-            "poses_run": 210,
+            "poses_run": 198,
             "failed_poses": 46,
             "over_total": 923,
-            "over_poses_listed": 210,
+            "over_poses_listed": 198,
             "peak_mm": 39.34,
             "peak_bone": "DEF-spine",
             "peak_axis": "Z",
             "peak_deg": -45.0,
             "peak_gt_edge": 240,
             "src_report": "千恋万花-鞍马小春_制服_deform.json",
-            "probe_generated": "2026-12-09T11:00:09+08:00",
+            "probe_generated": "2026-12-09T11:22:36+08:00",
             "poses_blocked": 0,
             "blocked_bones": [],
             "gate_mm": 9.0,
@@ -975,16 +975,16 @@
                 "max_dist_mm": 267.9
               },
               {
-                "bone": "DEF-shoulder.R",
+                "bone": "DEF-toe.R",
                 "outside": 5,
                 "stations": 5,
-                "max_dist_mm": 225.74
+                "max_dist_mm": 100.56
               },
               {
-                "bone": "DEF-shoulder.L",
+                "bone": "DEF-toe.L",
                 "outside": 5,
                 "stations": 5,
-                "max_dist_mm": 224.78
+                "max_dist_mm": 99.22
               }
             ],
             "roll_flags": [],
@@ -1021,10 +1021,10 @@
           }
         },
         "known_limits": [
-          "final12: 腿链重建/手刚化/上臂段刚性绑 upper_arm(arm_L_01/R_01 100% 单骨)/布件影响≤4",
+          "final13: 腿链重建/手刚化/上臂段刚性绑 upper_arm/布件影响≤4;上臂+肩挂接 spine.006,肩骨缩至 0.09 且非形变(A4 自然通过,无需豁免)",
+          "骨架仍非单根连通树:根骨 7 条(腿/骨盆/胸/脊柱并列),腿与骨盆、脊柱与骨盆不连通;上臂已接通躯干",
           "腕阈 60° 为本资产同机位实测(非通用规范);90° 记 known_limit",
-          "影响数: cloth p99.9 2.70x、尖刺 0.15%(cloth_top_26 70°) 是把 5–6 骨压到 4 骨的固有残差(sm4 以分布换尖刺),PC/vrchat-pc 档接受;mobile(≤2)未收口,待评",
-          "A4 受控豁免(exportassert --waiver): DEF-shoulder.L/R 长 0.77H 且整族 0 权重(clavicle EMPTY_CHAIN→WARN);scope=肩链;trigger=出现 90° 腕或 CG 特写需求即转必修(开 repaired 分支重走 rigfit);0.35H 为本项目自定义口径",
+          "影响数: cloth p99.9 2.70x、尖刺 0.15%(cloth_top_26 70°)=5–6 骨压到 4 骨的固有残差;mobile(≤2)未收口,待评",
           "交付覆盖: pc + vrchat-pc 已验;mobile 待评(16118 顶点影响>2)"
         ],
         "geometry": {
@@ -1041,7 +1041,7 @@
         },
         "rig": {
           "skins": 1,
-          "joints": 35,
+          "joints": 33,
           "max_influences": 4,
           "weight_sum_range": [
             1.0,
