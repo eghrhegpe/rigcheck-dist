@@ -1014,7 +1014,9 @@
           "腕阈 60° 为本资产同机位实测;90° 记 known_limit",
           "形变残差(4 条尖峰/尾线 0): 全部落在裙片跨腰段——skirt_09(z 0.435–0.601, 610v, 7 骨组) 在 spine X±45° 拉 22.2mm、skirt_03(z≈0.505) 在 thigh Z±45° 拉 19.8mm;尖缝均 z≈0.54/0.50、静息边长 20–27mm。已试「按高度带硬切骨组」(final15) → 恶化到 35 条尖峰/77mm/3430 超线边,故保留现状",
           "cloth p99.9 2.86x(mobile 不达标): 5–6 骨压到 4 骨的固有残差;mobile ≤2 不支持",
-          "交付覆盖: pc + vrchat-pc 已验;mobile 不支持"
+          "交付覆盖: pc + vrchat-pc 已验;mobile 不支持",
+          "影响数口径: glTF 允许 JOINTS_1/WEIGHTS_1 承载第 5+ 影响(非规范禁令);4 是当前导入链路上限(glTFast 5.0 每顶点 4/UE Interchange 截断 4,UE-392966/Godot 4 支持 4 或 8/Unity 原生 Rig 可到 32)。A1 按 4 交付;若目标导入器吃 8,放开第 5 影响比加环线便宜",
+          "候选路径记录(未采纳不等于判死): ①高度带硬切已试否——final15 35 尖峰/77mm/3193 超线边(.work/noWeld/final15_walk.blend) ②第 5 影响待引擎口径确认 ③corrective/PSD 与加环线均未采纳,属下一阶段专项(动拓扑,需重跑九闸/贴图/manifest)"
         ],
         "geometry": {
           "vertices": 30172,
