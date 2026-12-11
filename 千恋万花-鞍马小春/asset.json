@@ -126,7 +126,7 @@
           },
           "deform_probe": {
             "armature": "Koharu_Tripo_Refit_Rig",
-            "blend": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-鞍马小春/甜品店服/绑定工作区（tripo-p2.0）/koharu_dessert_2k_refit_bind.glb",
+            "blend": "rigcheck-dist/千恋万花-鞍马小春/甜品店服/绑定工作区（tripo-p2.0）/koharu_dessert_2k_refit_bind.glb",
             "tool_rev": "2026-12-06c",
             "measured_from": "glb",
             "non_exported_modifiers": [],
