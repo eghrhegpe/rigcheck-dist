@@ -1,0 +1,36 @@
+{
+  "tag": "莲-常服-绑定基线v23",
+  "generated_at": "2026-12-11 23:47",
+  "source_blend": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v23.blend",
+  "glb": "莲-常服-绑定基线v23.glb",
+  "size_bytes": 10011524,
+  "blender": "5.2.5 LTS",
+  "mesh": {
+    "vertices": 78549,
+    "bones": 110,
+    "max_influences": 4,
+    "weight_sum": [
+      1.0,
+      1.0
+    ],
+    "height_m": 0.9995,
+    "z_range": [
+      -0.0,
+      0.9995
+    ]
+  },
+  "groups_removed": {
+    "orphan": 19,
+    "empty": 1
+  },
+  "pose": "T-pose",
+  "animations": 0,
+  "materials": 1,
+  "triangles": 82312,
+  "notes": [
+    "权重 ≤4 影响（VRM 要求）",
+    "无动画通道",
+    "裙仍为 hips 刚体",
+    "发链 spring 为占位参数"
+  ]
+}
