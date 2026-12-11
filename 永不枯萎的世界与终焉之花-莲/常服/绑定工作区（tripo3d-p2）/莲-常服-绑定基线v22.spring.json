@@ -1,0 +1,1521 @@
+{
+ "rev": 1,
+ "file": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v22.spring.vrm.glb",
+ "parse": {
+  "file": "莲-常服-绑定基线v22.spring.vrm.glb",
+  "humanoid": {
+   "requiredTotal": 15,
+   "hitCount": 15,
+   "bones": [
+    {
+     "bone": "hips",
+     "hit": true
+    },
+    {
+     "bone": "spine",
+     "hit": true
+    },
+    {
+     "bone": "head",
+     "hit": true
+    },
+    {
+     "bone": "leftUpperLeg",
+     "hit": true
+    },
+    {
+     "bone": "leftLowerLeg",
+     "hit": true
+    },
+    {
+     "bone": "leftFoot",
+     "hit": true
+    },
+    {
+     "bone": "rightUpperLeg",
+     "hit": true
+    },
+    {
+     "bone": "rightLowerLeg",
+     "hit": true
+    },
+    {
+     "bone": "rightFoot",
+     "hit": true
+    },
+    {
+     "bone": "leftUpperArm",
+     "hit": true
+    },
+    {
+     "bone": "leftLowerArm",
+     "hit": true
+    },
+    {
+     "bone": "leftHand",
+     "hit": true
+    },
+    {
+     "bone": "rightUpperArm",
+     "hit": true
+    },
+    {
+     "bone": "rightLowerArm",
+     "hit": true
+    },
+    {
+     "bone": "rightHand",
+     "hit": true
+    }
+   ]
+  },
+  "spring": {
+   "chainCount": 37,
+   "jointCount": 88,
+   "chains": [
+    {
+     "name": "hair_h0_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 10,
+       "name": "h0_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 9,
+       "name": "h0_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 8,
+       "name": "h0_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h1_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 13,
+       "name": "h1_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 12,
+       "name": "h1_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 11,
+       "name": "h1_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h3_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 15,
+       "name": "h3_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 14,
+       "name": "h3_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h4_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 17,
+       "name": "h4_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 16,
+       "name": "h4_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h5_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 19,
+       "name": "h5_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 18,
+       "name": "h5_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h6_1",
+     "jointCount": 1,
+     "joints": [
+      {
+       "node": 20,
+       "name": "h6_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h7_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 22,
+       "name": "h7_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 21,
+       "name": "h7_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h8_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 24,
+       "name": "h8_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 23,
+       "name": "h8_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h9_2",
+     "jointCount": 1,
+     "joints": [
+      {
+       "node": 25,
+       "name": "h9_2",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h10_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 28,
+       "name": "h10_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 27,
+       "name": "h10_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 26,
+       "name": "h10_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h11_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 30,
+       "name": "h11_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 29,
+       "name": "h11_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h12_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 32,
+       "name": "h12_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 31,
+       "name": "h12_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h13_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 35,
+       "name": "h13_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 34,
+       "name": "h13_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 33,
+       "name": "h13_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h14_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 37,
+       "name": "h14_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 36,
+       "name": "h14_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h15_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 39,
+       "name": "h15_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 38,
+       "name": "h15_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h16_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 41,
+       "name": "h16_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 40,
+       "name": "h16_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h17_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 43,
+       "name": "h17_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 42,
+       "name": "h17_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h18_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 45,
+       "name": "h18_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 44,
+       "name": "h18_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h19_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 47,
+       "name": "h19_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 46,
+       "name": "h19_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h20_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 50,
+       "name": "h20_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 49,
+       "name": "h20_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 48,
+       "name": "h20_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h21_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 53,
+       "name": "h21_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 52,
+       "name": "h21_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 51,
+       "name": "h21_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h22_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 55,
+       "name": "h22_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 54,
+       "name": "h22_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h23_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 57,
+       "name": "h23_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 56,
+       "name": "h23_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h26_2",
+     "jointCount": 1,
+     "joints": [
+      {
+       "node": 58,
+       "name": "h26_2",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h28_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 60,
+       "name": "h28_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 59,
+       "name": "h28_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h29_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 63,
+       "name": "h29_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 62,
+       "name": "h29_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 61,
+       "name": "h29_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h32_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 66,
+       "name": "h32_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 65,
+       "name": "h32_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 64,
+       "name": "h32_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h33_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 69,
+       "name": "h33_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 68,
+       "name": "h33_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 67,
+       "name": "h33_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h35_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 71,
+       "name": "h35_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 70,
+       "name": "h35_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "skirt_SKIRT-0-0",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 86,
+       "name": "SKIRT-0-0",
+       "stiffness": 0.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      },
+      {
+       "node": 85,
+       "name": "SKIRT-0-1",
+       "stiffness": 0.5,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      },
+      {
+       "node": 84,
+       "name": "SKIRT-0-2",
+       "stiffness": 0.1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      }
+     ],
+     "colliderGroups": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "skirt_SKIRT-1-0",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 89,
+       "name": "SKIRT-1-0",
+       "stiffness": 0.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      },
+      {
+       "node": 88,
+       "name": "SKIRT-1-1",
+       "stiffness": 0.5,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      },
+      {
+       "node": 87,
+       "name": "SKIRT-1-2",
+       "stiffness": 0.1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      }
+     ],
+     "colliderGroups": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "skirt_SKIRT-2-0",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 92,
+       "name": "SKIRT-2-0",
+       "stiffness": 0.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      },
+      {
+       "node": 91,
+       "name": "SKIRT-2-1",
+       "stiffness": 0.5,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      },
+      {
+       "node": 90,
+       "name": "SKIRT-2-2",
+       "stiffness": 0.1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      }
+     ],
+     "colliderGroups": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "skirt_SKIRT-3-0",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 95,
+       "name": "SKIRT-3-0",
+       "stiffness": 0.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      },
+      {
+       "node": 94,
+       "name": "SKIRT-3-1",
+       "stiffness": 0.5,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      },
+      {
+       "node": 93,
+       "name": "SKIRT-3-2",
+       "stiffness": 0.1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      }
+     ],
+     "colliderGroups": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "skirt_SKIRT-4-0",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 98,
+       "name": "SKIRT-4-0",
+       "stiffness": 0.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      },
+      {
+       "node": 97,
+       "name": "SKIRT-4-1",
+       "stiffness": 0.5,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      },
+      {
+       "node": 96,
+       "name": "SKIRT-4-2",
+       "stiffness": 0.1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      }
+     ],
+     "colliderGroups": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "skirt_SKIRT-5-0",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 101,
+       "name": "SKIRT-5-0",
+       "stiffness": 0.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      },
+      {
+       "node": 100,
+       "name": "SKIRT-5-1",
+       "stiffness": 0.5,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      },
+      {
+       "node": 99,
+       "name": "SKIRT-5-2",
+       "stiffness": 0.1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      }
+     ],
+     "colliderGroups": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "skirt_SKIRT-6-0",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 104,
+       "name": "SKIRT-6-0",
+       "stiffness": 0.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      },
+      {
+       "node": 103,
+       "name": "SKIRT-6-1",
+       "stiffness": 0.5,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      },
+      {
+       "node": 102,
+       "name": "SKIRT-6-2",
+       "stiffness": 0.1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      }
+     ],
+     "colliderGroups": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "skirt_SKIRT-7-0",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 107,
+       "name": "SKIRT-7-0",
+       "stiffness": 0.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      },
+      {
+       "node": 106,
+       "name": "SKIRT-7-1",
+       "stiffness": 0.5,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      },
+      {
+       "node": 105,
+       "name": "SKIRT-7-2",
+       "stiffness": 0.1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.02
+      }
+     ],
+     "colliderGroups": [
+      0,
+      1
+     ]
+    }
+   ],
+   "colliderCount": 2,
+   "colliderGroups": [
+    {
+     "name": "cg_0",
+     "colliders": [
+      "DEF-thigh.L"
+     ]
+    },
+    {
+     "name": "cg_1",
+     "colliders": [
+      "DEF-thigh.R"
+     ]
+    }
+   ]
+  }
+ }
+}
