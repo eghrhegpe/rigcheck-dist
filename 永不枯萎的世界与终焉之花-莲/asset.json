@@ -177,6 +177,840 @@
    },
    "tool": "uv_from_2kpbr.py",
    "rev": 1
+  },
+  "deform_probe": {
+   "armature": "DEF_Rig",
+   "blend": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v21.blend",
+   "src_sha": "bd836f591f0e82b9",
+   "tool_rev": "2026-12-11a",
+   "measured_from": "blend",
+   "non_exported_modifiers": [],
+   "double_deform_fixed": [],
+   "poses_run": 660,
+   "failed_poses": 156,
+   "over_total": 9874,
+   "over_poses_listed": 660,
+   "peak_mm": 85.22,
+   "peak_bone": "SKIRT-ROOT",
+   "peak_axis": "X",
+   "peak_deg": 45.0,
+   "peak_gt_edge": 150,
+   "src_report": "v21_deform_poses.json",
+   "probe_generated": "2026-12-11T20:32:24+08:00",
+   "poses_blocked": 0,
+   "blocked_bones": [],
+   "gate_mm": 9.0,
+   "height_m": 0.9995,
+   "worst": [
+    {
+     "bone": "DEF-spine",
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 25.82,
+     "p99_mm": 4.0,
+     "gt_edge": 404,
+     "gt_2x": 65,
+     "max_strain": 0.797,
+     "p99_strain": 0.263,
+     "p99_mm_w": 10.04,
+     "p99_strain_w": 0.401,
+     "verdict_w": "FAIL",
+     "verdict_reason_w": "p99+spike",
+     "verdict": "FAIL",
+     "verdict_reason": "spike",
+     "over_by_obj": {
+      "tripo_part_0": 404
+     },
+     "over_long": 295,
+     "over_short": 109,
+     "over_rest_median_mm": 32.0
+    },
+    {
+     "bone": "DEF-spine",
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 25.91,
+     "p99_mm": 4.06,
+     "gt_edge": 393,
+     "gt_2x": 64,
+     "max_strain": 0.8,
+     "p99_strain": 0.254,
+     "p99_mm_w": 9.94,
+     "p99_strain_w": 0.4,
+     "verdict_w": "FAIL",
+     "verdict_reason_w": "p99+spike",
+     "verdict": "FAIL",
+     "verdict_reason": "spike",
+     "over_by_obj": {
+      "tripo_part_0": 393
+     },
+     "over_long": 277,
+     "over_short": 116,
+     "over_rest_median_mm": 31.8
+    },
+    {
+     "bone": "DEF-spine",
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 22.37,
+     "p99_mm": 3.37,
+     "gt_edge": 301,
+     "gt_2x": 90,
+     "max_strain": 0.754,
+     "p99_strain": 0.25,
+     "p99_mm_w": 11.0,
+     "p99_strain_w": 0.434,
+     "verdict_w": "FAIL",
+     "verdict_reason_w": "p99+spike",
+     "verdict": "FAIL",
+     "verdict_reason": "spike",
+     "over_by_obj": {
+      "tripo_part_0": 301
+     },
+     "over_long": 233,
+     "over_short": 68,
+     "over_rest_median_mm": 33.8
+    },
+    {
+     "bone": "DEF-spine",
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 27.29,
+     "p99_mm": 3.9,
+     "gt_edge": 232,
+     "gt_2x": 51,
+     "max_strain": 0.789,
+     "p99_strain": 0.274,
+     "p99_mm_w": 9.59,
+     "p99_strain_w": 0.388,
+     "verdict_w": "FAIL",
+     "verdict_reason_w": "p99+spike",
+     "verdict": "FAIL",
+     "verdict_reason": "spike",
+     "over_by_obj": {
+      "tripo_part_0": 232
+     },
+     "over_long": 220,
+     "over_short": 12,
+     "over_rest_median_mm": 34.9
+    },
+    {
+     "bone": "DEF-chest",
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 14.13,
+     "p99_mm": 1.98,
+     "gt_edge": 232,
+     "gt_2x": 0,
+     "max_strain": 0.843,
+     "p99_strain": 0.265,
+     "p99_mm_w": 8.56,
+     "p99_strain_w": 0.451,
+     "verdict_w": "PASS",
+     "verdict_reason_w": null,
+     "verdict": "PASS",
+     "verdict_reason": null,
+     "over_by_obj": {
+      "tripo_part_0": 232
+     },
+     "over_long": 36,
+     "over_short": 196,
+     "over_rest_median_mm": 14.7
+    }
+   ],
+   "bone_axis_outside": [
+    {
+     "bone": "DEF-chest",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 29.93
+    },
+    {
+     "bone": "SKIRT-4-1",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 20.32
+    },
+    {
+     "bone": "SKIRT-4-0",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 18.17
+    },
+    {
+     "bone": "SKIRT-3-1",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 17.63
+    },
+    {
+     "bone": "SKIRT-5-1",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 16.78
+    },
+    {
+     "bone": "SKIRT-3-0",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 16.05
+    }
+   ],
+   "roll_flags": [
+    {
+     "bone": "DEF-upper_arm.R",
+     "parent": "DEF-clavicle.R",
+     "z_angle_deg": 153.1
+    },
+    {
+     "bone": "h0_1",
+     "parent": "Head",
+     "z_angle_deg": 168.9
+    },
+    {
+     "bone": "h0_2",
+     "parent": "h0_1",
+     "z_angle_deg": 157.7
+    },
+    {
+     "bone": "h1_1",
+     "parent": "Head",
+     "z_angle_deg": 165.6
+    },
+    {
+     "bone": "h5_1",
+     "parent": "Head",
+     "z_angle_deg": 170.5
+    },
+    {
+     "bone": "h6_1",
+     "parent": "Head",
+     "z_angle_deg": 159.6
+    }
+   ],
+   "verdict_failed_poses": 61,
+   "verdict_caliber": "p99>gate 或 max>2×gate",
+   "failed_poses_p99": 0,
+   "failed_poses_spike": 61,
+   "over_by_obj": {
+    "tripo_part_0": 9874
+   },
+   "over_long": 8985,
+   "over_short": 889
+  },
+  "deform_pose": {
+   "named_pose_runs": 48,
+   "named_pose_failed": 10,
+   "named_pose_skipped": 0,
+   "named_pose_blocked": 0,
+   "tool_rev": "2026-12-11a",
+   "worst": [
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-chest",
+      "DEF-spine"
+     ],
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 25.91,
+     "p99_mm": 7.13,
+     "gt_edge": 625,
+     "gt_2x": 64,
+     "max_strain": 0.843,
+     "p99_strain": 0.386,
+     "p99_mm_w": 11.46,
+     "p99_strain_w": 0.595,
+     "verdict_w": "FAIL",
+     "verdict_reason_w": "p99+spike",
+     "verdict": "FAIL",
+     "verdict_reason": "spike",
+     "over_by_obj": {
+      "tripo_part_0": 625
+     },
+     "over_long": 313,
+     "over_short": 312,
+     "over_rest_median_mm": 20.1
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-chest",
+      "DEF-spine"
+     ],
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 25.82,
+     "p99_mm": 5.6,
+     "gt_edge": 440,
+     "gt_2x": 65,
+     "max_strain": 0.797,
+     "p99_strain": 0.39,
+     "p99_mm_w": 10.17,
+     "p99_strain_w": 0.449,
+     "verdict_w": "FAIL",
+     "verdict_reason_w": "p99+spike",
+     "verdict": "FAIL",
+     "verdict_reason": "spike",
+     "over_by_obj": {
+      "tripo_part_0": 440
+     },
+     "over_long": 318,
+     "over_short": 122,
+     "over_rest_median_mm": 31.5
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-chest",
+      "DEF-spine"
+     ],
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 22.37,
+     "p99_mm": 4.23,
+     "gt_edge": 301,
+     "gt_2x": 90,
+     "max_strain": 0.754,
+     "p99_strain": 0.266,
+     "p99_mm_w": 11.0,
+     "p99_strain_w": 0.434,
+     "verdict_w": "FAIL",
+     "verdict_reason_w": "p99+spike",
+     "verdict": "FAIL",
+     "verdict_reason": "spike",
+     "over_by_obj": {
+      "tripo_part_0": 301
+     },
+     "over_long": 233,
+     "over_short": 68,
+     "over_rest_median_mm": 33.8
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-chest",
+      "DEF-spine"
+     ],
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 27.29,
+     "p99_mm": 4.43,
+     "gt_edge": 232,
+     "gt_2x": 51,
+     "max_strain": 0.789,
+     "p99_strain": 0.291,
+     "p99_mm_w": 9.59,
+     "p99_strain_w": 0.389,
+     "verdict_w": "FAIL",
+     "verdict_reason_w": "p99+spike",
+     "verdict": "FAIL",
+     "verdict_reason": "spike",
+     "over_by_obj": {
+      "tripo_part_0": 232
+     },
+     "over_long": 220,
+     "over_short": 12,
+     "over_rest_median_mm": 34.9
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "DEF-chest",
+      "DEF-spine"
+     ],
+     "axis": "Y",
+     "deg": 45.0,
+     "max_mm": 15.16,
+     "p99_mm": 3.31,
+     "gt_edge": 181,
+     "gt_2x": 0,
+     "max_strain": 0.982,
+     "p99_strain": 0.279,
+     "p99_mm_w": 8.29,
+     "p99_strain_w": 0.389,
+     "verdict_w": "PASS",
+     "verdict_reason_w": null,
+     "verdict": "PASS",
+     "verdict_reason": null,
+     "over_by_obj": {
+      "tripo_part_0": 181
+     },
+     "over_long": 77,
+     "over_short": 104,
+     "over_rest_median_mm": 16.8
+    }
+   ]
+  },
+  "deform_bucket": {
+   "gate_mm": 9.0,
+   "buckets": {
+    "裙骨": {
+     "poses": 150,
+     "fail": 57,
+     "spike": 57,
+     "p99": 0,
+     "over_total": 7838,
+     "peak_mm": 85.22,
+     "peak_at": "SKIRT-ROOT X+45°",
+     "bones": [
+      {
+       "bone": "SKIRT-ROOT",
+       "over_poses": 6
+      },
+      {
+       "bone": "SKIRT-0-0",
+       "over_poses": 6
+      },
+      {
+       "bone": "SKIRT-0-1",
+       "over_poses": 6
+      },
+      {
+       "bone": "SKIRT-0-2",
+       "over_poses": 6
+      },
+      {
+       "bone": "SKIRT-1-2",
+       "over_poses": 6
+      },
+      {
+       "bone": "SKIRT-2-2",
+       "over_poses": 6
+      }
+     ]
+    },
+    "躯干/四肢": {
+     "poses": 126,
+     "fail": 4,
+     "spike": 4,
+     "p99": 0,
+     "over_total": 1998,
+     "peak_mm": 27.29,
+     "peak_at": "DEF-spine Z-45°",
+     "bones": [
+      {
+       "bone": "DEF-spine",
+       "over_poses": 6
+      },
+      {
+       "bone": "DEF-chest",
+       "over_poses": 4
+      },
+      {
+       "bone": "DEF-upper_arm.L",
+       "over_poses": 2
+      },
+      {
+       "bone": "DEF-upper_arm.R",
+       "over_poses": 1
+      },
+      {
+       "bone": "DEF-foot.L",
+       "over_poses": 1
+      },
+      {
+       "bone": "DEF-toe.L",
+       "over_poses": 1
+      }
+     ]
+    },
+    "发骨": {
+     "poses": 384,
+     "fail": 0,
+     "spike": 0,
+     "p99": 0,
+     "over_total": 38,
+     "peak_mm": 14.31,
+     "peak_at": "h18_1 Z+45°",
+     "bones": [
+      {
+       "bone": "h1_1",
+       "over_poses": 2
+      },
+      {
+       "bone": "h3_1",
+       "over_poses": 2
+      },
+      {
+       "bone": "h8_1",
+       "over_poses": 2
+      },
+      {
+       "bone": "h14_1",
+       "over_poses": 2
+      },
+      {
+       "bone": "h18_1",
+       "over_poses": 2
+      },
+      {
+       "bone": "h33_1",
+       "over_poses": 2
+      }
+     ]
+    }
+   }
+  },
+  "clips_v21": {
+   "rig": "莲-常服-绑定基线v21.blend",
+   "clips": {
+    "walk": {
+     "worst_edges": [
+      {
+       "ratio": 1.79,
+       "z": 0.083,
+       "v": [
+        "DEF-foot.L",
+        "DEF-foot.L"
+       ]
+      },
+      {
+       "ratio": 1.77,
+       "z": 0.084,
+       "v": [
+        "DEF-foot.L",
+        "DEF-foot.L"
+       ]
+      },
+      {
+       "ratio": 1.73,
+       "z": 0.084,
+       "v": [
+        "DEF-foot.L",
+        "DEF-foot.L"
+       ]
+      },
+      {
+       "ratio": 1.73,
+       "z": 0.084,
+       "v": [
+        "DEF-foot.L",
+        "DEF-foot.L"
+       ]
+      },
+      {
+       "ratio": 1.72,
+       "z": 0.062,
+       "v": [
+        "DEF-foot.L",
+        "DEF-foot.L"
+       ]
+      }
+     ],
+     "crouch_mm": 30.4,
+     "frames": 32,
+     "stride": 0.26,
+     "duty": 0.62,
+     "lift": 0.035,
+     "ik_fail": 0,
+     "rom_deg": {
+      "L": 45.570144547610035,
+      "R": 45.472903035733495
+     },
+     "phase_corr": -0.923,
+     "knee_corr": 0.522,
+     "stance_knee_deg": {
+      "L": 52.266794619492266,
+      "R": 52.33589530300341
+     },
+     "foot_minz_mm": {
+      "L": [
+       0.5
+      ],
+      "R": [
+       0.5
+      ]
+     },
+     "foot_maxz_mm": {
+      "L": [
+       35.6
+      ],
+      "R": [
+       35.5
+      ]
+     },
+     "slip_mm": {
+      "L": 0.0,
+      "R": 0.0
+     },
+     "bob_mm": 14.0,
+     "head_disp_mm": 17.8,
+     "jerk_deg": 12.9,
+     "gate_p99": 1.224,
+     "knee_fwd_min_mm": 45.0,
+     "verdict": "GATE",
+     "why": [
+      "stance_knee=52°(软膝步态)",
+      "jerk=12.9deg",
+      "p99=1.22"
+     ]
+    },
+    "run": {
+     "worst_edges": [
+      {
+       "ratio": 2.13,
+       "z": 0.14,
+       "v": [
+        "DEF-foot.L",
+        "DEF-foot.L"
+       ]
+      },
+      {
+       "ratio": 2.1,
+       "z": 0.118,
+       "v": [
+        "DEF-foot.L",
+        "DEF-foot.L"
+       ]
+      },
+      {
+       "ratio": 2.09,
+       "z": 0.119,
+       "v": [
+        "DEF-foot.L",
+        "DEF-foot.L"
+       ]
+      },
+      {
+       "ratio": 2.09,
+       "z": 0.141,
+       "v": [
+        "DEF-foot.L",
+        "DEF-foot.L"
+       ]
+      },
+      {
+       "ratio": 2.07,
+       "z": 0.045,
+       "v": [
+        "DEF-foot.R",
+        "DEF-foot.R"
+       ]
+      }
+     ],
+     "crouch_mm": 71.0,
+     "frames": 20,
+     "stride": 0.44,
+     "duty": 0.34,
+     "lift": 0.09,
+     "ik_fail": 0,
+     "rom_deg": {
+      "L": 87.51332908877148,
+      "R": 87.38431627689764
+     },
+     "phase_corr": -0.879,
+     "knee_corr": -0.384,
+     "stance_knee_deg": {
+      "L": 77.46085573817903,
+      "R": 77.50465981798149
+     },
+     "foot_minz_mm": {
+      "L": [
+       0.6
+      ],
+      "R": [
+       0.9
+      ]
+     },
+     "foot_maxz_mm": {
+      "L": [
+       90.2
+      ],
+      "R": [
+       90.2
+      ]
+     },
+     "slip_mm": {
+      "L": 0.1,
+      "R": 0.3
+     },
+     "bob_mm": 28.0,
+     "head_disp_mm": 30.5,
+     "jerk_deg": 27.6,
+     "gate_p99": 1.295,
+     "knee_fwd_min_mm": 39.3,
+     "verdict": "GATE",
+     "why": [
+      "stance_knee=78°(软膝步态)",
+      "jerk=27.6deg",
+      "p99=1.30"
+     ]
+    },
+    "idle": {
+     "worst_edges": [
+      {
+       "ratio": 1.51,
+       "z": 0.731,
+       "v": [
+        "DEF-upper_arm.R",
+        "DEF-upper_arm.R"
+       ]
+      },
+      {
+       "ratio": 1.51,
+       "z": 0.731,
+       "v": [
+        "DEF-upper_arm.R",
+        "DEF-upper_arm.R"
+       ]
+      },
+      {
+       "ratio": 1.49,
+       "z": 0.732,
+       "v": [
+        "DEF-upper_arm.L",
+        "DEF-upper_arm.L"
+       ]
+      },
+      {
+       "ratio": 1.49,
+       "z": 0.732,
+       "v": [
+        "DEF-upper_arm.L",
+        "DEF-upper_arm.L"
+       ]
+      },
+      {
+       "ratio": 1.48,
+       "z": 0.734,
+       "v": [
+        "DEF-upper_arm.R",
+        "DEF-upper_arm.R"
+       ]
+      }
+     ],
+     "crouch_mm": 6.0,
+     "frames": 96,
+     "stride": 0.0,
+     "duty": 0.62,
+     "lift": 0.0,
+     "ik_fail": 0,
+     "rom_deg": {
+      "L": 0.0,
+      "R": 0.0
+     },
+     "phase_corr": 0.0,
+     "knee_corr": 0.0,
+     "stance_knee_deg": {
+      "L": 4.123514263010054,
+      "R": 4.475469770662972
+     },
+     "foot_minz_mm": {
+      "L": [
+       1.7
+      ],
+      "R": [
+       2.2
+      ]
+     },
+     "foot_maxz_mm": {
+      "L": [
+       1.7
+      ],
+      "R": [
+       2.2
+      ]
+     },
+     "slip_mm": {
+      "L": 0.0,
+      "R": 0.0
+     },
+     "bob_mm": 0.0,
+     "head_disp_mm": 15.5,
+     "jerk_deg": 0.0,
+     "gate_p99": 1.045,
+     "knee_fwd_min_mm": 0.0,
+     "verdict": "OK",
+     "why": []
+    },
+    "turn": {
+     "frames": 24,
+     "ik_fail": 0,
+     "smax": 1.75,
+     "p99": 1.188,
+     "hips_z_mm": [
+      429.8,
+      429.8
+     ],
+     "foot_z_mm": {
+      "L": 2.4,
+      "R": 3.3
+     },
+     "yaw_end": 179.1,
+     "contact_travel_mm": {
+      "L": 154.5,
+      "R": 155.7
+     },
+     "ankle_travel_mm": {
+      "L": 289.8,
+      "R": 297.0
+     },
+     "planted_creep_mm": {
+      "L": 0.0,
+      "R": 0.0
+     },
+     "verdict": "OK",
+     "note": "原地转身（两步 90°，支撑脚地面 pivot，两踝中点回中）"
+    },
+    "jump": {
+     "frames": 36,
+     "ik_fail": 0,
+     "smax": 1.88,
+     "p99": 1.248,
+     "hips_z_mm": [
+      369.8,
+      562.8
+     ],
+     "foot_z_mm": {
+      "L": 2.0,
+      "R": 2.6
+     },
+     "air_frames": 10,
+     "air_frames_LR": {
+      "L": 10,
+      "R": 10
+     },
+     "max_foot_z_mm": {
+      "L": 196.7,
+      "R": 196.4
+     },
+     "land_min_foot_z_mm": {
+      "L": 2.0,
+      "R": 2.6
+     },
+     "verdict": "OK",
+     "note": "原地起跳（腾空段不走 IK）"
+    },
+    "stance": {
+     "frames": 32,
+     "ik_fail": 0,
+     "smax": 1.57,
+     "p99": 1.178,
+     "hips_z_mm": [
+      404.8,
+      433.8
+     ],
+     "foot_z_mm": {
+      "L": 3.3,
+      "R": 4.3
+     },
+     "spread_end_mm": {
+      "L": 0.0,
+      "R": 0.0
+     },
+     "max_spread_mm": {
+      "L": 74.6,
+      "R": 74.4
+     },
+     "knee_deg_max": {
+      "L": 42.1,
+      "R": 42.0
+     },
+     "verdict": "OK",
+     "note": "岔腿下蹲（两踝外移，IK 跟目标）"
+    }
+   }
   }
  },
  "known_limits": [
