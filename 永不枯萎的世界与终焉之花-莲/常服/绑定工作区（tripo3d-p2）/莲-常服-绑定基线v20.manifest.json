@@ -1,0 +1,36 @@
+{
+  "tag": "v20",
+  "generated_at": "2026-12-11 17:06",
+  "source_blend": "v5/lian_v20_toe.blend",
+  "glb": "v20.glb",
+  "size_bytes": 4833412,
+  "blender": "5.2.5 LTS",
+  "mesh": {
+    "vertices": 54464,
+    "bones": 110,
+    "max_influences": 4,
+    "weight_sum": [
+      1.0,
+      1.0
+    ],
+    "height_m": 0.9995,
+    "z_range": [
+      -0.0,
+      0.9995
+    ]
+  },
+  "groups_removed": {
+    "orphan": 19,
+    "empty": 1
+  },
+  "pose": "T-pose",
+  "animations": 0,
+  "materials": 103,
+  "triangles": 48273,
+  "notes": [
+    "权重 ≤4 影响（VRM 要求）",
+    "无动画通道",
+    "裙仍为 hips 刚体",
+    "发链 spring 为占位参数"
+  ]
+}
