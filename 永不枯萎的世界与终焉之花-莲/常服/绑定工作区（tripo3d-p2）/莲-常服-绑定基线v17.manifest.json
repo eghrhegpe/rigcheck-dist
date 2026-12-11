@@ -1,0 +1,143 @@
+{
+  "tag": "莲-常服-绑定基线v17",
+  "generated_at": "2026-12-11 12:08",
+  "source_blend": "v5/lian_v17.blend",
+  "glb": "莲-常服-绑定基线v17.glb",
+  "size_bytes": 4821168,
+  "blender": "5.2.5 LTS",
+  "mesh": {
+    "vertices": 54384,
+    "bones": 83,
+    "max_influences": 4,
+    "weight_sum": [
+      1.0,
+      1.0
+    ],
+    "height_m": 0.9995,
+    "z_range": [
+      -0.0,
+      0.9995
+    ]
+  },
+  "groups_removed": {
+    "orphan": 17,
+    "empty": 1
+  },
+  "pose": "T-pose",
+  "animations": 0,
+  "materials": 103,
+  "triangles": 48273,
+  "notes": [
+    "权重 ≤4 影响（VRM 要求）",
+    "无动画通道",
+    "裙仍为 hips 刚体",
+    "发链 spring 为占位参数"
+  ],
+  "glb_sha256": "da7bfa321fee716a",
+  "glb_structure": {
+    "meshes": 1,
+    "nodes": 85,
+    "skins": 1,
+    "joints": 83,
+    "materials": 103,
+    "images": 103,
+    "animations": 0,
+    "primitives": 103
+  },
+  "pipeline": {
+    "adr": "ADR-009-无骨架优先与权重降级 §二十.196–.205",
+    "weight_version": "v17 = v13 + 裆部扇形 + 腰线短边对齐 + 躯干位置连续场(分离双ramp 0.550-0.670/0.675-0.795)",
+    "matrix": {
+      "total": 33,
+      "ok": 18,
+      "warn": 9,
+      "fail": 6,
+      "fail_ids": [
+        "ELBOW_FLEX_140_L",
+        "ELBOW_FLEX_140_R",
+        "HIP_FLEX_110_L",
+        "HIP_FLEX_110_R",
+        "KNEE_FLEX_140_L",
+        "ANKLE_PLANTAR_45_L"
+      ],
+      "worst_stretch": 1.77,
+      "note": "剩余 FAIL 全为关节内腔 LBS 塌陷，无拉伸型"
+    },
+    "clips": {
+      "walk": "GATE p99 1.22",
+      "run": "GATE p99 1.30",
+      "turn": "OK smax 3.07 p99 1.178",
+      "jump": "OK smax 1.88 p99 1.249",
+      "stance": "OK smax 1.57 p99 1.178"
+    },
+    "capability_envelope": {
+      "hip_deg": 60,
+      "knee_deg": 60,
+      "elbow_deg": 60,
+      "ankle_deg": 25,
+      "waist_deg": 45,
+      "shoulder_fwd_deg": 60
+    }
+  },
+  "known_limits": [
+    "裙=hips 刚体（part 7，1866v，z 0.407–0.532）；45° 弯腰会与衣身形成深折谷并互穿",
+    "发链 spring 参数仍是占位（k=360/c=19 设计口径未落地）",
+    "103 个 tripo_part_N_material 未合并，GLB 内 103 primitive",
+    "无 VRM humanoid 映射（骨名 DEF-*），VRM 1.0 导出需先建映射",
+    "8 个 DOF 未覆盖：腕/手、锁骨前伸/旋转、上臂外旋、大腿内外旋、足内外翻"
+  ],
+  "vrm": {
+    "file": "莲-常服-绑定基线v17.vrm.glb",
+    "size_bytes": 4827652,
+    "sha256": "e8a0830245906a76",
+    "spec": "1.0",
+    "humanoid_bones": 19,
+    "human_bones": [
+      "chest",
+      "head",
+      "hips",
+      "leftFoot",
+      "leftHand",
+      "leftLowerArm",
+      "leftLowerLeg",
+      "leftShoulder",
+      "leftUpperArm",
+      "leftUpperLeg",
+      "neck",
+      "rightFoot",
+      "rightHand",
+      "rightLowerArm",
+      "rightLowerLeg",
+      "rightShoulder",
+      "rightUpperArm",
+      "rightUpperLeg",
+      "spine"
+    ],
+    "springs": 0,
+    "colliders": 0,
+    "note": "VRMC_vrm 由 vrm_patch.py 注入（插件 3.x 在 Blender 5.2 导出器上不写扩展）",
+    "spring": {
+      "extension": "VRMC_springBone",
+      "specVersion": "1.0",
+      "chains": 29,
+      "joints": 64,
+      "colliders": 0,
+      "preset": "mid (stiffness 1.8→1.0 沿链递减, dragForce 0.55, gravityPower 0.18, hitRadius 0.01)",
+      "measured": {
+        "tool": "three-vrm 3.6.1 headless, drive hips +20° Z, dt 1/60, 180 frames",
+        "chains_measured": 29,
+        "overshoot_vs_rigid_mm": {
+          "median": 14.57,
+          "max": 28.68,
+          "min": -0.0
+        },
+        "settle_frame": {
+          "median": 67,
+          "max": 72
+        },
+        "droop_mm_max": 7.73
+      },
+      "note": "发链 29/64 节；裙为髋刚体无骨，未挂 spring"
+    }
+  }
+}

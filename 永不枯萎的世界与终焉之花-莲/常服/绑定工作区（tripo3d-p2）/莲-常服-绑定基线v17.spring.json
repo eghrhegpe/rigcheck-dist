@@ -1,0 +1,5343 @@
+{
+ "rev": 1,
+ "file": "rigcheck-assets/永不枯萎的世界与终焉之花-莲/常服/绑定基线/莲-常服-绑定基线v17.vrm.glb",
+ "parse": {
+  "file": "莲-常服-绑定基线v17.vrm.glb",
+  "humanoid": {
+   "requiredTotal": 15,
+   "hitCount": 15,
+   "bones": [
+    {
+     "bone": "hips",
+     "hit": true
+    },
+    {
+     "bone": "spine",
+     "hit": true
+    },
+    {
+     "bone": "head",
+     "hit": true
+    },
+    {
+     "bone": "leftUpperLeg",
+     "hit": true
+    },
+    {
+     "bone": "leftLowerLeg",
+     "hit": true
+    },
+    {
+     "bone": "leftFoot",
+     "hit": true
+    },
+    {
+     "bone": "rightUpperLeg",
+     "hit": true
+    },
+    {
+     "bone": "rightLowerLeg",
+     "hit": true
+    },
+    {
+     "bone": "rightFoot",
+     "hit": true
+    },
+    {
+     "bone": "leftUpperArm",
+     "hit": true
+    },
+    {
+     "bone": "leftLowerArm",
+     "hit": true
+    },
+    {
+     "bone": "leftHand",
+     "hit": true
+    },
+    {
+     "bone": "rightUpperArm",
+     "hit": true
+    },
+    {
+     "bone": "rightLowerArm",
+     "hit": true
+    },
+    {
+     "bone": "rightHand",
+     "hit": true
+    }
+   ]
+  },
+  "spring": {
+   "chainCount": 29,
+   "jointCount": 64,
+   "chains": [
+    {
+     "name": "hair_h0_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 10,
+       "name": "h0_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 9,
+       "name": "h0_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 8,
+       "name": "h0_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h1_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 13,
+       "name": "h1_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 12,
+       "name": "h1_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 11,
+       "name": "h1_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h3_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 15,
+       "name": "h3_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 14,
+       "name": "h3_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h4_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 17,
+       "name": "h4_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 16,
+       "name": "h4_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h5_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 19,
+       "name": "h5_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 18,
+       "name": "h5_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h6_1",
+     "jointCount": 1,
+     "joints": [
+      {
+       "node": 20,
+       "name": "h6_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h7_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 22,
+       "name": "h7_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 21,
+       "name": "h7_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h8_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 24,
+       "name": "h8_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 23,
+       "name": "h8_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h9_2",
+     "jointCount": 1,
+     "joints": [
+      {
+       "node": 25,
+       "name": "h9_2",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h10_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 28,
+       "name": "h10_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 27,
+       "name": "h10_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 26,
+       "name": "h10_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h11_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 30,
+       "name": "h11_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 29,
+       "name": "h11_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h12_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 32,
+       "name": "h12_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 31,
+       "name": "h12_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h13_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 35,
+       "name": "h13_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 34,
+       "name": "h13_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 33,
+       "name": "h13_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h14_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 37,
+       "name": "h14_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 36,
+       "name": "h14_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h15_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 39,
+       "name": "h15_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 38,
+       "name": "h15_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h16_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 41,
+       "name": "h16_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 40,
+       "name": "h16_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h17_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 43,
+       "name": "h17_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 42,
+       "name": "h17_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h18_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 45,
+       "name": "h18_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 44,
+       "name": "h18_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h19_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 47,
+       "name": "h19_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 46,
+       "name": "h19_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h20_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 50,
+       "name": "h20_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 49,
+       "name": "h20_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 48,
+       "name": "h20_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h21_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 53,
+       "name": "h21_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 52,
+       "name": "h21_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 51,
+       "name": "h21_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h22_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 55,
+       "name": "h22_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 54,
+       "name": "h22_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h23_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 57,
+       "name": "h23_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 56,
+       "name": "h23_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h26_2",
+     "jointCount": 1,
+     "joints": [
+      {
+       "node": 58,
+       "name": "h26_2",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h28_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 60,
+       "name": "h28_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 59,
+       "name": "h28_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h29_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 63,
+       "name": "h29_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 62,
+       "name": "h29_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 61,
+       "name": "h29_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h32_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 66,
+       "name": "h32_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 65,
+       "name": "h32_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 64,
+       "name": "h32_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h33_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 69,
+       "name": "h33_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 68,
+       "name": "h33_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 67,
+       "name": "h33_3",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h35_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 71,
+       "name": "h35_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 70,
+       "name": "h35_2",
+       "stiffness": 1.0,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    }
+   ],
+   "colliderCount": 0,
+   "colliderGroups": []
+  }
+ },
+ "node": {
+  "node": "v22.23.4",
+  "three": "0.187.0",
+  "threeVrm": "3.6.1"
+ },
+ "config": {
+  "dt": 0.016666666666666666,
+  "staticFrames": 60,
+  "stepFrames": 120,
+  "totalFrames": 180,
+  "stepDeg": 20,
+  "driveBone": "hips",
+  "tip": "h0_3"
+ },
+ "runtime": {
+  "metrics": {
+   "droopMm": 4.4541895528862545,
+   "droopYMm": 1.3307274169099825,
+   "stepMaxDispMm": 137.59674737156305,
+   "stepPeakFrame": 68,
+   "overshootVsRigidMm": 10.964789105507336,
+   "settleFrame": 72,
+   "lagSettleFrame": 72,
+   "finalResidualVsRigidMm": 2.4199341055429406
+  },
+  "perTip": [
+   {
+    "chain": "hair_h0_1",
+    "tip": "h0_3",
+    "jointCount": 3,
+    "droopMm": 4.4541895528862545,
+    "droopYMm": 1.3307274169099825,
+    "stepMaxDispMm": 137.59674737156305,
+    "stepPeakFrame": 68,
+    "overshootVsRigidMm": 10.964789105507336,
+    "settleFrame": 72,
+    "lagSettleFrame": 72,
+    "finalResidualVsRigidMm": 2.4199341055429406
+   },
+   {
+    "chain": "hair_h1_1",
+    "tip": "h1_3",
+    "jointCount": 3,
+    "droopMm": 4.126691095817399,
+    "droopYMm": 1.026406779921052,
+    "stepMaxDispMm": 141.34965382300237,
+    "stepPeakFrame": 68,
+    "overshootVsRigidMm": 11.795573214733963,
+    "settleFrame": 71,
+    "lagSettleFrame": 71,
+    "finalResidualVsRigidMm": 2.41700152217736
+   },
+   {
+    "chain": "hair_h3_1",
+    "tip": "h3_2",
+    "jointCount": 2,
+    "droopMm": 2.5311645909471645,
+    "droopYMm": 1.816258042843355,
+    "stepMaxDispMm": 165.66699758242635,
+    "stepPeakFrame": 63,
+    "overshootVsRigidMm": 27.490805325845713,
+    "settleFrame": 67,
+    "lagSettleFrame": 67,
+    "finalResidualVsRigidMm": 3.2171681098353444
+   },
+   {
+    "chain": "hair_h4_1",
+    "tip": "h4_2",
+    "jointCount": 2,
+    "droopMm": 2.5471289512067785,
+    "droopYMm": 1.9869382094720445,
+    "stepMaxDispMm": 164.2282960369,
+    "stepPeakFrame": 63,
+    "overshootVsRigidMm": 28.464464483780745,
+    "settleFrame": 67,
+    "lagSettleFrame": 67,
+    "finalResidualVsRigidMm": 3.0921956939705746
+   },
+   {
+    "chain": "hair_h5_1",
+    "tip": "h5_2",
+    "jointCount": 2,
+    "droopMm": 0.5366828743321578,
+    "droopYMm": 0.07083984241063046,
+    "stepMaxDispMm": 178.09299465434327,
+    "stepPeakFrame": 64,
+    "overshootVsRigidMm": 26.02795067720652,
+    "settleFrame": 67,
+    "lagSettleFrame": 67,
+    "finalResidualVsRigidMm": 1.8357003308427913
+   },
+   {
+    "chain": "hair_h6_1",
+    "tip": "h6_1",
+    "jointCount": 1,
+    "droopMm": 1.532111073724905e-11,
+    "droopYMm": 4.218847493575595e-12,
+    "stepMaxDispMm": 165.82509605527594,
+    "stepPeakFrame": 61,
+    "overshootVsRigidMm": -1.0231815394945443e-12,
+    "settleFrame": 62,
+    "lagSettleFrame": 61,
+    "finalResidualVsRigidMm": 1.5342689972872784e-11
+   },
+   {
+    "chain": "hair_h7_1",
+    "tip": "h7_2",
+    "jointCount": 2,
+    "droopMm": 0.6299775699808366,
+    "droopYMm": 0.12091120701107627,
+    "stepMaxDispMm": 172.20973980619289,
+    "stepPeakFrame": 63,
+    "overshootVsRigidMm": 19.099759225961805,
+    "settleFrame": 67,
+    "lagSettleFrame": 67,
+    "finalResidualVsRigidMm": 0.6147696481149509
+   },
+   {
+    "chain": "hair_h8_1",
+    "tip": "h8_2",
+    "jointCount": 2,
+    "droopMm": 0.19642173483663014,
+    "droopYMm": 0.01040431169696543,
+    "stepMaxDispMm": 174.57574694666218,
+    "stepPeakFrame": 63,
+    "overshootVsRigidMm": 23.032847670820303,
+    "settleFrame": 67,
+    "lagSettleFrame": 67,
+    "finalResidualVsRigidMm": 1.1115812862086478
+   },
+   {
+    "chain": "hair_h9_2",
+    "tip": "h9_2",
+    "jointCount": 1,
+    "droopMm": 5.613136295641823e-12,
+    "droopYMm": -4.440892098500626e-13,
+    "stepMaxDispMm": 166.77309357262644,
+    "stepPeakFrame": 61,
+    "overshootVsRigidMm": 8.526512829121202e-14,
+    "settleFrame": 62,
+    "lagSettleFrame": 61,
+    "finalResidualVsRigidMm": 5.684288353346461e-12
+   },
+   {
+    "chain": "hair_h10_1",
+    "tip": "h10_3",
+    "jointCount": 3,
+    "droopMm": 5.2862525713247726,
+    "droopYMm": 2.1762839314297677,
+    "stepMaxDispMm": 139.81605739182623,
+    "stepPeakFrame": 67,
+    "overshootVsRigidMm": 14.566164085405376,
+    "settleFrame": 70,
+    "lagSettleFrame": 70,
+    "finalResidualVsRigidMm": 5.5993949696121605
+   },
+   {
+    "chain": "hair_h11_1",
+    "tip": "h11_2",
+    "jointCount": 2,
+    "droopMm": 3.4205779948406514,
+    "droopYMm": 2.2354810007731984,
+    "stepMaxDispMm": 117.62028124350996,
+    "stepPeakFrame": 64,
+    "overshootVsRigidMm": 6.810324519725313,
+    "settleFrame": 67,
+    "lagSettleFrame": 67,
+    "finalResidualVsRigidMm": 4.56036607170691
+   },
+   {
+    "chain": "hair_h12_1",
+    "tip": "h12_2",
+    "jointCount": 2,
+    "droopMm": 0.7915044359545619,
+    "droopYMm": 0.13405665444288228,
+    "stepMaxDispMm": 170.88556574774353,
+    "stepPeakFrame": 64,
+    "overshootVsRigidMm": 22.625425751970226,
+    "settleFrame": 67,
+    "lagSettleFrame": 67,
+    "finalResidualVsRigidMm": 2.2693151563551015
+   },
+   {
+    "chain": "hair_h13_1",
+    "tip": "h13_3",
+    "jointCount": 3,
+    "droopMm": 6.503938897132145,
+    "droopYMm": 2.4277740325971964,
+    "stepMaxDispMm": 125.74941058081573,
+    "stepPeakFrame": 68,
+    "overshootVsRigidMm": 10.958121308865685,
+    "settleFrame": 70,
+    "lagSettleFrame": 71,
+    "finalResidualVsRigidMm": 4.9753860933957785
+   },
+   {
+    "chain": "hair_h14_1",
+    "tip": "h14_2",
+    "jointCount": 2,
+    "droopMm": 0.762884304190087,
+    "droopYMm": 0.1424790490074379,
+    "stepMaxDispMm": 172.4041195586371,
+    "stepPeakFrame": 64,
+    "overshootVsRigidMm": 21.52457678155892,
+    "settleFrame": 67,
+    "lagSettleFrame": 67,
+    "finalResidualVsRigidMm": 0.9180646245410199
+   },
+   {
+    "chain": "hair_h15_1",
+    "tip": "h15_2",
+    "jointCount": 2,
+    "droopMm": 0.46744361763659564,
+    "droopYMm": 0.053976703174307694,
+    "stepMaxDispMm": 176.19149159359276,
+    "stepPeakFrame": 64,
+    "overshootVsRigidMm": 23.03947658428612,
+    "settleFrame": 67,
+    "lagSettleFrame": 67,
+    "finalResidualVsRigidMm": 1.165147916906207
+   },
+   {
+    "chain": "hair_h16_1",
+    "tip": "h16_2",
+    "jointCount": 2,
+    "droopMm": 1.5833530097211033,
+    "droopYMm": 0.8019482222367813,
+    "stepMaxDispMm": 171.7514259854759,
+    "stepPeakFrame": 63,
+    "overshootVsRigidMm": 28.496920537099385,
+    "settleFrame": 67,
+    "lagSettleFrame": 67,
+    "finalResidualVsRigidMm": 2.30810238863268
+   },
+   {
+    "chain": "hair_h17_1",
+    "tip": "h17_2",
+    "jointCount": 2,
+    "droopMm": 1.3455039951864025,
+    "droopYMm": 0.5503673550842914,
+    "stepMaxDispMm": 169.839849016982,
+    "stepPeakFrame": 63,
+    "overshootVsRigidMm": 27.060680743964014,
+    "settleFrame": 67,
+    "lagSettleFrame": 67,
+    "finalResidualVsRigidMm": 2.268340360673608
+   },
+   {
+    "chain": "hair_h18_1",
+    "tip": "h18_2",
+    "jointCount": 2,
+    "droopMm": 1.659682575123553,
+    "droopYMm": 0.7359377329146932,
+    "stepMaxDispMm": 171.27075449384145,
+    "stepPeakFrame": 64,
+    "overshootVsRigidMm": 14.793753223913995,
+    "settleFrame": 67,
+    "lagSettleFrame": 67,
+    "finalResidualVsRigidMm": 0.47386467163447976
+   },
+   {
+    "chain": "hair_h19_1",
+    "tip": "h19_2",
+    "jointCount": 2,
+    "droopMm": 1.3166234885158374,
+    "droopYMm": 0.5796936547799447,
+    "stepMaxDispMm": 172.94599321079127,
+    "stepPeakFrame": 63,
+    "overshootVsRigidMm": 28.684976443282324,
+    "settleFrame": 67,
+    "lagSettleFrame": 67,
+    "finalResidualVsRigidMm": 2.1450870989815374
+   },
+   {
+    "chain": "hair_h20_1",
+    "tip": "h20_3",
+    "jointCount": 3,
+    "droopMm": 7.41458057282299,
+    "droopYMm": 3.162648122752132,
+    "stepMaxDispMm": 124.44676713786394,
+    "stepPeakFrame": 68,
+    "overshootVsRigidMm": 9.980267984294713,
+    "settleFrame": 70,
+    "lagSettleFrame": 71,
+    "finalResidualVsRigidMm": 5.4215694466351625
+   },
+   {
+    "chain": "hair_h21_1",
+    "tip": "h21_3",
+    "jointCount": 3,
+    "droopMm": 7.730768111443092,
+    "droopYMm": 3.352137766981844,
+    "stepMaxDispMm": 124.7065212849543,
+    "stepPeakFrame": 68,
+    "overshootVsRigidMm": 9.984057444255725,
+    "settleFrame": 70,
+    "lagSettleFrame": 71,
+    "finalResidualVsRigidMm": 6.043591284365908
+   },
+   {
+    "chain": "hair_h22_1",
+    "tip": "h22_2",
+    "jointCount": 2,
+    "droopMm": 3.5584655309046354,
+    "droopYMm": 2.23734748537352,
+    "stepMaxDispMm": 125.2726292655818,
+    "stepPeakFrame": 64,
+    "overshootVsRigidMm": 7.945411123905785,
+    "settleFrame": 67,
+    "lagSettleFrame": 68,
+    "finalResidualVsRigidMm": 4.810244197166754
+   },
+   {
+    "chain": "hair_h23_1",
+    "tip": "h23_2",
+    "jointCount": 2,
+    "droopMm": 0.9671316056271461,
+    "droopYMm": 0.23977795330343277,
+    "stepMaxDispMm": 179.68046278911413,
+    "stepPeakFrame": 63,
+    "overshootVsRigidMm": 24.68844987152957,
+    "settleFrame": 67,
+    "lagSettleFrame": 67,
+    "finalResidualVsRigidMm": 1.6552330133783213
+   },
+   {
+    "chain": "hair_h26_2",
+    "tip": "h26_2",
+    "jointCount": 1,
+    "droopMm": 9.2220928193903e-12,
+    "droopYMm": 4.218847493575595e-12,
+    "stepMaxDispMm": 170.77080368102634,
+    "stepPeakFrame": 61,
+    "overshootVsRigidMm": -1.2505552149377763e-12,
+    "settleFrame": 62,
+    "lagSettleFrame": 61,
+    "finalResidualVsRigidMm": 9.249324338711204e-12
+   },
+   {
+    "chain": "hair_h28_1",
+    "tip": "h28_2",
+    "jointCount": 2,
+    "droopMm": 0.11783809140924742,
+    "droopYMm": 0.004902294561626164,
+    "stepMaxDispMm": 169.1969669460587,
+    "stepPeakFrame": 63,
+    "overshootVsRigidMm": 23.40986391597403,
+    "settleFrame": 66,
+    "lagSettleFrame": 66,
+    "finalResidualVsRigidMm": 0.8309759624405169
+   },
+   {
+    "chain": "hair_h29_1",
+    "tip": "h29_3",
+    "jointCount": 3,
+    "droopMm": 2.8878030792446188,
+    "droopYMm": 0.6253935782235542,
+    "stepMaxDispMm": 131.43479472916002,
+    "stepPeakFrame": 67,
+    "overshootVsRigidMm": 12.082328742584181,
+    "settleFrame": 70,
+    "lagSettleFrame": 70,
+    "finalResidualVsRigidMm": 1.8026163485538182
+   },
+   {
+    "chain": "hair_h32_1",
+    "tip": "h32_3",
+    "jointCount": 3,
+    "droopMm": 2.17061943222465,
+    "droopYMm": 0.30763051585902534,
+    "stepMaxDispMm": 121.34925601015755,
+    "stepPeakFrame": 67,
+    "overshootVsRigidMm": 12.046534579358251,
+    "settleFrame": 70,
+    "lagSettleFrame": 70,
+    "finalResidualVsRigidMm": 2.4642592204503133
+   },
+   {
+    "chain": "hair_h33_1",
+    "tip": "h33_3",
+    "jointCount": 3,
+    "droopMm": 3.5235139942201545,
+    "droopYMm": 1.6588003140142193,
+    "stepMaxDispMm": 130.6004512782812,
+    "stepPeakFrame": 67,
+    "overshootVsRigidMm": 13.546681941842053,
+    "settleFrame": 71,
+    "lagSettleFrame": 71,
+    "finalResidualVsRigidMm": 8.292757359843991
+   },
+   {
+    "chain": "hair_h35_1",
+    "tip": "h35_2",
+    "jointCount": 2,
+    "droopMm": 1.9384609322836874,
+    "droopYMm": 1.0128951495850247,
+    "stepMaxDispMm": 117.32383729939436,
+    "stepPeakFrame": 64,
+    "overshootVsRigidMm": 10.876973289437998,
+    "settleFrame": 67,
+    "lagSettleFrame": 67,
+    "finalResidualVsRigidMm": 2.8964315770668536
+   }
+  ],
+  "series": [
+   {
+    "frame": 0,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 1,
+    "x": -0.09487856602146887,
+    "y": 0.7913361833268812,
+    "z": -0.07550718061730101
+   },
+   {
+    "frame": 2,
+    "x": -0.09390408880263813,
+    "y": 0.7909788768605246,
+    "z": -0.07509642397983046
+   },
+   {
+    "frame": 3,
+    "x": -0.09299393479739133,
+    "y": 0.7906876127125306,
+    "z": -0.07483961441223
+   },
+   {
+    "frame": 4,
+    "x": -0.09229698145694891,
+    "y": 0.7904904670606719,
+    "z": -0.07471968680506871
+   },
+   {
+    "frame": 5,
+    "x": -0.09184410778366942,
+    "y": 0.7903761159457152,
+    "z": -0.07468321783006965
+   },
+   {
+    "frame": 6,
+    "x": -0.09159670409735696,
+    "y": 0.7903203377626664,
+    "z": -0.07468482488398082
+   },
+   {
+    "frame": 7,
+    "x": -0.0914907835213769,
+    "y": 0.7902998092576478,
+    "z": -0.07469744869548042
+   },
+   {
+    "frame": 8,
+    "x": -0.0914658494421561,
+    "y": 0.7902972111520109,
+    "z": -0.07470901381199274
+   },
+   {
+    "frame": 9,
+    "x": -0.09147766944316323,
+    "y": 0.7903016884520274,
+    "z": -0.07471620530745829
+   },
+   {
+    "frame": 10,
+    "x": -0.09149980201085958,
+    "y": 0.7903074763018711,
+    "z": -0.07471953442219324
+   },
+   {
+    "frame": 11,
+    "x": -0.09151964435130722,
+    "y": 0.7903121543549594,
+    "z": -0.07472050436526403
+   },
+   {
+    "frame": 12,
+    "x": -0.09153320639479186,
+    "y": 0.7903151585346028,
+    "z": -0.07472039961479249
+   },
+   {
+    "frame": 13,
+    "x": -0.09154077803258887,
+    "y": 0.7903167475563184,
+    "z": -0.0747199914703666
+   },
+   {
+    "frame": 14,
+    "x": -0.09154412963022894,
+    "y": 0.7903174039040524,
+    "z": -0.07471962575783421
+   },
+   {
+    "frame": 15,
+    "x": -0.09154507004173583,
+    "y": 0.7903175558131529,
+    "z": -0.07471939696331248
+   },
+   {
+    "frame": 16,
+    "x": -0.09154491287195278,
+    "y": 0.7903174929115214,
+    "z": -0.07471928863035895
+   },
+   {
+    "frame": 17,
+    "x": -0.09154442535548747,
+    "y": 0.7903173751960696,
+    "z": -0.07471925500658325
+   },
+   {
+    "frame": 18,
+    "x": -0.0915439656620999,
+    "y": 0.7903172727064139,
+    "z": -0.07471925653180715
+   },
+   {
+    "frame": 19,
+    "x": -0.09154364800366517,
+    "y": 0.7903172047766064,
+    "z": -0.07471926888109794
+   },
+   {
+    "frame": 20,
+    "x": -0.09154347007837003,
+    "y": 0.7903171679799306,
+    "z": -0.07471928068619922
+   },
+   {
+    "frame": 21,
+    "x": -0.09154339059171876,
+    "y": 0.7903171521860576,
+    "z": -0.07471928847815301
+   },
+   {
+    "frame": 22,
+    "x": -0.09154336705220116,
+    "y": 0.7903171479359157,
+    "z": -0.07471929245414086
+   },
+   {
+    "frame": 23,
+    "x": -0.09154336894816469,
+    "y": 0.7903171487350755,
+    "z": -0.07471929391843607
+   },
+   {
+    "frame": 24,
+    "x": -0.09154337869532611,
+    "y": 0.7903171509637591,
+    "z": -0.07471929410331551
+   },
+   {
+    "frame": 25,
+    "x": -0.09154338816902383,
+    "y": 0.7903171530106605,
+    "z": -0.07471929381715266
+   },
+   {
+    "frame": 26,
+    "x": -0.09154339476909441,
+    "y": 0.790317154399043,
+    "z": -0.07471929347076103
+   },
+   {
+    "frame": 27,
+    "x": -0.09154339848626417,
+    "y": 0.790317155165491,
+    "z": -0.07471929321516378
+   },
+   {
+    "frame": 28,
+    "x": -0.09154340016716421,
+    "y": 0.7903171555044363,
+    "z": -0.07471929306973991
+   },
+   {
+    "frame": 29,
+    "x": -0.09154340068938986,
+    "y": 0.790317155604885,
+    "z": -0.0747192930055995
+   },
+   {
+    "frame": 30,
+    "x": -0.09154340068124578,
+    "y": 0.790317155598475,
+    "z": -0.07471929298768808
+   },
+   {
+    "frame": 31,
+    "x": -0.09154340050377481,
+    "y": 0.7903171555593916,
+    "z": -0.0747192929901687
+   },
+   {
+    "frame": 32,
+    "x": -0.09154340032412647,
+    "y": 0.7903171555212839,
+    "z": -0.0747192929983615
+   },
+   {
+    "frame": 33,
+    "x": -0.09154340019698676,
+    "y": 0.7903171554947335,
+    "z": -0.07471929300579505
+   },
+   {
+    "frame": 34,
+    "x": -0.09154340012442187,
+    "y": 0.790317155479738,
+    "z": -0.07471929301065544
+   },
+   {
+    "frame": 35,
+    "x": -0.09154340009089967,
+    "y": 0.7903171554728818,
+    "z": -0.0747192930131777
+   },
+   {
+    "frame": 36,
+    "x": -0.09154340007983675,
+    "y": 0.7903171554706604,
+    "z": -0.07471929301417186
+   },
+   {
+    "frame": 37,
+    "x": -0.0915434000792435,
+    "y": 0.7903171554705793,
+    "z": -0.07471929301437293
+   },
+   {
+    "frame": 38,
+    "x": -0.09154340008217114,
+    "y": 0.7903171554712061,
+    "z": -0.0747192930142617
+   },
+   {
+    "frame": 39,
+    "x": -0.09154340008535268,
+    "y": 0.7903171554718733,
+    "z": -0.07471929301408681
+   },
+   {
+    "frame": 40,
+    "x": -0.09154340008767041,
+    "y": 0.7903171554723561,
+    "z": -0.07471929301394689
+   },
+   {
+    "frame": 41,
+    "x": -0.09154340008902517,
+    "y": 0.7903171554726374,
+    "z": -0.07471929301386118
+   },
+   {
+    "frame": 42,
+    "x": -0.09154340008967174,
+    "y": 0.7903171554727714,
+    "z": -0.07471929301381927
+   },
+   {
+    "frame": 43,
+    "x": -0.09154340008990153,
+    "y": 0.7903171554728189,
+    "z": -0.07471929301380394
+   },
+   {
+    "frame": 44,
+    "x": -0.09154340008993107,
+    "y": 0.790317155472825,
+    "z": -0.07471929301380179
+   },
+   {
+    "frame": 45,
+    "x": -0.09154340008988847,
+    "y": 0.790317155472816,
+    "z": -0.0747192930138043
+   },
+   {
+    "frame": 46,
+    "x": -0.09154340008983564,
+    "y": 0.790317155472805,
+    "z": -0.07471929301380749
+   },
+   {
+    "frame": 47,
+    "x": -0.09154340008979517,
+    "y": 0.7903171554727966,
+    "z": -0.07471929301380993
+   },
+   {
+    "frame": 48,
+    "x": -0.09154340008977079,
+    "y": 0.7903171554727915,
+    "z": -0.07471929301381136
+   },
+   {
+    "frame": 49,
+    "x": -0.09154340008975852,
+    "y": 0.7903171554727889,
+    "z": -0.07471929301381197
+   },
+   {
+    "frame": 50,
+    "x": -0.0915434000897538,
+    "y": 0.7903171554727879,
+    "z": -0.07471929301381235
+   },
+   {
+    "frame": 51,
+    "x": -0.09154340008975283,
+    "y": 0.7903171554727877,
+    "z": -0.07471929301381229
+   },
+   {
+    "frame": 52,
+    "x": -0.0915434000897533,
+    "y": 0.7903171554727878,
+    "z": -0.07471929301381224
+   },
+   {
+    "frame": 53,
+    "x": -0.09154340008975413,
+    "y": 0.7903171554727879,
+    "z": -0.0747192930138122
+   },
+   {
+    "frame": 54,
+    "x": -0.09154340008975483,
+    "y": 0.7903171554727881,
+    "z": -0.07471929301381217
+   },
+   {
+    "frame": 55,
+    "x": -0.09154340008975523,
+    "y": 0.7903171554727882,
+    "z": -0.07471929301381211
+   },
+   {
+    "frame": 56,
+    "x": -0.09154340008975545,
+    "y": 0.7903171554727882,
+    "z": -0.07471929301381211
+   },
+   {
+    "frame": 57,
+    "x": -0.09154340008975556,
+    "y": 0.7903171554727882,
+    "z": -0.07471929301381208
+   },
+   {
+    "frame": 58,
+    "x": -0.09154340008975556,
+    "y": 0.7903171554727882,
+    "z": -0.07471929301381208
+   },
+   {
+    "frame": 59,
+    "x": -0.09154340008975556,
+    "y": 0.7903171554727882,
+    "z": -0.07471929301381208
+   },
+   {
+    "frame": 60,
+    "x": -0.09154340008975556,
+    "y": 0.7903171554727882,
+    "z": -0.07471929301381208
+   },
+   {
+    "frame": 61,
+    "x": -0.11050781321366576,
+    "y": 0.808267612558613,
+    "z": -0.07235430714302432
+   },
+   {
+    "frame": 62,
+    "x": -0.1131193533357116,
+    "y": 0.8006377048521576,
+    "z": -0.07378044557833607
+   },
+   {
+    "frame": 63,
+    "x": -0.14312050941749077,
+    "y": 0.786093525869604,
+    "z": -0.07299475364926003
+   },
+   {
+    "frame": 64,
+    "x": -0.16404815412939178,
+    "y": 0.7691501553141193,
+    "z": -0.07452354666344402
+   },
+   {
+    "frame": 65,
+    "x": -0.18443613075145082,
+    "y": 0.74994430991159,
+    "z": -0.07641793459209341
+   },
+   {
+    "frame": 66,
+    "x": -0.20376100054184199,
+    "y": 0.7395511517791299,
+    "z": -0.0763839066931851
+   },
+   {
+    "frame": 67,
+    "x": -0.2148315842839975,
+    "y": 0.7370679052373429,
+    "z": -0.07543696425188211
+   },
+   {
+    "frame": 68,
+    "x": -0.21835519012202986,
+    "y": 0.7369164851339098,
+    "z": -0.0747758916228474
+   },
+   {
+    "frame": 69,
+    "x": -0.21792441884744682,
+    "y": 0.7369805387284076,
+    "z": -0.0745313139411905
+   },
+   {
+    "frame": 70,
+    "x": -0.2161286178112556,
+    "y": 0.737014066874117,
+    "z": -0.07450871618966255
+   },
+   {
+    "frame": 71,
+    "x": -0.21434052285726918,
+    "y": 0.7370618278439582,
+    "z": -0.07455694559780457
+   },
+   {
+    "frame": 72,
+    "x": -0.213075190253482,
+    "y": 0.7371180929801434,
+    "z": -0.07460987022327495
+   },
+   {
+    "frame": 73,
+    "x": -0.2123680052017694,
+    "y": 0.73715998663143,
+    "z": -0.07464879807304735
+   },
+   {
+    "frame": 74,
+    "x": -0.21206650267624627,
+    "y": 0.7371808462535142,
+    "z": -0.07467263894125559
+   },
+   {
+    "frame": 75,
+    "x": -0.21199630678340944,
+    "y": 0.7371865194882654,
+    "z": -0.07468511183194225
+   },
+   {
+    "frame": 76,
+    "x": -0.21202746671077483,
+    "y": 0.737184917295745,
+    "z": -0.07469042544203024
+   },
+   {
+    "frame": 77,
+    "x": -0.21208453570042288,
+    "y": 0.7371813182422178,
+    "z": -0.07469191179699214
+   },
+   {
+    "frame": 78,
+    "x": -0.21213367023502525,
+    "y": 0.7371781401910524,
+    "z": -0.07469173750258665
+   },
+   {
+    "frame": 79,
+    "x": -0.212165577857443,
+    "y": 0.7371760503056621,
+    "z": -0.07469108163793182
+   },
+   {
+    "frame": 80,
+    "x": -0.21218220138108929,
+    "y": 0.7371749400706322,
+    "z": -0.07469046278108518
+   },
+   {
+    "frame": 81,
+    "x": -0.21218874658346099,
+    "y": 0.7371744823716948,
+    "z": -0.07469003585291546
+   },
+   {
+    "frame": 82,
+    "x": -0.21218997130276812,
+    "y": 0.7371743757984166,
+    "z": -0.07468979431312707
+   },
+   {
+    "frame": 83,
+    "x": -0.2121890582387317,
+    "y": 0.7371744165816324,
+    "z": -0.07468968211842952
+   },
+   {
+    "frame": 84,
+    "x": -0.2121877078892309,
+    "y": 0.7371744936486719,
+    "z": -0.07468964379980171
+   },
+   {
+    "frame": 85,
+    "x": -0.21218661584789025,
+    "y": 0.7371745596253028,
+    "z": -0.07468964020127797
+   },
+   {
+    "frame": 86,
+    "x": -0.21218593490996582,
+    "y": 0.7371746022861658,
+    "z": -0.07468964874091905
+   },
+   {
+    "frame": 87,
+    "x": -0.21218559230833364,
+    "y": 0.7371746246113353,
+    "z": -0.0746896586815641
+   },
+   {
+    "frame": 88,
+    "x": -0.21218546276468647,
+    "y": 0.7371746336618487,
+    "z": -0.07468966618525963
+   },
+   {
+    "frame": 89,
+    "x": -0.21218544140804652,
+    "y": 0.7371746357089305,
+    "z": -0.07468967073242193
+   },
+   {
+    "frame": 90,
+    "x": -0.2121854615850081,
+    "y": 0.7371746348830348,
+    "z": -0.07468967301491529
+   },
+   {
+    "frame": 91,
+    "x": -0.21218548916347918,
+    "y": 0.7371746333796851,
+    "z": -0.07468967391111024
+   },
+   {
+    "frame": 92,
+    "x": -0.21218551086041323,
+    "y": 0.7371746321092663,
+    "z": -0.07468967410410894
+   },
+   {
+    "frame": 93,
+    "x": -0.2121855241517255,
+    "y": 0.7371746312943253,
+    "z": -0.07468967401635278
+   },
+   {
+    "frame": 94,
+    "x": -0.21218553075160101,
+    "y": 0.7371746308694058,
+    "z": -0.07468967386435693
+   },
+   {
+    "frame": 95,
+    "x": -0.21218553322395123,
+    "y": 0.7371746306964092,
+    "z": -0.07468967373596848
+   },
+   {
+    "frame": 96,
+    "x": -0.2121855336330194,
+    "y": 0.7371746306555625,
+    "z": -0.07468967365240807
+   },
+   {
+    "frame": 97,
+    "x": -0.2121855332603444,
+    "y": 0.7371746306689975,
+    "z": -0.07468967360744007
+   },
+   {
+    "frame": 98,
+    "x": -0.21218553275048113,
+    "y": 0.7371746306956392,
+    "z": -0.07468967358786442
+   },
+   {
+    "frame": 99,
+    "x": -0.212185532350155,
+    "y": 0.7371746307184781,
+    "z": -0.07468967358208842
+   },
+   {
+    "frame": 100,
+    "x": -0.2121855321048827,
+    "y": 0.7371746307332653,
+    "z": -0.07468967358239928
+   },
+   {
+    "frame": 101,
+    "x": -0.2121855319824495,
+    "y": 0.7371746307410745,
+    "z": -0.07468967358456471
+   },
+   {
+    "frame": 102,
+    "x": -0.21218553193567521,
+    "y": 0.7371746307443402,
+    "z": -0.07468967358669336
+   },
+   {
+    "frame": 103,
+    "x": -0.21218553192686224,
+    "y": 0.737174630745195,
+    "z": -0.07468967358819188
+   },
+   {
+    "frame": 104,
+    "x": -0.2121855319326784,
+    "y": 0.7371746307450344,
+    "z": -0.07468967358905369
+   },
+   {
+    "frame": 105,
+    "x": -0.21218553194136125,
+    "y": 0.7371746307446023,
+    "z": -0.07468967358946166
+   },
+   {
+    "frame": 106,
+    "x": -0.2121855319483425,
+    "y": 0.7371746307442143,
+    "z": -0.07468967358960593
+   },
+   {
+    "frame": 107,
+    "x": -0.21218553195269563,
+    "y": 0.7371746307439561,
+    "z": -0.07468967358962433
+   },
+   {
+    "frame": 108,
+    "x": -0.2121855319549185,
+    "y": 0.7371746307438156,
+    "z": -0.07468967358959701
+   },
+   {
+    "frame": 109,
+    "x": -0.21218553195580703,
+    "y": 0.7371746307437541,
+    "z": -0.07468967358956304
+   },
+   {
+    "frame": 110,
+    "x": -0.2121855319560112,
+    "y": 0.7371746307437356,
+    "z": -0.07468967358953683
+   },
+   {
+    "frame": 111,
+    "x": -0.21218553195593984,
+    "y": 0.7371746307437361,
+    "z": -0.07468967358952072
+   },
+   {
+    "frame": 112,
+    "x": -0.21218553195580345,
+    "y": 0.7371746307437425,
+    "z": -0.07468967358951259
+   },
+   {
+    "frame": 113,
+    "x": -0.21218553195568748,
+    "y": 0.7371746307437489,
+    "z": -0.07468967358950923
+   },
+   {
+    "frame": 114,
+    "x": -0.21218553195561252,
+    "y": 0.7371746307437531,
+    "z": -0.0746896735895085
+   },
+   {
+    "frame": 115,
+    "x": -0.21218553195557263,
+    "y": 0.7371746307437556,
+    "z": -0.07468967358950875
+   },
+   {
+    "frame": 116,
+    "x": -0.2121855319555556,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358950923
+   },
+   {
+    "frame": 117,
+    "x": -0.2121855319555508,
+    "y": 0.7371746307437571,
+    "z": -0.07468967358950963
+   },
+   {
+    "frame": 118,
+    "x": -0.2121855319555512,
+    "y": 0.7371746307437571,
+    "z": -0.07468967358950995
+   },
+   {
+    "frame": 119,
+    "x": -0.2121855319555532,
+    "y": 0.7371746307437571,
+    "z": -0.07468967358951015
+   },
+   {
+    "frame": 120,
+    "x": -0.212185531955555,
+    "y": 0.737174630743757,
+    "z": -0.07468967358951027
+   },
+   {
+    "frame": 121,
+    "x": -0.21218553195555628,
+    "y": 0.7371746307437569,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 122,
+    "x": -0.21218553195555703,
+    "y": 0.7371746307437569,
+    "z": -0.07468967358951029
+   },
+   {
+    "frame": 123,
+    "x": -0.21218553195555734,
+    "y": 0.7371746307437569,
+    "z": -0.07468967358951031
+   },
+   {
+    "frame": 124,
+    "x": -0.21218553195555745,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951027
+   },
+   {
+    "frame": 125,
+    "x": -0.21218553195555745,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951029
+   },
+   {
+    "frame": 126,
+    "x": -0.21218553195555742,
+    "y": 0.7371746307437569,
+    "z": -0.0746896735895103
+   },
+   {
+    "frame": 127,
+    "x": -0.21218553195555742,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951029
+   },
+   {
+    "frame": 128,
+    "x": -0.21218553195555742,
+    "y": 0.7371746307437569,
+    "z": -0.0746896735895103
+   },
+   {
+    "frame": 129,
+    "x": -0.2121855319555574,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 130,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 131,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 132,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 133,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 134,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 135,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 136,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 137,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 138,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 139,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 140,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 141,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 142,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 143,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 144,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 145,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 146,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 147,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 148,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 149,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 150,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 151,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 152,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 153,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 154,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 155,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 156,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 157,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 158,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 159,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 160,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 161,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 162,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 163,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 164,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 165,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 166,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 167,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 168,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 169,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 170,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 171,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 172,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 173,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 174,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 175,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 176,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 177,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 178,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 179,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   },
+   {
+    "frame": 180,
+    "x": -0.21218553195555737,
+    "y": 0.7371746307437568,
+    "z": -0.07468967358951026
+   }
+  ],
+  "rigidSeries": [
+   {
+    "frame": 0,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 1,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 2,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 3,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 4,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 5,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 6,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 7,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 8,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 9,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 10,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 11,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 12,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 13,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 14,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 15,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 16,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 17,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 18,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 19,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 20,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 21,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 22,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 23,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 24,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 25,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 26,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 27,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 28,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 29,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 30,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 31,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 32,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 33,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 34,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 35,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 36,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 37,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 38,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 39,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 40,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 41,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 42,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 43,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 44,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 45,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 46,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 47,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 48,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 49,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 50,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 51,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 52,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 53,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 54,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 55,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 56,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 57,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 58,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 59,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 60,
+    "x": -0.09561360675212581,
+    "y": 0.7916478828896982,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 61,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 62,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 63,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 64,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 65,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 66,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 67,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 68,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 69,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 70,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 71,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 72,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 73,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 74,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 75,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 76,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 77,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 78,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 79,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 80,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 81,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 82,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 83,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 84,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 85,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 86,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 87,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 88,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 89,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 90,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 91,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 92,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 93,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 94,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 95,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 96,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 97,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 98,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 99,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 100,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 101,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 102,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 103,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 104,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 105,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 106,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 107,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 108,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 109,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 110,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 111,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 112,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 113,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 114,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 115,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 116,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 117,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 118,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 119,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 120,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 121,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 122,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 123,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 124,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 125,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 126,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 127,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 128,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 129,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 130,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 131,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 132,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 133,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 134,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 135,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 136,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 137,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 138,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 139,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 140,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 141,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 142,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 143,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 144,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 145,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 146,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 147,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 148,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 149,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 150,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 151,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 152,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 153,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 154,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 155,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 156,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 157,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 158,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 159,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 160,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 161,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 162,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 163,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 164,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 165,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 166,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 167,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 168,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 169,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 170,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 171,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 172,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 173,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 174,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 175,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 176,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 177,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 178,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 179,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   },
+   {
+    "frame": 180,
+    "x": -0.21019154213112784,
+    "y": 0.7377261843020118,
+    "z": -0.07594501192144221
+   }
+  ]
+ },
+ "nodeParse": {
+  "glb": "莲-常服-绑定基线v17.vrm.glb",
+  "humanoid": {
+   "requiredTotal": 15,
+   "hitCount": 15,
+   "bones": [
+    {
+     "bone": "hips",
+     "hit": true
+    },
+    {
+     "bone": "spine",
+     "hit": true
+    },
+    {
+     "bone": "head",
+     "hit": true
+    },
+    {
+     "bone": "leftUpperLeg",
+     "hit": true
+    },
+    {
+     "bone": "leftLowerLeg",
+     "hit": true
+    },
+    {
+     "bone": "leftFoot",
+     "hit": true
+    },
+    {
+     "bone": "rightUpperLeg",
+     "hit": true
+    },
+    {
+     "bone": "rightLowerLeg",
+     "hit": true
+    },
+    {
+     "bone": "rightFoot",
+     "hit": true
+    },
+    {
+     "bone": "leftUpperArm",
+     "hit": true
+    },
+    {
+     "bone": "leftLowerArm",
+     "hit": true
+    },
+    {
+     "bone": "leftHand",
+     "hit": true
+    },
+    {
+     "bone": "rightUpperArm",
+     "hit": true
+    },
+    {
+     "bone": "rightLowerArm",
+     "hit": true
+    },
+    {
+     "bone": "rightHand",
+     "hit": true
+    }
+   ]
+  },
+  "spring": {
+   "chainCount": 29,
+   "engineJointCount": 35,
+   "chains": [
+    {
+     "name": "hair_h0_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 10,
+       "name": "h0_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 9,
+       "name": "h0_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 8,
+       "name": "h0_3",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h1_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 13,
+       "name": "h1_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 12,
+       "name": "h1_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 11,
+       "name": "h1_3",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h3_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 15,
+       "name": "h3_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 14,
+       "name": "h3_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h4_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 17,
+       "name": "h4_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 16,
+       "name": "h4_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h5_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 19,
+       "name": "h5_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 18,
+       "name": "h5_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h6_1",
+     "jointCount": 1,
+     "joints": [
+      {
+       "node": 20,
+       "name": "h6_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h7_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 22,
+       "name": "h7_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 21,
+       "name": "h7_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h8_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 24,
+       "name": "h8_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 23,
+       "name": "h8_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h9_2",
+     "jointCount": 1,
+     "joints": [
+      {
+       "node": 25,
+       "name": "h9_2",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h10_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 28,
+       "name": "h10_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 27,
+       "name": "h10_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 26,
+       "name": "h10_3",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h11_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 30,
+       "name": "h11_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 29,
+       "name": "h11_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h12_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 32,
+       "name": "h12_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 31,
+       "name": "h12_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h13_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 35,
+       "name": "h13_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 34,
+       "name": "h13_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 33,
+       "name": "h13_3",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h14_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 37,
+       "name": "h14_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 36,
+       "name": "h14_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h15_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 39,
+       "name": "h15_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 38,
+       "name": "h15_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h16_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 41,
+       "name": "h16_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 40,
+       "name": "h16_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h17_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 43,
+       "name": "h17_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 42,
+       "name": "h17_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h18_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 45,
+       "name": "h18_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 44,
+       "name": "h18_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h19_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 47,
+       "name": "h19_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 46,
+       "name": "h19_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h20_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 50,
+       "name": "h20_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 49,
+       "name": "h20_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 48,
+       "name": "h20_3",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h21_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 53,
+       "name": "h21_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 52,
+       "name": "h21_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 51,
+       "name": "h21_3",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h22_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 55,
+       "name": "h22_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 54,
+       "name": "h22_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h23_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 57,
+       "name": "h23_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 56,
+       "name": "h23_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h26_2",
+     "jointCount": 1,
+     "joints": [
+      {
+       "node": 58,
+       "name": "h26_2",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h28_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 60,
+       "name": "h28_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 59,
+       "name": "h28_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h29_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 63,
+       "name": "h29_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 62,
+       "name": "h29_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 61,
+       "name": "h29_3",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h32_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 66,
+       "name": "h32_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 65,
+       "name": "h32_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 64,
+       "name": "h32_3",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h33_1",
+     "jointCount": 3,
+     "joints": [
+      {
+       "node": 69,
+       "name": "h33_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 68,
+       "name": "h33_2",
+       "stiffness": 1.4,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 67,
+       "name": "h33_3",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    },
+    {
+     "name": "hair_h35_1",
+     "jointCount": 2,
+     "joints": [
+      {
+       "node": 71,
+       "name": "h35_1",
+       "stiffness": 1.8,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      },
+      {
+       "node": 70,
+       "name": "h35_2",
+       "stiffness": 1,
+       "dragForce": 0.55,
+       "gravityPower": 0.18,
+       "gravityDir": [
+        0,
+        -1,
+        0
+       ],
+       "hitRadius": 0.01
+      }
+     ],
+     "colliderGroups": []
+    }
+   ],
+   "engineJoints": [
+    {
+     "bone": "h0_1",
+     "child": "h0_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h0_2",
+     "child": "h0_3",
+     "settings": {
+      "stiffness": 1.4,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h1_1",
+     "child": "h1_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h1_2",
+     "child": "h1_3",
+     "settings": {
+      "stiffness": 1.4,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h3_1",
+     "child": "h3_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h4_1",
+     "child": "h4_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h5_1",
+     "child": "h5_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h7_1",
+     "child": "h7_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h8_1",
+     "child": "h8_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h10_1",
+     "child": "h10_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h10_2",
+     "child": "h10_3",
+     "settings": {
+      "stiffness": 1.4,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h11_1",
+     "child": "h11_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h12_1",
+     "child": "h12_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h13_1",
+     "child": "h13_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h13_2",
+     "child": "h13_3",
+     "settings": {
+      "stiffness": 1.4,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h14_1",
+     "child": "h14_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h15_1",
+     "child": "h15_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h16_1",
+     "child": "h16_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h17_1",
+     "child": "h17_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h18_1",
+     "child": "h18_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h19_1",
+     "child": "h19_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h20_1",
+     "child": "h20_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h20_2",
+     "child": "h20_3",
+     "settings": {
+      "stiffness": 1.4,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h21_1",
+     "child": "h21_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h21_2",
+     "child": "h21_3",
+     "settings": {
+      "stiffness": 1.4,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h22_1",
+     "child": "h22_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h23_1",
+     "child": "h23_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h28_1",
+     "child": "h28_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h29_1",
+     "child": "h29_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h29_2",
+     "child": "h29_3",
+     "settings": {
+      "stiffness": 1.4,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h32_1",
+     "child": "h32_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h32_2",
+     "child": "h32_3",
+     "settings": {
+      "stiffness": 1.4,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h33_1",
+     "child": "h33_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h33_2",
+     "child": "h33_3",
+     "settings": {
+      "stiffness": 1.4,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    },
+    {
+     "bone": "h35_1",
+     "child": "h35_2",
+     "settings": {
+      "stiffness": 1.8,
+      "dragForce": 0.55,
+      "gravityPower": 0.18,
+      "gravityDir": [
+       0,
+       -1,
+       0
+      ],
+      "hitRadius": 0.01
+     }
+    }
+   ],
+   "colliderCount": 0,
+   "colliderGroups": []
+  },
+  "meta": {
+   "name": "莲-常服",
+   "authors": [
+    "rigcheck"
+   ],
+   "licenseUrl": "https://vrm.dev/licenses/1.0/"
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+  "tag": "莲-常服-绑定基线v19",
+  "generated_at": "2026-12-11 14:59",
+  "source_blend": "/home/user/Doubao/chats/38459753770237186/v5/lian_v19_skirt.blend",
+  "glb": "莲-常服-绑定基线v19.glb",
+  "size_bytes": 4832840,
+  "blender": "5.2.5 LTS",
+  "mesh": {
+    "vertices": 54464,
+    "bones": 108,
+    "max_influences": 4,
+    "weight_sum": [
+      1.0,
+      1.0
+    ],
+    "height_m": 0.9995,
+    "z_range": [
+      -0.0,
+      0.9995
+    ],
+    "skirt_bones": 25
+  },
+  "groups_removed": {
+    "orphan": 19,
+    "empty": 1
+  },
+  "pose": "T-pose",
+  "animations": 0,
+  "materials": 103,
+  "triangles": 48273,
+  "notes": [
+    "权重 ≤4 影响；无动画通道",
+    "裙骨 8 链×3 节（SKIRT-ROOT + 24），follow=0（不跟大腿，实测 follow>0 会加重侧向互穿）",
+    "发链 29 / 裙链 8 = 37 条 spring 链，thigh 胶囊碰撞体 2 个",
+    "已知边界：55° 外展腿仍与裙面互穿 383 面对（碰撞体半径 55mm 够不到裙环）"
+  ],
+  "glb_sha256_16": "11d3e86bf14dc75a",
+  "glb_structure": {
+    "mesh": 1,
+    "skin": 1,
+    "joints": 108,
+    "materials": 103,
+    "images": 103,
+    "primitives": 103,
+    "animations": 0
+  },
+  "vrm": {
+    "file": "莲-常服-绑定基线v19.vrm.glb",
+    "size_bytes": 4842596,
+    "sha256": "f483ab26d71414b7",
+    "specVersion": "1.0",
+    "humanoid_bones": 19,
+    "spring": {
+      "extension": "VRMC_springBone",
+      "chains": 37,
+      "joints": 88,
+      "colliders": 2,
+      "groups": 2,
+      "hair_chains": 29,
+      "skirt_chains": 8,
+      "skirt_readings": {
+        "droop_mm_median": 17.23,
+        "step_max_mm_max": 53.4,
+        "settle_frame_median": 76
+      }
+    }
+  }
+}
