@@ -2,23 +2,23 @@
   "asset": "ch_lian",
   "kind": "character",
   "source": "Tripo3D p2.0 直绑（出厂 55 骨）+ 本仓改造线 v20（分件权重/躯干连续场/25 裙骨/toe 骨）",
-  "generated": "2026-12-11T19:01:31+08:00",
+  "generated": "2026-12-12T08:21:17+08:00",
   "files": {
-    "blend": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v22.blend",
-    "glb": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v22.glb",
-    "vrm": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v22.vrm.glb",
-    "spring_vrm": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v22.spring.vrm.glb",
-    "manifest": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v22.manifest.json",
-    "spring_readback": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v22.spring.json",
-    "blend_mb": 2.56,
-    "glb_mb": 8.0,
-    "vrm_mb": 8.0,
-    "blend_sha": "729a626a484b8316da66edf8d9a60a33f63efdaec3589a25936ab2dbbf6fbcfd",
-    "glb_sha": "27c7238b75b73400f317beee06191ac749c5a07b02b12ca394b57b19cf6d3cb8",
-    "vrm_sha": "e509233451ad5a879b22a00c694fb8dcc16d4cd7e6858ef4a2a909d1107c8a84",
-    "spring_sha": "fcf2bcbbb67f5ca5721c95b4a437ab97434f4f60f3176dc10456d8323bfda37a",
+    "blend": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.blend",
+    "glb": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.glb",
+    "vrm": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.vrm.glb",
+    "spring_vrm": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.spring.vrm.glb",
+    "manifest": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.manifest.json",
+    "spring_readback": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.spring.json",
+    "blend_mb": 3.75,
+    "glb_mb": 10.01,
+    "vrm_mb": 10.01,
+    "blend_sha": "c4aabfdac5d6d3d87f4b78e9d48d31bbe2a880ebcb71c571df2a47d0ae82df0c",
+    "glb_sha": "b6ba8da559f497dc0f8a914e344c7d43f77d184984cc06535a63597831e0a059",
+    "vrm_sha": "7f25f6ac30c99379fc2957bfdcdf0a3cadd6291eb0bf5ffed532c9619dbe4311",
+    "spring_sha": "16f80ca22bbe075fe2e0889f29fa46c3f5dc112b00c1648cb4a980f2abe97f84",
     "sha_src": "file",
-    "sha_stamped": "2026-12-11T23:09:11+08:00",
+    "sha_stamped": "2026-12-12T08:21:17+08:00",
     "primary_outfit": "常服",
     "stage": "S4",
     "glb_tex": "单材质 + 4×2048² PBR（2K 原件 UV 迁移，ADR §二十.227）；GLB 里 metal/rough 由 glTF 合 ORM",
@@ -1531,9 +1531,33 @@
         "EMPTY_CHAIN"
       ],
       "warn_note": "DEF-neck 零权重（既有 WARN，v22 同）"
+    },
+    "cascade_v24": {
+      "version": "v24",
+      "why": "影响数裁剪到 4（非裙骨优先）后的源头合规版；glb 与 v23 级联读数逐字相同",
+      "blend": {
+        "wave_fwd": 3.02,
+        "wave_back": 3.01,
+        "wave_alt": 7.53,
+        "root60": 11.43
+      },
+      "glb": {
+        "wave_fwd": 11.76,
+        "wave_back": 12.13,
+        "wave_alt": 14.77,
+        "root60": 12.71
+      },
+      "v23_glb": {
+        "wave_fwd": 11.76,
+        "wave_back": 12.13,
+        "wave_alt": 14.77,
+        "root60": 12.71
+      },
+      "note": "gate 9.0；glb 侧超线是导出截断到 4 的既有性质，v24 未引入也未修复"
     }
   },
   "known_limits": [
+    "v24 级联摆角：blend 3.02mm 而 glb 11.76mm（wave_fwd），gate 9.0。glb 侧超线是「导出按顶点截断到 4 影响」的既有性质——v23.glb 同读数、逐字相同，v24 未引入也未修复。真修复只能动结构（裙骨 3 层→2 层 / 8 列→6 列），任何 top-4 变体都在同一预算墙前撞死（ADR §二十.243）",
     "直绑线：Tripo 出厂 55 骨 → 本仓 110 骨 / 129 组；T-pose 基座，无 Rigify metarig；v23 顶点 77,462（GLB 78,549，+1.4% 是 glTF 按 JOINTS/WEIGHTS 拆点）/ 三角 82,413",
     "v23 为消裙骨红付了网格税：顶点 58,913→77,462（+31.5%）、三角 →82,413（+48.6%）、GLB 9.55MB。换来 660 姿态 0 FAIL、裙骨 over_total 归零（peak 8.79mm）。若下游对顶点敏感，可用 `skirt_densify --thr-p2 0.40 --min-edge-p2 10 --cuts-p2 2` 收到 70,051 顶点（+18.9%），此时仅 SKIRT-ROOT X±45° 的 72 条 3.4mm 短边停在 10.54mm（1.17×gate）",
     "权重过渡带（把裙骨权重乘 t 摊给 hips）在本资产上不可用：4cm 带实测 85.22→85.41mm、超 gate 边 150→566、p90 0.00%→24.62%。带内无顶点是根因，与躯干同（ADR-009 §二十.235）",
