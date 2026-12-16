@@ -986,7 +986,9 @@
         }
       }
     },
-    "clips_v21_note": "七条：walk/run 仍 GATE（p99 1.22 / 1.30，v20 同值），skirt_swing 为本轮新增，闭合 -20.1%、接缝 4.39mm",
+    "clips_v21_note": {
+      "note": "七条：walk/run 仍 GATE（p99 1.22 / 1.30，v20 同值），skirt_swing 为本轮新增，闭合 -20.1%、接缝 4.39mm"
+    },
     "torso_densify": {
       "src": "_rigcheck/torso_densify.py",
       "measured": "2026-12-11",
@@ -1460,8 +1462,12 @@
         }
       }
     },
-    "clips_v22_note": "七条与 v21 逐字一致（网格细分不动动作）；run p99 1.29 vs 1.30 属边集变化",
-    "torso_note": "v22 躯干归因结论：真因是权重阶跃边落在长边上（腰环 z=570 仅 82 顶点），权重侧四种修法全败（ADR-009 §二十.233）；躯干/四肢桶 FAIL 4 → 0，剩余 57 全在裙骨",
+    "clips_v22_note": {
+      "note": "七条与 v21 逐字一致（网格细分不动动作）；run p99 1.29 vs 1.30 属边集变化"
+    },
+    "torso_note": {
+      "note": "v22 躯干归因结论：真因是权重阶跃边落在长边上（腰环 z=570 仅 82 顶点），权重侧四种修法全败（ADR-009 §二十.233）；躯干/四肢桶 FAIL 4 → 0，剩余 57 全在裙骨"
+    },
     "skirt_densify": {
       "version": "v23",
       "script": "_rigcheck/skirt_densify.py",
@@ -1498,7 +1504,9 @@
       ],
       "note": "裙骨换手处无顶点的两处缺口：z=533.7 裙腰 hips→SKIRT 换手；裙腰 -0 层与 -2 层 64mm 直连跳过 -1 层"
     },
-    "skirt_densify_note": "4cm 权重过渡带（v23 初版）实测反向：SKIRT-ROOT X+45° 85.22→85.41mm、超 gate 边 150→566、p90 从 0.00% 变 24.62%（整片裙开始扛应变）。原因是带内同样没有顶点，摊薄只把撕裂从 z534–558 推到 z497–534。已否决。",
+    "skirt_densify_note": {
+      "note": "4cm 权重过渡带（v23 初版）实测反向：SKIRT-ROOT X+45° 85.22→85.41mm、超 gate 边 150→566、p90 从 0.00% 变 24.62%（整片裙开始扛应变）。原因是带内同样没有顶点，摊薄只把撕裂从 z534–558 推到 z497–534。已否决。"
+    },
     "clips_v23": {
       "walk": "GATE p99 1.20 / rom 46°",
       "run": "GATE p99 1.26 / rom 88°",
@@ -1928,5 +1936,25 @@
       "拆件现测 SPLIT_FAIL_REGEN：基准件为单体网格；zone_split 试拆 8 件（head 28152 / body 5779 / leg 4575+4444 / hip 3789 / other 4380 / arm 2158+2173）仍卡 G2（head 51%）与 G3（UV 62883 格跨件，单图集）",
       "六条 clip（v20）：walk p99 1.224 GATE（软膝 52°）、run 1.295 GATE（78°）、idle 1.045、turn smax 1.75/p99 1.188、jump 1.88/1.248、stance 1.57/1.178，全部 ik_fail=0"
     ]
+  },
+  "refs": {
+    "character_art": "常服/参考图/权威源立绘/莲-水手服.png",
+    "outfits": {
+      "常服": {
+        "character_art": "常服/参考图/权威源立绘/莲-水手服.png",
+        "views": {
+          "front": "常服/参考图/三视图输入源/front.png",
+          "left": "常服/参考图/三视图输入源/left.png",
+          "back": "常服/参考图/三视图输入源/back.png",
+          "tpose": "常服/参考图/三视图输入源/tpose.png"
+        }
+      },
+      "休闲裙": {
+        "character_art": "休闲裙/参考图/权威源立绘/莲-休闲裙.png"
+      },
+      "蛋糕店员": {
+        "character_art": "蛋糕店员/参考图/权威源立绘/莲-蛋糕店员.png"
+      }
+    }
   }
 }
