@@ -1,0 +1,297 @@
+{
+  "schema": 1,
+  "asset": "ch_lian",
+  "attr": "_PART",
+  "map_rev": 1,
+  "updated": "2026-12-17",
+  "glb_sha256": "4a5634eb1a34a369befee04735e736da0f7e201d26c77c2412c0762e54118747",
+  "source_blend_sha256": "c4aabfdac5d6d3d87f4b78e9d48d31bbe2a880ebcb71c571df2a47d0ae82df0c",
+  "declared_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    96,
+    97,
+    98,
+    99,
+    101,
+    102,
+    103,
+    105,
+    106,
+    108,
+    109
+  ],
+  "roles": {
+    "0": {
+      "role": "hair",
+      "label": "主发（刘海+侧发+后长发）",
+      "side": "M",
+      "conf": "high"
+    },
+    "1": {
+      "role": "skin_leg",
+      "label": "腿 R（大腿-小腿-脚踝皮肤）",
+      "side": "R",
+      "conf": "high"
+    },
+    "2": {
+      "role": "skin_leg",
+      "label": "腿 L（大腿-小腿-脚踝皮肤）",
+      "side": "L",
+      "conf": "high"
+    },
+    "3": {
+      "role": "skin_head",
+      "label": "脸部皮肤（含颈部）",
+      "side": "M",
+      "conf": "high"
+    },
+    "4": {
+      "role": "cloth_coat",
+      "label": "连衣裙身（上衣+裙身）",
+      "side": "M",
+      "conf": "high"
+    },
+    "5": {
+      "role": "accessory_sleeve",
+      "label": "泡泡袖 R（上臂-肘）",
+      "side": "R",
+      "conf": "high"
+    },
+    "6": {
+      "role": "accessory_sleeve",
+      "label": "泡泡袖 L（上臂-肘）",
+      "side": "L",
+      "conf": "high"
+    },
+    "7": {
+      "role": "cloth_skirt",
+      "label": "裙摆荷叶边/下摆",
+      "side": "M",
+      "conf": "high"
+    },
+    "8": {
+      "role": "shoe",
+      "label": "鞋 L",
+      "side": "L",
+      "conf": "high"
+    },
+    "9": {
+      "role": "shoe",
+      "label": "鞋 R",
+      "side": "R",
+      "conf": "high"
+    },
+    "10": {
+      "role": "skin_head",
+      "label": "领前小饰件（偏 R，随 Head 骨）",
+      "side": "R",
+      "conf": "mid"
+    },
+    "12": {
+      "role": "skin_arm",
+      "label": "前臂+手 R（长手套/臂段）",
+      "side": "R",
+      "conf": "high"
+    },
+    "13": {
+      "role": "skin_arm",
+      "label": "前臂+手 L（长手套/臂段）",
+      "side": "L",
+      "conf": "high"
+    },
+    "14": {
+      "role": "skin_head",
+      "label": "眼 R（眼球/虹膜表面）",
+      "side": "R",
+      "conf": "high"
+    },
+    "15": {
+      "role": "skin_head",
+      "label": "眼 L（眼球/虹膜表面）",
+      "side": "L",
+      "conf": "high"
+    },
+    "16": {
+      "role": "cloth_upper",
+      "label": "领圈/领口蕾丝（随 chest）",
+      "side": "M",
+      "conf": "high"
+    },
+    "17": {
+      "role": "hair",
+      "label": "侧发结/发饰 L（头侧）",
+      "side": "L",
+      "conf": "high"
+    },
+    "18": {
+      "role": "hair",
+      "label": "侧发结/发饰 R（头侧）",
+      "side": "R",
+      "conf": "high"
+    },
+    "19": {
+      "role": "hair",
+      "label": "前侧垂发 L",
+      "side": "L",
+      "conf": "high"
+    },
+    "20": {
+      "role": "hair",
+      "label": "前侧垂发 R",
+      "side": "R",
+      "conf": "high"
+    },
+    "21": {
+      "role": "skin_head",
+      "label": "眉/上眼睑 L",
+      "side": "L",
+      "conf": "high"
+    },
+    "22": {
+      "role": "hair",
+      "label": "呆毛（头顶）",
+      "side": "M",
+      "conf": "high"
+    },
+    "23": {
+      "role": "shoe",
+      "label": "鞋底/内层 L（随 foot.L）",
+      "side": "L",
+      "conf": "high"
+    },
+    "24": {
+      "role": "shoe",
+      "label": "鞋底/内层 R（随 foot.R）",
+      "side": "R",
+      "conf": "high"
+    },
+    "25": {
+      "role": "skin_head",
+      "label": "口鼻面部构件",
+      "side": "M",
+      "conf": "high"
+    },
+    "26": {
+      "role": "skin_head",
+      "label": "口部细节 1（唇/口腔）",
+      "side": "M",
+      "conf": "mid"
+    },
+    "27": {
+      "role": "hair",
+      "label": "后侧发束 L",
+      "side": "L",
+      "conf": "high"
+    },
+    "28": {
+      "role": "skin_head",
+      "label": "口部细节 2",
+      "side": "M",
+      "conf": "mid"
+    },
+    "30": {
+      "role": "skin_head",
+      "label": "右眼睑/睫毛细节",
+      "side": "R",
+      "conf": "high"
+    },
+    "32": {
+      "role": "skin_head",
+      "label": "右眼眉/睫细节",
+      "side": "R",
+      "conf": "high"
+    }
+  },
+  "notes": "top30/103 按顶点数排序 + 正/侧/背三视图高亮渲染（2026-12-17）人工判读；其余 73 个小件（多为发饰碎片/面部细节/裙饰）暂未映射。"
+}

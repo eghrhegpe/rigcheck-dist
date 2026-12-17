@@ -3,7 +3,7 @@
   "asset": "ch_lian",
   "kind": "character",
   "source": "Tripo3D p2.0 直绑（出厂 55 骨）+ 本仓改造线 v20（分件权重/躯干连续场/25 裙骨/toe 骨）",
-  "generated": "2026-12-17T15:08:44+08:00",
+  "generated": "2026-12-17T15:19:35+08:00",
   "files": {
     "blend": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.blend",
     "glb": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.glb",
@@ -55,7 +55,8 @@
           "v21 的 UV 来自资源区 2Kpbr 原件：面序与 v20 不同、逐面 UV 0% 相同，按面内三点位置匹配（4dp 46957 / 2dp 1297 / 质心兜底 19）；四视图与 v20 像素差 0.21–0.32/255、变动像素 0.74–1.49% 全在边缘"
         ]
       }
-    }
+    },
+    "part_map": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.partmap.json"
   },
   "bind": "ok",
   "known_limits": [
@@ -1942,6 +1943,20 @@
       "tool_rev": "2026-12-04",
       "frames_sampled": 0,
       "by_action": {}
+    },
+    "part_map": {
+      "verdict": "PASS",
+      "tool_rev": 1,
+      "map_rev": 1,
+      "map": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.partmap.json",
+      "src_sha256": "4a5634eb1a34a369",
+      "glb_sha256": "4a5634eb1a34a369befee04735e736da0f7e201d26c77c2412c0762e54118747",
+      "total_parts": 103,
+      "mapped_parts": 30,
+      "total_vertices": 78549,
+      "mapped_vertices": 72149,
+      "coverage": 0.9185,
+      "codes": []
     }
   },
   "status": "PASS_WITH_LIMITS",
