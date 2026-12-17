@@ -107,7 +107,14 @@
         }
       },
       "睡衣": {
-        "character_art": "睡衣/参考图/权威源立绘/莲-睡衣.png"
+        "character_art": "睡衣/参考图/权威源立绘/莲-睡衣.png",
+        "views": {
+          "front": "睡衣/参考图/三视图输入源/front.png",
+          "left": "睡衣/参考图/三视图输入源/left.png",
+          "right": "睡衣/参考图/三视图输入源/right.png",
+          "back": "睡衣/参考图/三视图输入源/back.png",
+          "tpose": "睡衣/参考图/三视图输入源/tpose.png"
+        }
       }
     }
   },
