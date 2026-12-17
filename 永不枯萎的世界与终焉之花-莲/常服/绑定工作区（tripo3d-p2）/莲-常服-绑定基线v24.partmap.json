@@ -2,7 +2,7 @@
   "schema": 1,
   "asset": "ch_lian",
   "attr": "_PART",
-  "map_rev": 1,
+  "map_rev": 2,
   "updated": "2026-12-17",
   "glb_sha256": "4a5634eb1a34a369befee04735e736da0f7e201d26c77c2412c0762e54118747",
   "source_blend_sha256": "c4aabfdac5d6d3d87f4b78e9d48d31bbe2a880ebcb71c571df2a47d0ae82df0c",
@@ -289,6 +289,246 @@
     "32": {
       "role": "skin_head",
       "label": "右眼眉/睫细节",
+      "side": "R",
+      "conf": "high"
+    },
+    "11": {
+      "role": "hair",
+      "label": "左侧发饰蝴蝶结后片",
+      "side": "L",
+      "conf": "high"
+    },
+    "29": {
+      "role": "cloth_upper",
+      "label": "领带（前胸垂片）",
+      "side": "M",
+      "conf": "high"
+    },
+    "31": {
+      "role": "skin_head",
+      "label": "左眼周/眼睑轮廓",
+      "side": "L",
+      "conf": "high"
+    },
+    "33": {
+      "role": "skin_head",
+      "label": "右眼上眼睑/眼线",
+      "side": "R",
+      "conf": "high"
+    },
+    "34": {
+      "role": "hair",
+      "label": "左侧发结/发饰后束",
+      "side": "L",
+      "conf": "high"
+    },
+    "35": {
+      "role": "skin_head",
+      "label": "口部内侧细节 2",
+      "side": "M",
+      "conf": "high"
+    },
+    "36": {
+      "role": "hair",
+      "label": "左侧发结绑带",
+      "side": "L",
+      "conf": "high"
+    },
+    "37": {
+      "role": "skin_head",
+      "label": "口部内侧细节 1",
+      "side": "M",
+      "conf": "high"
+    },
+    "38": {
+      "role": "cloth_upper",
+      "label": "领带结/领口上片",
+      "side": "M",
+      "conf": "high"
+    },
+    "39": {
+      "role": "hair",
+      "label": "左侧发饰蝴蝶结前片",
+      "side": "L",
+      "conf": "high"
+    },
+    "40": {
+      "role": "hair",
+      "label": "左侧后长发束（外垂）",
+      "side": "L",
+      "conf": "high"
+    },
+    "41": {
+      "role": "hair",
+      "label": "前发弧丝 R（头顶前垂）",
+      "side": "R",
+      "conf": "high"
+    },
+    "42": {
+      "role": "skin_head",
+      "label": "领前花饰花瓣（偏 R，随 Head 骨）",
+      "side": "R",
+      "conf": "mid"
+    },
+    "43": {
+      "role": "accessory_waist",
+      "label": "后腰蝴蝶结中心结",
+      "side": "M",
+      "conf": "high"
+    },
+    "44": {
+      "role": "accessory_waist",
+      "label": "后腰蝴蝶结环 R",
+      "side": "R",
+      "conf": "high"
+    },
+    "45": {
+      "role": "accessory_waist",
+      "label": "后腰蝴蝶结环 L",
+      "side": "L",
+      "conf": "high"
+    },
+    "46": {
+      "role": "hair",
+      "label": "左侧发饰蝴蝶结飘带 L 2",
+      "side": "L",
+      "conf": "high"
+    },
+    "47": {
+      "role": "hair",
+      "label": "左侧发饰蝴蝶结飘带 L 1",
+      "side": "L",
+      "conf": "high"
+    },
+    "48": {
+      "role": "hair",
+      "label": "左侧发饰蝴蝶结飘带 L 3",
+      "side": "L",
+      "conf": "high"
+    },
+    "49": {
+      "role": "cloth_coat",
+      "label": "连衣裙前襟纽扣（领下）",
+      "side": "M",
+      "conf": "high"
+    },
+    "50": {
+      "role": "accessory_sleeve",
+      "label": "泡泡袖系带/饰片 L 1",
+      "side": "L",
+      "conf": "mid"
+    },
+    "51": {
+      "role": "accessory_sleeve",
+      "label": "泡泡袖饰片 R 1",
+      "side": "R",
+      "conf": "mid"
+    },
+    "52": {
+      "role": "hair",
+      "label": "左侧发饰蝴蝶结飘带 L 4",
+      "side": "L",
+      "conf": "high"
+    },
+    "53": {
+      "role": "accessory_sleeve",
+      "label": "泡泡袖饰片 L 2",
+      "side": "L",
+      "conf": "mid"
+    },
+    "54": {
+      "role": "accessory_sleeve",
+      "label": "泡泡袖饰片 R 2",
+      "side": "R",
+      "conf": "mid"
+    },
+    "55": {
+      "role": "accessory_sleeve",
+      "label": "泡泡袖饰片 R 3",
+      "side": "R",
+      "conf": "mid"
+    },
+    "56": {
+      "role": "skin_head",
+      "label": "左眼虹膜/瞳孔细节",
+      "side": "L",
+      "conf": "high"
+    },
+    "57": {
+      "role": "accessory_sleeve",
+      "label": "泡泡袖饰片 L 3",
+      "side": "L",
+      "conf": "mid"
+    },
+    "58": {
+      "role": "hair",
+      "label": "前侧垂发 L 细束",
+      "side": "L",
+      "conf": "high"
+    },
+    "59": {
+      "role": "skin_head",
+      "label": "左眼虹膜高光细节",
+      "side": "L",
+      "conf": "high"
+    },
+    "60": {
+      "role": "skin_head",
+      "label": "右眼虹膜/瞳孔细节",
+      "side": "R",
+      "conf": "high"
+    },
+    "61": {
+      "role": "skin_head",
+      "label": "右眼虹膜高光细节",
+      "side": "R",
+      "conf": "high"
+    },
+    "62": {
+      "role": "skin_head",
+      "label": "左眼睫毛/眼线细节",
+      "side": "L",
+      "conf": "mid"
+    },
+    "65": {
+      "role": "cloth_coat",
+      "label": "连衣裙前襟纽扣 R 1",
+      "side": "R",
+      "conf": "high"
+    },
+    "67": {
+      "role": "cloth_coat",
+      "label": "连衣裙前襟纽扣 R 2",
+      "side": "R",
+      "conf": "high"
+    },
+    "69": {
+      "role": "cloth_coat",
+      "label": "连衣裙前襟纽扣 L 2",
+      "side": "L",
+      "conf": "high"
+    },
+    "70": {
+      "role": "cloth_coat",
+      "label": "连衣裙前襟纽扣 L 3",
+      "side": "L",
+      "conf": "high"
+    },
+    "71": {
+      "role": "cloth_coat",
+      "label": "连衣裙前襟纽扣 L 1",
+      "side": "L",
+      "conf": "high"
+    },
+    "74": {
+      "role": "accessory_waist",
+      "label": "后腰蝴蝶结飘带 L",
+      "side": "L",
+      "conf": "high"
+    },
+    "82": {
+      "role": "accessory_waist",
+      "label": "后腰蝴蝶结飘带 R",
       "side": "R",
       "conf": "high"
     }

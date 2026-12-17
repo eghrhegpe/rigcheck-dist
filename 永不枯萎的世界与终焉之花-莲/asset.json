@@ -1947,15 +1947,15 @@
     "part_map": {
       "verdict": "PASS",
       "tool_rev": 1,
-      "map_rev": 1,
+      "map_rev": 2,
       "map": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.partmap.json",
       "src_sha256": "4a5634eb1a34a369",
       "glb_sha256": "4a5634eb1a34a369befee04735e736da0f7e201d26c77c2412c0762e54118747",
       "total_parts": 103,
-      "mapped_parts": 30,
+      "mapped_parts": 70,
       "total_vertices": 78549,
-      "mapped_vertices": 72149,
-      "coverage": 0.9185,
+      "mapped_vertices": 77661,
+      "coverage": 0.9887,
       "codes": []
     }
   },
