@@ -3,12 +3,12 @@
   "asset": "ch_lian",
   "kind": "character",
   "source": "Tripo3D p2.0 直绑（出厂 55 骨）+ 本仓改造线 v20（分件权重/躯干连续场/25 裙骨/toe 骨）",
-  "generated": "2026-12-17T11:35:29+08:00",
+  "generated": "2026-12-17T15:08:44+08:00",
   "files": {
     "blend": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.blend",
     "glb": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.glb",
     "blend_mb": 3.6,
-    "glb_mb": 9.5,
+    "glb_mb": 9.8,
     "vrm": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.vrm.glb",
     "vrm_mb": 10.01,
     "vrm_sha": "7f25f6ac30c99379fc2957bfdcdf0a3cadd6291eb0bf5ffed532c9619dbe4311",
@@ -16,7 +16,7 @@
     "stage": "S4",
     "use_tier": "fixed_outfit",
     "blend_sha": "c4aabfdac5d6d3d87f4b78e9d48d31bbe2a880ebcb71c571df2a47d0ae82df0c",
-    "glb_sha": "b6ba8da559f497dc0f8a914e344c7d43f77d184984cc06535a63597831e0a059",
+    "glb_sha": "4a5634eb1a34a369befee04735e736da0f7e201d26c77c2412c0762e54118747",
     "sha_src": "freeze",
     "primary_outfit": "常服",
     "outfits": {
@@ -28,10 +28,10 @@
         "manifest": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.manifest.json",
         "spring_readback": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.spring.json",
         "blend_mb": 3.75,
-        "glb_mb": 10.01,
+        "glb_mb": 9.8,
         "vrm_mb": 10.01,
         "blend_sha": "c4aabfdac5d6d3d87f4b78e9d48d31bbe2a880ebcb71c571df2a47d0ae82df0c",
-        "glb_sha": "b6ba8da559f497dc0f8a914e344c7d43f77d184984cc06535a63597831e0a059",
+        "glb_sha": "4a5634eb1a34a369befee04735e736da0f7e201d26c77c2412c0762e54118747",
         "vrm_sha": "7f25f6ac30c99379fc2957bfdcdf0a3cadd6291eb0bf5ffed532c9619dbe4311",
         "spring_sha": "16f80ca22bbe075fe2e0889f29fa46c3f5dc112b00c1648cb4a980f2abe97f84",
         "sha_src": "file",
@@ -330,7 +330,7 @@
       "peak_deg": 45.0,
       "peak_gt_edge": 43,
       "src_report": "ch_lian_deform.json",
-      "probe_generated": "2026-12-17T11:35:19+08:00",
+      "probe_generated": "2026-12-17T15:08:36+08:00",
       "poses_blocked": 0,
       "blocked_bones": [],
       "gate_mm": 9.0,
@@ -1709,14 +1709,14 @@
       "rule_deps": {
         "rig_families": "2026-12-13"
       },
-      "src_sha256": "b6ba8da559f497dc"
+      "src_sha256": "4a5634eb1a34a369"
     },
     "s3gate": {
       "verdict": "BLOCKED",
       "rc": 1,
       "tool_rev": 4,
       "src_file": "莲-常服-绑定基线v24.glb",
-      "src_sha256": "b6ba8da559f497dc",
+      "src_sha256": "4a5634eb1a34a369",
       "checks": [
         {
           "code": "PART_WARN",
