@@ -1,27 +1,24 @@
 {
+  "schema": 2,
   "asset": "ch_lian",
   "kind": "character",
   "source": "Tripo3D p2.0 直绑（出厂 55 骨）+ 本仓改造线 v20（分件权重/躯干连续场/25 裙骨/toe 骨）",
-  "generated": "2026-12-12T08:21:17+08:00",
+  "generated": "2026-12-17T11:35:29+08:00",
   "files": {
-    "blend": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.blend",
-    "glb": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.glb",
+    "blend": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.blend",
+    "glb": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.glb",
+    "blend_mb": 3.6,
+    "glb_mb": 9.5,
     "vrm": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.vrm.glb",
-    "spring_vrm": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.spring.vrm.glb",
-    "manifest": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.manifest.json",
-    "spring_readback": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.spring.json",
-    "blend_mb": 3.75,
-    "glb_mb": 10.01,
     "vrm_mb": 10.01,
+    "vrm_sha": "7f25f6ac30c99379fc2957bfdcdf0a3cadd6291eb0bf5ffed532c9619dbe4311",
+    "sha_stamped": "2026-12-12T08:21:17+08:00",
+    "stage": "S4",
+    "use_tier": "fixed_outfit",
     "blend_sha": "c4aabfdac5d6d3d87f4b78e9d48d31bbe2a880ebcb71c571df2a47d0ae82df0c",
     "glb_sha": "b6ba8da559f497dc0f8a914e344c7d43f77d184984cc06535a63597831e0a059",
-    "vrm_sha": "7f25f6ac30c99379fc2957bfdcdf0a3cadd6291eb0bf5ffed532c9619dbe4311",
-    "spring_sha": "16f80ca22bbe075fe2e0889f29fa46c3f5dc112b00c1648cb4a980f2abe97f84",
-    "sha_src": "file",
-    "sha_stamped": "2026-12-12T08:21:17+08:00",
+    "sha_src": "freeze",
     "primary_outfit": "常服",
-    "stage": "S4",
-    "glb_tex": "单材质 + 4×2048² PBR（2K 原件 UV 迁移，ADR §二十.227）；GLB 里 metal/rough 由 glTF 合 ORM",
     "outfits": {
       "常服": {
         "blend": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.blend",
@@ -61,6 +58,57 @@
     }
   },
   "bind": "ok",
+  "known_limits": [
+    "v24 级联摆角：blend 3.02mm 而 glb 11.76mm（wave_fwd），gate 9.0。glb 侧超线是「导出按顶点截断到 4 影响」的既有性质——v23.glb 同读数、逐字相同，v24 未引入也未修复。真修复只能动结构（裙骨 3 层→2 层 / 8 列→6 列），任何 top-4 变体都在同一预算墙前撞死（ADR §二十.243）",
+    "直绑线：Tripo 出厂 55 骨 → 本仓 110 骨 / 129 组；T-pose 基座，无 Rigify metarig；v23 顶点 77,462（GLB 78,549，+1.4% 是 glTF 按 JOINTS/WEIGHTS 拆点）/ 三角 82,413",
+    "v23 为消裙骨红付了网格税：顶点 58,913→77,462（+31.5%）、三角 →82,413（+48.6%）、GLB 9.55MB。换来 660 姿态 0 FAIL、裙骨 over_total 归零（peak 8.79mm）。若下游对顶点敏感，可用 `skirt_densify --thr-p2 0.40 --min-edge-p2 10 --cuts-p2 2` 收到 70,051 顶点（+18.9%），此时仅 SKIRT-ROOT X±45° 的 72 条 3.4mm 短边停在 10.54mm（1.17×gate）",
+    "权重过渡带（把裙骨权重乘 t 摊给 hips）在本资产上不可用：4cm 带实测 85.22→85.41mm、超 gate 边 150→566、p90 0.00%→24.62%。带内无顶点是根因，与躯干同（ADR-009 §二十.235）",
+    "六条 clip 全 ik_fail=0：walk p99 1.224 GATE（支撑膝 52° 软膝）、run 1.295 GATE（78°）、idle 1.045 OK、turn smax1.75/p99 1.188 OK、jump 1.88/1.248 OK、stance 1.57/1.178 OK；两个 GATE 判在步态软膝，不在蒙皮",
+    "turn 现行=绕前脚掌公转+relevé（toe 反向保平，鞋跟抬 30–32mm）；旧『支撑踝钉死+hips 单转』已否决（踝相对胫骨扭 77°，超人生 34–42°）",
+    "裙外展 >30° 穿模：能力包络（裙=hips 刚体+25 裙骨+spring，thigh 胶囊 r55mm）",
+    "103 材质已在 v21 合并为 1 材质（UV 换成 2Kpbr 原件那套，§二十.227）；拆件仍现测 SPLIT_FAIL，卡在单图集 UV 跨件（G3 62883 格）与头发归 head（G2 51%）——拆件判据待用户拍板是否改用 2K obj 的 103 件",
+    "走路脚掌滚动（接触帧 smax 1.85–2.05→1.57–1.64、鞋底 z 0±0.2mm）仍是探针 foot_roll_probe.py，未并入 walk 基线",
+    "DOF 未覆盖：腕/手、锁骨前伸与旋转、上臂外旋、大腿内外旋、足内外翻、颈（无颈几何）",
+    "袜口下黑色锯齿带是贴图/网格口沿自身性质，T-pose 静止即存在，非蒙皮产物",
+    "形变（deform_probe）尚未测：不以旧读数代替——旧读数属已删的图集版（73 骨/1 材质/48,248 面），与本件不是同一网格/骨架",
+    "v21 的 UV 来自资源区 2Kpbr 原件：面序与 v20 不同、逐面 UV 0% 相同，按面内三点位置匹配（4dp 46957 / 2dp 1297 / 质心兜底 19）；四视图与 v20 像素差 0.21–0.32/255、变动像素 0.74–1.49% 全在边缘"
+  ],
+  "refs": {
+    "character_art": "常服/参考图/权威源立绘/莲-水手服.png",
+    "outfits": {
+      "常服": {
+        "character_art": "常服/参考图/权威源立绘/莲-水手服.png",
+        "views": {
+          "front": "常服/参考图/三视图输入源/front.png",
+          "left": "常服/参考图/三视图输入源/left.png",
+          "back": "常服/参考图/三视图输入源/back.png",
+          "tpose": "常服/参考图/三视图输入源/tpose.png"
+        }
+      },
+      "休闲裙": {
+        "character_art": "休闲裙/参考图/权威源立绘/莲-休闲裙.png",
+        "views": {
+          "front": "休闲裙/参考图/三视图输入源/front.png",
+          "left": "休闲裙/参考图/三视图输入源/left.png",
+          "right": "休闲裙/参考图/三视图输入源/right.png",
+          "back": "休闲裙/参考图/三视图输入源/back.png",
+          "tpose": "休闲裙/参考图/三视图输入源/tpose.png"
+        }
+      },
+      "蛋糕店员": {
+        "character_art": "蛋糕店员/参考图/权威源立绘/莲-蛋糕店员.png"
+      }
+    }
+  },
+  "selfcheck": {
+    "schema": 1,
+    "status": "not_run",
+    "tag": "native_not_run",
+    "checks": [],
+    "semantic_check": null,
+    "reference_anchor": null,
+    "semantic_reason": "not implemented（VLM rubric 未建）"
+  },
   "geometry": {
     "vertices": 78549,
     "triangles": 82413,
@@ -68,23 +116,23 @@
     "images": 3,
     "height_m": 0.9995,
     "up_extent": [
-      0.364,
+      0.3638,
       0.9995,
-      0.805
+      0.8052
     ]
   },
   "rig": {
     "skins": 1,
     "joints": 110,
-    "groups": 129,
     "max_influences": 4,
     "weight_sum_range": [
       1.0,
       1.0
     ],
     "unweighted_vertices": 0,
-    "morph_targets": 0,
     "animations": [],
+    "morph_targets": 0,
+    "groups": 129,
     "humanoid_vrm": 21,
     "spring": {
       "chains": 37,
@@ -161,12 +209,87 @@
       }
     },
     "split": {
-      "verdict": "SPLIT_FAIL_REGEN",
-      "parts": 1,
-      "max_part": 1.0,
-      "measured": "2026-12-11T18:19",
-      "src": "_rigcheck/reports/split/永不枯萎的世界与终焉之花-莲.json",
-      "note": "现测：单体网格 tripo_part_0；zone_split 试拆 8 件后仍 FAIL（G2 head 51% + G3 UV 62883 格跨件）"
+      "verdict": "SPLIT_NA_TIER",
+      "tool_rev": 4,
+      "file": "莲-常服-绑定基线v24.blend",
+      "stats": {
+        "parts": 1,
+        "topo": {
+          "edges": 132833,
+          "faces": 61748,
+          "nonmanifold": 57,
+          "degenerate": 30,
+          "nonmanifold_pct": 0.04,
+          "degenerate_pct": 0.05,
+          "watertight": false
+        },
+        "materials": 1,
+        "uv": {
+          "cells": 13825,
+          "overlap_cells": 0,
+          "parts_with_uv": 1,
+          "pairs_total": 0
+        },
+        "max_vert_share": 1.0,
+        "max_tri_share": 1.0,
+        "unbound": 0,
+        "eyes": [],
+        "eye_mode": "painted",
+        "errors": 0,
+        "implied": 0,
+        "use_tier": "fixed_outfit",
+        "tier_waived": 3
+      },
+      "codes": [
+        {
+          "code": "G1",
+          "level": "INFO",
+          "msg": "件数 1 < 8：这不是部件拆分形态（档位 fixed_outfit：交付形态不承诺拆件，只记录不拦）",
+          "tier_waived": true
+        },
+        {
+          "code": "G2",
+          "level": "INFO",
+          "msg": "最大件顶点占比 1.00 > 0.45：留了一块大头，拆了等于没拆（档位 fixed_outfit：交付形态不承诺拆件，只记录不拦）",
+          "tier_waived": true
+        },
+        {
+          "code": "G3",
+          "level": "INFO",
+          "msg": "UV 分离 SKIP：1 件有有效 UV（<2 件无从谈分离），重叠判定无意义"
+        },
+        {
+          "code": "G3m",
+          "level": "INFO",
+          "msg": "材质数 1（单图集只记账，不拦）：换皮靠 UV 岛分离"
+        },
+        {
+          "code": "G6",
+          "level": "INFO",
+          "msg": "单件面数占比 1.00 > 0.6：存在整模级大件（档位 fixed_outfit：交付形态不承诺拆件，只记录不拦）",
+          "tier_waived": true
+        },
+        {
+          "code": "G4",
+          "level": "WARN",
+          "msg": "EYE_PAINTED_NO_ISLAND：没有独立眼件（眼睛画在脸贴图上）；本闸不拦交付形态，开合/表情另由 `run.py eyeprobe` + S5 观感判"
+        },
+        {
+          "code": "G9",
+          "level": "INFO",
+          "msg": "边界边 59817/132833（45.0%）：开放壳常态，不判破洞"
+        },
+        {
+          "code": "G10",
+          "level": "INFO",
+          "msg": "非流形边 57/132833（0.0%）：低于 5%，记数不拦"
+        },
+        {
+          "code": "G11",
+          "level": "INFO",
+          "msg": "零面积面 30/61748（0.0%）：低于 2%，记数不拦"
+        }
+      ]
     },
     "uv2k": {
       "blend": "v21",
@@ -191,142 +314,142 @@
     },
     "deform_probe": {
       "armature": "DEF_Rig",
-      "blend": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v23.blend",
-      "src_sha": "1d84a95e31dc0e75",
+      "blend": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.blend",
+      "src_sha": "c4aabfdac5d6d3d8",
       "tool_rev": "2026-12-11a",
       "measured_from": "blend",
       "non_exported_modifiers": [],
       "double_deform_fixed": [],
       "poses_run": 660,
-      "failed_poses": 21,
-      "over_total": 80,
+      "failed_poses": 104,
+      "over_total": 1200,
       "over_poses_listed": 660,
-      "peak_mm": 14.31,
-      "peak_bone": "h18_1",
+      "peak_mm": 20.68,
+      "peak_bone": "SKIRT-4-1",
       "peak_axis": "Z",
       "peak_deg": 45.0,
-      "peak_gt_edge": 3,
-      "src_report": "v23b_poses.json",
-      "probe_generated": "2026-12-11T23:45:49+08:00",
+      "peak_gt_edge": 43,
+      "src_report": "ch_lian_deform.json",
+      "probe_generated": "2026-12-17T11:35:19+08:00",
       "poses_blocked": 0,
       "blocked_bones": [],
       "gate_mm": 9.0,
       "height_m": 0.9995,
       "worst": [
         {
-          "bone": "DEF-upper_arm.L",
-          "axis": "X",
-          "deg": 45.0,
-          "max_mm": 12.41,
-          "p99_mm": 0.0,
-          "gt_edge": 13,
-          "gt_2x": 0,
-          "max_strain": 0.37,
-          "p99_strain": 0.0,
-          "p99_mm_w": 0.18,
-          "p99_strain_w": 0.018,
-          "verdict_w": "PASS",
-          "verdict_reason_w": null,
-          "verdict": "PASS",
-          "verdict_reason": null,
-          "over_by_obj": {
-            "tripo_part_0": 13
-          },
-          "over_long": 13,
-          "over_short": 0,
-          "over_rest_median_mm": 33.5
-        },
-        {
-          "bone": "DEF-upper_arm.R",
-          "axis": "X",
-          "deg": -45.0,
-          "max_mm": 11.48,
-          "p99_mm": 0.0,
-          "gt_edge": 12,
-          "gt_2x": 0,
-          "max_strain": 0.345,
-          "p99_strain": 0.0,
-          "p99_mm_w": 0.17,
-          "p99_strain_w": 0.018,
-          "verdict_w": "PASS",
-          "verdict_reason_w": null,
-          "verdict": "PASS",
-          "verdict_reason": null,
-          "over_by_obj": {
-            "tripo_part_0": 12
-          },
-          "over_long": 12,
-          "over_short": 0,
-          "over_rest_median_mm": 33.0
-        },
-        {
-          "bone": "DEF-toe.R",
+          "bone": "SKIRT-0-2",
           "axis": "Z",
           "deg": -45.0,
-          "max_mm": 11.47,
-          "p99_mm": 0.0,
-          "gt_edge": 7,
+          "max_mm": 14.7,
+          "p99_mm": 0.72,
+          "gt_edge": 69,
           "gt_2x": 0,
-          "max_strain": 1.343,
-          "p99_strain": 0.0,
-          "p99_mm_w": 0.0,
-          "p99_strain_w": 0.0,
+          "max_strain": 2.327,
+          "p99_strain": 0.126,
+          "p99_mm_w": 0.67,
+          "p99_strain_w": 0.081,
           "verdict_w": "PASS",
           "verdict_reason_w": null,
           "verdict": "PASS",
           "verdict_reason": null,
           "over_by_obj": {
-            "tripo_part_0": 7
+            "tripo_part_0": 69
           },
           "over_long": 0,
-          "over_short": 7,
-          "over_rest_median_mm": 8.8
+          "over_short": 69,
+          "over_rest_median_mm": 8.3
         },
         {
-          "bone": "h33_1",
+          "bone": "SKIRT-4-2",
           "axis": "Z",
           "deg": 45.0,
-          "max_mm": 11.84,
-          "p99_mm": 0.0,
-          "gt_edge": 6,
+          "max_mm": 16.22,
+          "p99_mm": 0.83,
+          "gt_edge": 66,
           "gt_2x": 0,
-          "max_strain": 2.309,
-          "p99_strain": 0.0,
-          "p99_mm_w": 0.0,
-          "p99_strain_w": 0.0,
+          "max_strain": 2.762,
+          "p99_strain": 0.147,
+          "p99_mm_w": 0.8,
+          "p99_strain_w": 0.106,
           "verdict_w": "PASS",
           "verdict_reason_w": null,
           "verdict": "PASS",
           "verdict_reason": null,
           "over_by_obj": {
-            "tripo_part_0": 6
+            "tripo_part_0": 66
           },
           "over_long": 0,
-          "over_short": 6,
-          "over_rest_median_mm": 11.8
+          "over_short": 66,
+          "over_rest_median_mm": 8.5
         },
         {
-          "bone": "DEF-upper_arm.L",
+          "bone": "SKIRT-7-2",
           "axis": "X",
           "deg": -45.0,
-          "max_mm": 9.81,
-          "p99_mm": 0.0,
-          "gt_edge": 6,
+          "max_mm": 14.69,
+          "p99_mm": 0.73,
+          "gt_edge": 49,
           "gt_2x": 0,
-          "max_strain": 0.445,
-          "p99_strain": 0.0,
-          "p99_mm_w": 0.21,
-          "p99_strain_w": 0.019,
+          "max_strain": 2.676,
+          "p99_strain": 0.13,
+          "p99_mm_w": 0.6,
+          "p99_strain_w": 0.08,
           "verdict_w": "PASS",
           "verdict_reason_w": null,
           "verdict": "PASS",
           "verdict_reason": null,
           "over_by_obj": {
-            "tripo_part_0": 6
+            "tripo_part_0": 49
           },
-          "over_long": 6,
-          "over_short": 0,
-          "over_rest_median_mm": 22.1
+          "over_long": 0,
+          "over_short": 49,
+          "over_rest_median_mm": 8.2
+        },
+        {
+          "bone": "SKIRT-4-1",
+          "axis": "X",
+          "deg": 45.0,
+          "max_mm": 20.27,
+          "p99_mm": 0.68,
+          "gt_edge": 48,
+          "gt_2x": 3,
+          "max_strain": 2.388,
+          "p99_strain": 0.088,
+          "p99_mm_w": 1.0,
+          "p99_strain_w": 0.102,
+          "verdict_w": "FAIL",
+          "verdict_reason_w": "spike",
+          "verdict": "FAIL",
+          "verdict_reason": "spike",
+          "over_by_obj": {
+            "tripo_part_0": 48
+          },
+          "over_long": 0,
+          "over_short": 48,
+          "over_rest_median_mm": 8.3
+        },
+        {
+          "bone": "SKIRT-1-2",
+          "axis": "X",
+          "deg": 45.0,
+          "max_mm": 15.02,
+          "p99_mm": 0.7,
+          "gt_edge": 46,
+          "gt_2x": 0,
+          "max_strain": 2.354,
+          "p99_strain": 0.125,
+          "p99_mm_w": 0.59,
+          "p99_strain_w": 0.081,
+          "verdict_w": "PASS",
+          "verdict_reason_w": null,
+          "verdict": "PASS",
+          "verdict_reason": null,
+          "over_by_obj": {
+            "tripo_part_0": 46
+          },
+          "over_long": 0,
+          "over_short": 46,
+          "over_rest_median_mm": 8.2
         }
       ],
       "bone_axis_outside": [
@@ -399,130 +522,134 @@
           "z_angle_deg": 159.6
         }
       ],
-      "verdict_failed_poses": 0,
+      "verdict_failed_poses": 3,
       "verdict_caliber": "p99>gate 或 max>2×gate",
       "failed_poses_p99": 0,
-      "failed_poses_spike": 0,
+      "failed_poses_spike": 3,
       "over_by_obj": {
-        "tripo_part_0": 80
+        "tripo_part_0": 1200
       },
       "over_long": 33,
-      "over_short": 47
+      "over_short": 1167
     },
     "deform_pose": {
       "named_pose_runs": 48,
-      "named_pose_failed": 10,
+      "named_pose_failed": 5,
       "named_pose_skipped": 0,
       "named_pose_blocked": 0,
       "tool_rev": "2026-12-11a",
       "worst": [
         {
-          "pose": "torso_twist",
+          "pose": "arm_raise",
           "bones": [
-            "DEF-chest",
-            "DEF-spine"
-          ],
-          "axis": "X",
-          "deg": 45.0,
-          "max_mm": 25.91,
-          "p99_mm": 7.13,
-          "gt_edge": 625,
-          "gt_2x": 64,
-          "max_strain": 0.843,
-          "p99_strain": 0.386,
-          "p99_mm_w": 11.46,
-          "p99_strain_w": 0.595,
-          "verdict_w": "FAIL",
-          "verdict_reason_w": "p99+spike",
-          "verdict": "FAIL",
-          "verdict_reason": "spike",
-          "over_by_obj": {
-            "tripo_part_0": 625
-          },
-          "over_long": 313,
-          "over_short": 312,
-          "over_rest_median_mm": 20.1
-        },
-        {
-          "pose": "torso_twist",
-          "bones": [
-            "DEF-chest",
-            "DEF-spine"
+            "DEF-upper_arm.L",
+            "DEF-upper_arm.R"
           ],
           "axis": "X",
           "deg": -45.0,
-          "max_mm": 25.82,
-          "p99_mm": 5.6,
-          "gt_edge": 440,
-          "gt_2x": 65,
-          "max_strain": 0.797,
-          "p99_strain": 0.39,
-          "p99_mm_w": 10.17,
-          "p99_strain_w": 0.449,
-          "verdict_w": "FAIL",
-          "verdict_reason_w": "p99+spike",
-          "verdict": "FAIL",
-          "verdict_reason": "spike",
+          "max_mm": 11.48,
+          "p99_mm": 0.01,
+          "gt_edge": 18,
+          "gt_2x": 0,
+          "max_strain": 0.445,
+          "p99_strain": 0.001,
+          "p99_mm_w": 0.96,
+          "p99_strain_w": 0.08,
+          "verdict_w": "PASS",
+          "verdict_reason_w": null,
+          "verdict": "PASS",
+          "verdict_reason": null,
           "over_by_obj": {
-            "tripo_part_0": 440
+            "tripo_part_0": 18
           },
-          "over_long": 318,
-          "over_short": 122,
-          "over_rest_median_mm": 31.5
+          "over_long": 18,
+          "over_short": 0,
+          "over_rest_median_mm": 32.7
         },
         {
-          "pose": "torso_twist",
+          "pose": "walk",
           "bones": [
-            "DEF-chest",
-            "DEF-spine"
+            "DEF-thigh.L",
+            "DEF-thigh.R",
+            "DEF-upper_arm.L",
+            "DEF-upper_arm.R"
           ],
-          "axis": "Z",
-          "deg": 45.0,
-          "max_mm": 22.37,
-          "p99_mm": 4.23,
-          "gt_edge": 301,
-          "gt_2x": 90,
-          "max_strain": 0.754,
-          "p99_strain": 0.266,
-          "p99_mm_w": 11.0,
-          "p99_strain_w": 0.434,
-          "verdict_w": "FAIL",
-          "verdict_reason_w": "p99+spike",
-          "verdict": "FAIL",
-          "verdict_reason": "spike",
-          "over_by_obj": {
-            "tripo_part_0": 301
-          },
-          "over_long": 233,
-          "over_short": 68,
-          "over_rest_median_mm": 33.8
-        },
-        {
-          "pose": "torso_twist",
-          "bones": [
-            "DEF-chest",
-            "DEF-spine"
-          ],
-          "axis": "Z",
+          "axis": "X",
           "deg": -45.0,
-          "max_mm": 27.29,
-          "p99_mm": 4.43,
-          "gt_edge": 232,
-          "gt_2x": 51,
-          "max_strain": 0.789,
-          "p99_strain": 0.291,
-          "p99_mm_w": 9.59,
-          "p99_strain_w": 0.389,
-          "verdict_w": "FAIL",
-          "verdict_reason_w": "p99+spike",
-          "verdict": "FAIL",
-          "verdict_reason": "spike",
+          "max_mm": 11.48,
+          "p99_mm": 1.1,
+          "gt_edge": 18,
+          "gt_2x": 0,
+          "max_strain": 0.758,
+          "p99_strain": 0.131,
+          "p99_mm_w": 2.96,
+          "p99_strain_w": 0.222,
+          "verdict_w": "PASS",
+          "verdict_reason_w": null,
+          "verdict": "PASS",
+          "verdict_reason": null,
           "over_by_obj": {
-            "tripo_part_0": 232
+            "tripo_part_0": 18
           },
-          "over_long": 220,
-          "over_short": 12,
-          "over_rest_median_mm": 34.9
+          "over_long": 18,
+          "over_short": 0,
+          "over_rest_median_mm": 32.7
+        },
+        {
+          "pose": "arm_raise",
+          "bones": [
+            "DEF-upper_arm.L",
+            "DEF-upper_arm.R"
+          ],
+          "axis": "X",
+          "deg": 45.0,
+          "max_mm": 12.41,
+          "p99_mm": 0.01,
+          "gt_edge": 13,
+          "gt_2x": 0,
+          "max_strain": 0.416,
+          "p99_strain": 0.001,
+          "p99_mm_w": 0.87,
+          "p99_strain_w": 0.076,
+          "verdict_w": "PASS",
+          "verdict_reason_w": null,
+          "verdict": "PASS",
+          "verdict_reason": null,
+          "over_by_obj": {
+            "tripo_part_0": 13
+          },
+          "over_long": 13,
+          "over_short": 0,
+          "over_rest_median_mm": 33.5
+        },
+        {
+          "pose": "walk",
+          "bones": [
+            "DEF-thigh.L",
+            "DEF-thigh.R",
+            "DEF-upper_arm.L",
+            "DEF-upper_arm.R"
+          ],
+          "axis": "X",
+          "deg": 45.0,
+          "max_mm": 12.41,
+          "p99_mm": 1.12,
+          "gt_edge": 13,
+          "gt_2x": 0,
+          "max_strain": 0.616,
+          "p99_strain": 0.13,
+          "p99_mm_w": 3.04,
+          "p99_strain_w": 0.231,
+          "verdict_w": "PASS",
+          "verdict_reason_w": null,
+          "verdict": "PASS",
+          "verdict_reason": null,
+          "over_by_obj": {
+            "tripo_part_0": 13
+          },
+          "over_long": 13,
+          "over_short": 0,
+          "over_rest_median_mm": 33.5
         },
         {
           "pose": "torso_twist",
@@ -531,25 +658,25 @@
             "DEF-spine"
           ],
           "axis": "Y",
-          "deg": 45.0,
-          "max_mm": 15.16,
-          "p99_mm": 3.31,
-          "gt_edge": 181,
+          "deg": -45.0,
+          "max_mm": 9.03,
+          "p99_mm": 2.12,
+          "gt_edge": 1,
           "gt_2x": 0,
-          "max_strain": 0.982,
-          "p99_strain": 0.279,
-          "p99_mm_w": 8.29,
-          "p99_strain_w": 0.389,
+          "max_strain": 1.017,
+          "p99_strain": 0.316,
+          "p99_mm_w": 2.8,
+          "p99_strain_w": 0.327,
           "verdict_w": "PASS",
           "verdict_reason_w": null,
           "verdict": "PASS",
           "verdict_reason": null,
           "over_by_obj": {
-            "tripo_part_0": 181
+            "tripo_part_0": 1
           },
-          "over_long": 77,
-          "over_short": 104,
-          "over_rest_median_mm": 16.8
+          "over_long": 1,
+          "over_short": 0,
+          "over_rest_median_mm": 22.5
         }
       ]
     },
@@ -1562,24 +1689,265 @@
         "root60": 12.71
       },
       "note": "gate 9.0；glb 侧超线是导出截断到 4 的既有性质，v24 未引入也未修复"
+    },
+    "glb_gate": {
+      "verdict": "WARN",
+      "findings": [
+        {
+          "level": "WARN",
+          "code": "EMPTY_CHAIN",
+          "msg": "neck 整族 0 权重：这条链在引擎里不会动",
+          "where": {
+            "family": "neck",
+            "bones": [
+              "DEF-neck"
+            ]
+          }
+        }
+      ],
+      "tool_rev": 1,
+      "rule_deps": {
+        "rig_families": "2026-12-13"
+      },
+      "src_sha256": "b6ba8da559f497dc"
+    },
+    "s3gate": {
+      "verdict": "BLOCKED",
+      "rc": 1,
+      "tool_rev": 4,
+      "src_file": "莲-常服-绑定基线v24.glb",
+      "src_sha256": "b6ba8da559f497dc",
+      "checks": [
+        {
+          "code": "PART_WARN",
+          "level": "PASS_WITH_LIMITS",
+          "detail": "需目检件 6/67（非流形6 翻转5）；另有接缝读数 9 件（INFO，开放薄面正常结构，不计缺陷）",
+          "action": "WARN 件按 s3-white-model-check 清单逐件看；碎件先定夺是否缺面",
+          "exec": "OK"
+        },
+        {
+          "code": "TRI_BUDGET",
+          "level": "PASS_WITH_LIMITS",
+          "detail": "三角 82,413（三角 82,413（pc 档 80,000））",
+          "action": "引擎压力上升：拆件后逐件核算，热权重开始不稳；先确认这件要不要绑",
+          "exec": "OK"
+        },
+        {
+          "code": "RIGGED_NOTE",
+          "level": "PASS_WITH_LIMITS",
+          "detail": "已绑（skin 1 / joints 110）",
+          "action": "有权重禁焊/改拓扑（耀星教训）；交付判定走 deliver + glb_probe，别用 s3gate",
+          "exec": "OK"
+        },
+        {
+          "code": "UV_GATE",
+          "level": "PASS_WITH_LIMITS",
+          "detail": "UV 岛 6613（判读 BLUR_MAJOR）",
+          "action": "",
+          "exec": "OK"
+        },
+        {
+          "code": "SELF_INTERSECT",
+          "level": "BLOCKED",
+          "detail": "深穿 1 处（≥20mm，最深 21.0mm）；分档：≥20mm 1 处 / 5–20mm 387 处 / 2–5mm 1141 处 / <2mm 4315 处；深穿高度 y 0.839–0.839（中位 0.839）；法向穿透 p50 0.075% 对角线、max 1.572%（交线长 max 1.459%，不是深度）（另有退化面 1998 个，不计入穿模）；首处位置 [-0.053685, 0.838912, -0.013711]（face_a=2273）",
+          "action": "先修深穿那 1 处（evidence 已按深度排序），5–20mm 的 387 处目检后记 known_limits",
+          "exec": "OK",
+          "evidence": [
+            {
+              "face_a": 2273,
+              "face_b": 5208,
+              "type": "TRANSVERSE",
+              "position": [
+                -0.053685,
+                0.838912,
+                -0.013711
+              ],
+              "depth_mm": 20.97
+            },
+            {
+              "face_a": 2267,
+              "face_b": 5854,
+              "type": "EDGE_PIERCE",
+              "position": [
+                -0.053625,
+                0.838569,
+                0.010171
+              ],
+              "depth_mm": 19.21
+            },
+            {
+              "face_a": 54147,
+              "face_b": 63979,
+              "type": "TRANSVERSE",
+              "position": [
+                0.112864,
+                0.525704,
+                -0.031669
+              ],
+              "depth_mm": 19.14
+            },
+            {
+              "face_a": 54147,
+              "face_b": 63980,
+              "type": "TRANSVERSE",
+              "position": [
+                0.113218,
+                0.524936,
+                -0.031869
+              ],
+              "depth_mm": 19.14
+            },
+            {
+              "face_a": 54148,
+              "face_b": 63974,
+              "type": "TRANSVERSE",
+              "position": [
+                0.112347,
+                0.526766,
+                -0.031501
+              ],
+              "depth_mm": 19.13
+            }
+          ]
+        },
+        {
+          "code": "STRUCT_PARTS_PRESENT",
+          "level": "PASS_WITH_LIMITS",
+          "detail": "部件齐全（五官/耳/发饰/服饰）：无机器判据——读数只能证明「测到了什么」，证明不了「该有的件没生成」",
+          "action": "灰模正/背与参考图逐件对照（s3-white-model-check 清单 #1–#3 + viewcompare），缺肢缺件才回生成端（docs/704 §八）",
+          "exec": "UNVERIFIED"
+        },
+        {
+          "code": "STRUCT_HAND_COUNT",
+          "level": "PASS_WITH_LIMITS",
+          "detail": "手指数：白模无 DEF-hand.* 权重，finger_count/hand_views 两件都 SKIP → 本项不可测（SKIP ≠ PASS，别当已验过）",
+          "action": "U2 绑骨后 python _rigcheck/run.py raw finger_count -- <绑定.blend> --side both；S3 阶段只能出证据不能出结论",
+          "exec": "SKIPPED"
+        },
+        {
+          "code": "STRUCT_HAND_SPLIT",
+          "level": "PASS_WITH_LIMITS",
+          "detail": "指间分离：无机器判据（截面连通块/目视都只是旁证，判不了长短与关节）",
+          "action": "blender -b --factory-startup -P _rigcheck/hand_closeup.py -- --src <件> --outdir <dir> --tag <版本> --json <dir>/hand.json；按清单 #2 记 完整/有嫌疑/不确定",
+          "exec": "UNVERIFIED"
+        }
+      ],
+      "readouts": {
+        "verts": 78549,
+        "tri": 82413,
+        "parts_total": 67,
+        "shells": 69,
+        "shell_merges": 2,
+        "suspect": 11,
+        "uv_islands": 6613,
+        "boundary_edges": 2651,
+        "nonmanifold_edges": 530,
+        "lineage_guess": "tripo_split",
+        "strata": {
+          "lineage": "tripo_split",
+          "n_files": 115,
+          "n_parts": 8156,
+          "small_n": false,
+          "metrics": {
+            "shells_per_1k": {
+              "value": 0.84,
+              "p50": 1.77,
+              "p95": 3.54,
+              "p99": 10.41,
+              "max": 11.21
+            },
+            "bnd_per_1k": {
+              "value": 32.17,
+              "p50": 83.42,
+              "p95": 199.07,
+              "p99": 365.62,
+              "max": 458.87
+            },
+            "nm_per_1k": {
+              "value": 6.43,
+              "p50": 25.61,
+              "p95": 73.47,
+              "p99": 110.72,
+              "max": 246.23
+            }
+          }
+        }
+      },
+      "topk": [
+        {
+          "part": 5,
+          "score": 0.956,
+          "nm_pct": 0.96,
+          "hole_pct": 0.21,
+          "faces": 1043,
+          "verts": 500,
+          "nm_edges": 84,
+          "hole_ratio": 0.07,
+          "suspect": "非流形17%",
+          "bbox": [
+            -0.079,
+            -0.052,
+            0.877,
+            0.911,
+            -0.094,
+            -0.07
+          ],
+          "y_band": 0.89
+        },
+        {
+          "part": 4,
+          "score": 0.953,
+          "nm_pct": 0.95,
+          "hole_pct": 0.24,
+          "faces": 1029,
+          "verts": 500,
+          "nm_edges": 66,
+          "hole_ratio": 0.08,
+          "suspect": "非流形13%",
+          "bbox": [
+            -0.079,
+            -0.052,
+            0.877,
+            0.911,
+            0.068,
+            0.091
+          ],
+          "y_band": 0.89
+        },
+        {
+          "part": 6,
+          "score": 0.942,
+          "nm_pct": 0.94,
+          "hole_pct": 0.38,
+          "faces": 960,
+          "verts": 497,
+          "nm_edges": 48,
+          "hole_ratio": 0.13,
+          "suspect": "非流形10%",
+          "bbox": [
+            -0.001,
+            0.013,
+            0.788,
+            0.807,
+            0.035,
+            0.056
+          ],
+          "y_band": 0.8
+        }
+      ]
+    },
+    "anim_probe": {
+      "armature": "DEF_Rig",
+      "gate_mm": 9.0,
+      "tool_rev": "2026-12-04",
+      "frames_sampled": 0,
+      "by_action": {}
     }
   },
-  "known_limits": [
-    "v24 级联摆角：blend 3.02mm 而 glb 11.76mm（wave_fwd），gate 9.0。glb 侧超线是「导出按顶点截断到 4 影响」的既有性质——v23.glb 同读数、逐字相同，v24 未引入也未修复。真修复只能动结构（裙骨 3 层→2 层 / 8 列→6 列），任何 top-4 变体都在同一预算墙前撞死（ADR §二十.243）",
-    "直绑线：Tripo 出厂 55 骨 → 本仓 110 骨 / 129 组；T-pose 基座，无 Rigify metarig；v23 顶点 77,462（GLB 78,549，+1.4% 是 glTF 按 JOINTS/WEIGHTS 拆点）/ 三角 82,413",
-    "v23 为消裙骨红付了网格税：顶点 58,913→77,462（+31.5%）、三角 →82,413（+48.6%）、GLB 9.55MB。换来 660 姿态 0 FAIL、裙骨 over_total 归零（peak 8.79mm）。若下游对顶点敏感，可用 `skirt_densify --thr-p2 0.40 --min-edge-p2 10 --cuts-p2 2` 收到 70,051 顶点（+18.9%），此时仅 SKIRT-ROOT X±45° 的 72 条 3.4mm 短边停在 10.54mm（1.17×gate）",
-    "权重过渡带（把裙骨权重乘 t 摊给 hips）在本资产上不可用：4cm 带实测 85.22→85.41mm、超 gate 边 150→566、p90 0.00%→24.62%。带内无顶点是根因，与躯干同（ADR-009 §二十.235）",
-    "六条 clip 全 ik_fail=0：walk p99 1.224 GATE（支撑膝 52° 软膝）、run 1.295 GATE（78°）、idle 1.045 OK、turn smax1.75/p99 1.188 OK、jump 1.88/1.248 OK、stance 1.57/1.178 OK；两个 GATE 判在步态软膝，不在蒙皮",
-    "turn 现行=绕前脚掌公转+relevé（toe 反向保平，鞋跟抬 30–32mm）；旧『支撑踝钉死+hips 单转』已否决（踝相对胫骨扭 77°，超人生 34–42°）",
-    "裙外展 >30° 穿模：能力包络（裙=hips 刚体+25 裙骨+spring，thigh 胶囊 r55mm）",
-    "103 材质已在 v21 合并为 1 材质（UV 换成 2Kpbr 原件那套，§二十.227）；拆件仍现测 SPLIT_FAIL，卡在单图集 UV 跨件（G3 62883 格）与头发归 head（G2 51%）——拆件判据待用户拍板是否改用 2K obj 的 103 件",
-    "走路脚掌滚动（接触帧 smax 1.85–2.05→1.57–1.64、鞋底 z 0±0.2mm）仍是探针 foot_roll_probe.py，未并入 walk 基线",
-    "DOF 未覆盖：腕/手、锁骨前伸与旋转、上臂外旋、大腿内外旋、足内外翻、颈（无颈几何）",
-    "袜口下黑色锯齿带是贴图/网格口沿自身性质，T-pose 静止即存在，非蒙皮产物",
-    "形变（deform_probe）尚未测：不以旧读数代替——旧读数属已删的图集版（73 骨/1 材质/48,248 面），与本件不是同一网格/骨架",
-    "v21 的 UV 来自资源区 2Kpbr 原件：面序与 v20 不同、逐面 UV 0% 相同，按面内三点位置匹配（4dp 46957 / 2dp 1297 / 质心兜底 19）；四视图与 v20 像素差 0.21–0.32/255、变动像素 0.74–1.49% 全在边缘"
-  ],
   "status": "PASS_WITH_LIMITS",
+  "reasons": [
+    "形变超线：3 个单骨姿态判定为坏（尾线 0 + 尖峰 3；旧口径任一边超线会报 104），明细见 checks.deform_probe"
+  ],
   "superseded": {
     "note": "2026-12-02 的图集动画版（lian_tri_atlas_animated，73 骨/1 材质/48,248 面/带 idle+walk_cycle）已随绑定工作室清空一并删除（§二十.151，旧绑定稀烂）。此块仅留历史读数，不得当作本件证据。",
     "files": {
@@ -1936,32 +2304,5 @@
       "拆件现测 SPLIT_FAIL_REGEN：基准件为单体网格；zone_split 试拆 8 件（head 28152 / body 5779 / leg 4575+4444 / hip 3789 / other 4380 / arm 2158+2173）仍卡 G2（head 51%）与 G3（UV 62883 格跨件，单图集）",
       "六条 clip（v20）：walk p99 1.224 GATE（软膝 52°）、run 1.295 GATE（78°）、idle 1.045、turn smax 1.75/p99 1.188、jump 1.88/1.248、stance 1.57/1.178，全部 ik_fail=0"
     ]
-  },
-  "refs": {
-    "character_art": "常服/参考图/权威源立绘/莲-水手服.png",
-    "outfits": {
-      "常服": {
-        "character_art": "常服/参考图/权威源立绘/莲-水手服.png",
-        "views": {
-          "front": "常服/参考图/三视图输入源/front.png",
-          "left": "常服/参考图/三视图输入源/left.png",
-          "back": "常服/参考图/三视图输入源/back.png",
-          "tpose": "常服/参考图/三视图输入源/tpose.png"
-        }
-      },
-      "休闲裙": {
-        "character_art": "休闲裙/参考图/权威源立绘/莲-休闲裙.png",
-        "views": {
-          "front": "休闲裙/参考图/三视图输入源/front.png",
-          "left": "休闲裙/参考图/三视图输入源/left.png",
-          "right": "休闲裙/参考图/三视图输入源/right.png",
-          "back": "休闲裙/参考图/三视图输入源/back.png",
-          "tpose": "休闲裙/参考图/三视图输入源/tpose.png"
-        }
-      },
-      "蛋糕店员": {
-        "character_art": "蛋糕店员/参考图/权威源立绘/莲-蛋糕店员.png"
-      }
-    }
   }
 }
