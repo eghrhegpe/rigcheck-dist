@@ -1,0 +1,194 @@
+{
+  "schema": 2,
+  "asset": "永不枯萎的世界与终焉之花-雪菜",
+  "kind": "character",
+  "source": "Tripo3D p2.0 智能网格（四版白模 + 局部重试实验）",
+  "generated": "2026-12-18T00:00:00+08:00",
+  "files": {
+    "blend": null,
+    "glb": null,
+    "vrm": null,
+    "blend_mb": null,
+    "glb_mb": null,
+    "vrm_mb": null,
+    "sha_src": "freeze",
+    "sha_stamped": "2026-12-18T00:00:00+08:00",
+    "stage": "G1",
+    "stage_gen": "G1",
+    "primary_outfit": "休闲裙",
+    "use_tier": "fixed_outfit",
+    "gen_outfit": "休闲裙",
+    "gen_version": "v2-腰身带重试",
+    "gen_fbx": "休闲裙/生成源（tripo3d-p2）/智能网格/局部重试实验/v2-腰身带-01/永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1.fbx",
+    "gen_obj": "休闲裙/生成源（tripo3d-p2）/智能网格/局部重试实验/v2-腰身带-01/永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1.obj",
+    "outfits": {
+      "休闲裙": {
+        "gen_outfit": "休闲裙",
+        "gen_version": "v2-腰身带重试",
+        "gen_fbx": "休闲裙/生成源（tripo3d-p2）/智能网格/局部重试实验/v2-腰身带-01/永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1.fbx",
+        "gen_obj": "休闲裙/生成源（tripo3d-p2）/智能网格/局部重试实验/v2-腰身带-01/永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1.obj",
+        "stage": "G1",
+        "bind": "-",
+        "status": "PASS_WITH_LIMITS"
+      }
+    }
+  },
+  "bind": "-",
+  "known_limits": [
+    "本账仅到 G1 白模阶段：`files.blend/glb/vrm` 为 null 是事实（未绑骨、未交付），不是缺漏；绑骨后由 deliver 链整份重建",
+    "基准版＝`休闲裙` 的 v2-腰身带重试（局部重试第 1 次，y0.56–0.68 腰身带）：`g1gate --require-structure --accept-struct` 判 PASS_WITH_LIMITS，几何层 ≥20mm 真穿透 0 处。基准版＝当前批次加工起点，非最终版、非最优版（docs/717 / docs/148）",
+    "备选基准版：`休闲裙-v3` 原版（同样 0 处 ≥20mm，埋入薄片 0 对，但衣摆下缘有锯齿撕裂；目检证据见资产说明.md）",
+    "第三签件 `休闲裙-v4-腰身带重试`：4 处 ≥20mm 属外凸（out）非穿透；代价是 15 对埋入薄片（显著 12）+ 内含壳 1 件 + 面朝轴/符号双 LOW（IoU 0.412），故不作基准版",
+    "`STRUCT_HAND_COUNT` 在 G1 白模阶段不可机器验证（白模无 `DEF-hand.*` 权重，finger_count/hand_views 均 SKIP）：本次签收为目视代证（掌心 5 指），绑骨后须补 `run.py raw finger_count -- <绑定.blend> --side both` 复核",
+    "`STRUCT_PARTS_PRESENT` / `STRUCT_HAND_SPLIT` 无机器判据，本账按人工签字放行（`--accept-struct`），签字记录见资产 `说明.md` 与 `_rigcheck/reports/g1gate/…/签收/`",
+    "零 UV 白模（`uv_vt`=0）：G2 必须走分支 A（整模 UV）或分支 B（拆分补全）",
+    "v1 两件局部重试件（腰裙带 / 裙摆带）几何层已回归（14 处 / 54 处 ≥20mm），且 v1 原版有 `WELD_STUCK`（103 连通块焊不动）：v1 局部重试治不了，如需保留 v1 只能回生成端降件数重出（付费步，需人点头）或手工桥接",
+    "`常服` / `蛋糕店员` / `睡衣` 三套服装的 G1 白模尚未过闸与签收，本账 `gen_*` 指针只指 `休闲裙` 一套"
+  ],
+  "geometry": {
+    "vertices": 26919,
+    "triangles": 52267,
+    "materials": 0,
+    "images": 0,
+    "height_m": 1.0
+  },
+  "rig": {
+    "skins": 0,
+    "joints": 0,
+    "max_influences": 0,
+    "unweighted_vertices": 0,
+    "morph_targets": 0,
+    "weight_sum_range": [],
+    "animations": []
+  },
+  "checks": {
+    "g1gate": {
+      "verdict": "PASS_WITH_LIMITS",
+      "rc": 0,
+      "tool_rev": 5,
+      "src_file": "休闲裙/生成源（tripo3d-p2）/智能网格/局部重试实验/v2-腰身带-01/永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1.obj",
+      "src_sha256": "7b5bc8ae89c081a3",
+      "report": "_rigcheck/reports/g1gate/永不枯萎的世界与终焉之花-雪菜/雪菜-休闲裙-v2-腰身带重试_g1gate.json",
+      "readouts": {
+        "verts": 26919,
+        "faces": 28638,
+        "tri_equiv": 52267,
+        "components": 77,
+        "weld_components": 77,
+        "dup_verts": 0,
+        "boundary_edges": 2269,
+        "nonmanifold_edges": 636,
+        "flip_edges": 93,
+        "uv_vt": 0,
+        "parts_total": 77,
+        "shells": 77,
+        "suspect": 16,
+        "lineage_guess": "tripo_split"
+      },
+      "self_intersect": {
+        "pen_ge20mm": 0,
+        "mid_5_20mm": 132,
+        "deepest_mid_mm": 18.5,
+        "band_2_5mm": 950,
+        "band_lt2mm": 6233
+      },
+      "buried_sheet": "9 对（显著 2）",
+      "inner_shell": "PASS",
+      "facing": "+X（轴 MEDIUM·符号 MEDIUM，IoU 0.443，身高 1.0m）",
+      "tri_budget": "PASS（三角 52,267：pc 80k 全过 / mobile 35k 超）",
+      "structure_accepted": [
+        "STRUCT_PARTS_PRESENT",
+        "STRUCT_HAND_COUNT",
+        "STRUCT_HAND_SPLIT"
+      ],
+      "structure_accept_note": "人工签字放行；HAND_COUNT 为目视代证，白模不可机器验证，绑骨后须补 finger_count"
+    },
+    "g1gate_alternates": {
+      "休闲裙-v3": {
+        "verdict": "PASS_WITH_LIMITS",
+        "src_sha256": "5189f5bdd0e96617",
+        "report": "_rigcheck/reports/g1gate/永不枯萎的世界与终焉之花-雪菜/雪菜-休闲裙-v3_g1gate.json",
+        "pen_ge20mm": 0,
+        "mid_5_20mm": 268,
+        "deepest_mid_mm": 13.0,
+        "buried_sheet": "0 对",
+        "components": 87,
+        "nonmanifold_edges": 784,
+        "note": "备选基准版；目检见衣摆下缘锯齿撕裂"
+      },
+      "休闲裙-v4-腰身带重试": {
+        "verdict": "PASS_WITH_LIMITS",
+        "src_sha256": "eb6d3c9b3d1afdc7",
+        "report": "_rigcheck/reports/g1gate/永不枯萎的世界与终焉之花-雪菜/雪菜-休闲裙-v4-腰身带重试_g1gate.json",
+        "pen_ge20mm": 0,
+        "out_ge20mm": 4,
+        "deepest_out_mm": 39.5,
+        "mid_5_20mm": 172,
+        "buried_sheet": "15 对（显著 12）",
+        "inner_shell": "1 件内含壳",
+        "components": 91,
+        "nonmanifold_edges": 953,
+        "note": "第三签件，不作基准版"
+      }
+    }
+  },
+  "status": "PASS_WITH_LIMITS",
+  "reasons": [
+    "`休闲裙` G1 白模几何层过闸（≥20mm 真穿透 0 处）且结构层三项经人工签字放行，可进 G2 分支（A 整模 UV / B 拆分补全）",
+    "其余三套服装（`常服` / `蛋糕店员` / `睡衣`）G1 尚未过闸与签收"
+  ],
+  "refs": {
+    "character_art": "休闲裙/参考图/权威源立绘/雪菜-休闲裙.png",
+    "outfits": {
+      "常服": {
+        "character_art": "常服/参考图/权威源立绘/雪菜-常服.png",
+        "views": {
+          "front": "常服/参考图/三视图输入源/front.png",
+          "left": "常服/参考图/三视图输入源/left.png",
+          "right": "常服/参考图/三视图输入源/right.png",
+          "back": "常服/参考图/三视图输入源/back.png",
+          "tpose": "常服/参考图/三视图输入源/tpose.png"
+        }
+      },
+      "蛋糕店员": {
+        "character_art": "蛋糕店员/参考图/权威源立绘/雪菜-蛋糕店员.png",
+        "views": {
+          "front": "蛋糕店员/参考图/三视图输入源/front.png",
+          "left": "蛋糕店员/参考图/三视图输入源/left.png",
+          "right": "蛋糕店员/参考图/三视图输入源/right.png",
+          "back": "蛋糕店员/参考图/三视图输入源/back.png",
+          "tpose": "蛋糕店员/参考图/三视图输入源/tpose.png"
+        }
+      },
+      "休闲裙": {
+        "character_art": "休闲裙/参考图/权威源立绘/雪菜-休闲裙.png",
+        "views": {
+          "front": "休闲裙/参考图/三视图输入源/front.png",
+          "left": "休闲裙/参考图/三视图输入源/left.png",
+          "right": "休闲裙/参考图/三视图输入源/right.png",
+          "back": "休闲裙/参考图/三视图输入源/back.png",
+          "tpose": "休闲裙/参考图/三视图输入源/tpose.png"
+        }
+      },
+      "睡衣": {
+        "character_art": "睡衣/参考图/权威源立绘/雪菜-睡衣.png",
+        "views": {
+          "front": "睡衣/参考图/三视图输入源/front.png",
+          "left": "睡衣/参考图/三视图输入源/left.png",
+          "right": "睡衣/参考图/三视图输入源/right.png",
+          "back": "睡衣/参考图/三视图输入源/back.png",
+          "tpose": "睡衣/参考图/三视图输入源/tpose.png"
+        }
+      }
+    }
+  },
+  "selfcheck": {
+    "schema": 1,
+    "status": "not_run",
+    "tag": "native_not_run",
+    "checks": [],
+    "semantic_check": null,
+    "reference_anchor": null,
+    "semantic_reason": "not implemented（VLM rubric 未建）"
+  }
+}
