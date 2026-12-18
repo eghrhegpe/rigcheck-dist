@@ -1729,7 +1729,7 @@
       },
       "src_sha256": "4a5634eb1a34a369"
     },
-    "s3gate": {
+    "g1gate": {
       "verdict": "BLOCKED",
       "rc": 1,
       "tool_rev": 4,
@@ -1740,7 +1740,7 @@
           "code": "PART_WARN",
           "level": "PASS_WITH_LIMITS",
           "detail": "需目检件 6/67（非流形6 翻转5）；另有接缝读数 9 件（INFO，开放薄面正常结构，不计缺陷）",
-          "action": "WARN 件按 s3-white-model-check 清单逐件看；碎件先定夺是否缺面",
+          "action": "WARN 件按 g1-white-model-check 清单逐件看；碎件先定夺是否缺面",
           "exec": "OK"
         },
         {
@@ -1754,7 +1754,7 @@
           "code": "RIGGED_NOTE",
           "level": "PASS_WITH_LIMITS",
           "detail": "已绑（skin 1 / joints 110）",
-          "action": "有权重禁焊/改拓扑（耀星教训）；交付判定走 deliver + glb_probe，别用 s3gate",
+          "action": "有权重禁焊/改拓扑（耀星教训）；交付判定走 deliver + glb_probe，别用 g1gate",
           "exec": "OK"
         },
         {
@@ -1832,7 +1832,7 @@
           "code": "STRUCT_PARTS_PRESENT",
           "level": "PASS_WITH_LIMITS",
           "detail": "部件齐全（五官/耳/发饰/服饰）：无机器判据——读数只能证明「测到了什么」，证明不了「该有的件没生成」",
-          "action": "灰模正/背与参考图逐件对照（s3-white-model-check 清单 #1–#3 + viewcompare），缺肢缺件才回生成端（docs/704 §八）",
+          "action": "灰模正/背与参考图逐件对照（g1-white-model-check 清单 #1–#3 + viewcompare），缺肢缺件才回生成端（docs/704 §八）",
           "exec": "UNVERIFIED"
         },
         {

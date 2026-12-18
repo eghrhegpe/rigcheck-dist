@@ -20,11 +20,11 @@
   },
   "bind": "-",
   "known_limits": [
-    "G4 台账化：混元v1 单件（59,854 tri / 连通块1 / 边界边0 / 非流形0），s3gate PASS_WITH_LIMITS（UV岛1,437>200禁采样取色；面朝+Z待facing复核；关节quad流0%绑前需remesh或补二级骨链）；贴图生成端直给4张4096²PBR，不走投影链；绑骨后由 deliver 链整份重建",
+    "G4 台账化：混元v1 单件（59,854 tri / 连通块1 / 边界边0 / 非流形0），g1gate PASS_WITH_LIMITS（UV岛1,437>200禁采样取色；面朝+Z待facing复核；关节quad流0%绑前需remesh或补二级骨链）；贴图生成端直给4张4096²PBR，不走投影链；绑骨后由 deliver 链整份重建",
     "仅素材/G4 入库：只有参考图与生成源，无绑定件"
   ],
   "checks": {
-    "s3gate": {
+    "g1gate": {
       "verdict": "PASS_WITH_LIMITS",
       "rc": 0,
       "tool_rev": 1,

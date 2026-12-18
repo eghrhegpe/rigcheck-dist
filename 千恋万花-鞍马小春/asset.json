@@ -538,7 +538,7 @@
               }
             }
           },
-          "s3gate": {
+          "g1gate": {
             "verdict": "PASS_WITH_LIMITS",
             "rc": 0,
             "tool_rev": 2,
@@ -555,7 +555,7 @@
                 "code": "RIGGED_NOTE",
                 "level": "PASS_WITH_LIMITS",
                 "detail": "已绑（skin 1 / joints 35）",
-                "action": "有权重禁焊/改拓扑（耀星教训）；交付判定走 deliver + glb_probe，别用 s3gate"
+                "action": "有权重禁焊/改拓扑（耀星教训）；交付判定走 deliver + glb_probe，别用 g1gate"
               },
               {
                 "code": "UV_GATE",

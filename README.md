@@ -69,10 +69,10 @@ python3 fetch.py "千恋万花-丛雨/校服" --dest ./in --verify-only
 
 ```
 python3 obj_peek.py "in/.../智能网格/丛雨-校服-v4.obj"
-python3 run.py s3gate   "in/.../智能网格/丛雨-校服-v4.obj"
+python3 run.py g1gate   "in/.../智能网格/丛雨-校服-v4.obj"
 ```
 
-v4 白模输出：`v=40569 f=28433 quad%=76.8 comp=1947 bnd=28547 nm=0`；s3gate 判定
+v4 白模输出：`v=40569 f=28433 quad%=76.8 comp=1947 bnd=28547 nm=0`；g1gate 判定
 `PASS_WITH_LIMITS`，5 项提醒（NEEDS_WELD / PART_WARN 12-47 / UV_GATE 1947 岛 /
 FLIP_SHEET 72 绕向冲突 / FACING -X），4.7s。glb 坏了要能退回白模/UV 这一层归因，
 这就是冻结层到 L3 为止的边界。
