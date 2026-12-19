@@ -11,6 +11,7 @@
 <资产>/说明.md                             ← S4–S6 绑定验证件日记（绑骨/形变/交付历史）
 <资产>/<服装>/绑定工作区（<生成线>）/       ← 最终工程源 .blend（入库）；glb 从它重建或走 Release
 <资产>/<服装>/asset.json                   ← 冻结层清单（sha256 + Release 指向），分发用
+_seed/congyu_tpose_p2_bind.blend          ← 唯一 T-pose 参考构造件（1.3MB，来源不可复现，随仓 git 跟踪）
 fetch.py                                   ← 清单取回 + 校验（只依赖标准库）
 ```
 
