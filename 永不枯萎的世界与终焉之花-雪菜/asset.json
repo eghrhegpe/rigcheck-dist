@@ -30,6 +30,15 @@
         "stage": "G1",
         "bind": "-",
         "status": "PASS_WITH_LIMITS"
+      },
+      "常服": {
+        "gen_outfit": "常服",
+        "gen_version": "v4-腰裙带重试",
+        "gen_fbx": "常服/生成源（tripo3d-p2）/智能网格/常服-局部重试/永不枯萎的世界-雪菜-常服-v4-重试-v1.fbx",
+        "gen_obj": "常服/生成源（tripo3d-p2）/智能网格/常服-局部重试/永不枯萎的世界-雪菜-常服-v4-重试-v1.obj",
+        "stage": "G1",
+        "bind": "-",
+        "status": "PASS_WITH_LIMITS"
       }
     }
   },
@@ -43,7 +52,11 @@
     "`STRUCT_PARTS_PRESENT` / `STRUCT_HAND_SPLIT` 无机器判据，本账按人工签字放行（`--accept-struct`），签字记录见资产 `说明.md` 与 `_rigcheck/reports/g1gate/…/签收/`",
     "零 UV 白模（`uv_vt`=0）：G2 必须走分支 A（整模 UV）或分支 B（拆分补全）",
     "v1 两件局部重试件（腰裙带 / 裙摆带）几何层已回归（14 处 / 54 处 ≥20mm），且 v1 原版有 `WELD_STUCK`（103 连通块焊不动）：v1 局部重试治不了，如需保留 v1 只能回生成端降件数重出（付费步，需人点头）或手工桥接",
-    "`常服` / `蛋糕店员` / `睡衣` 三套服装的 G1 白模尚未过闸与签收，本账 `gen_*` 指针只指 `休闲裙` 一套"
+    "`蛋糕店员` / `睡衣` 两套服装的 G1 白模尚未过闸与签收；`常服` 已于 2026-12-19 过闸并签收",
+    "`常服` 基准版＝**v4-腰裙带重试**（局部重试第 1 次，选区 world y0.48–0.60 腰裙带）：`g1gate --require-structure --accept-struct` 判 PASS_WITH_LIMITS，几何层 ≥20mm 双向清零（真扎入 1→0、外凸 4→0），最大件占比 59.3% 过 60% 硬线。基准版＝当前批次加工起点，非最终版、非最优版（docs/717 / docs/148）",
+    "`常服` 签收代证：`STRUCT_PARTS_PRESENT`（双眼带虹膜+张口+鼻块面、发夹、胸前蝴蝶结、荷叶领上衣+纽扣、裙+荷叶边、白袜+鞋）、`STRUCT_HAND_SPLIT`（L/R 掌心 5 指分离清晰）按人工签字放行；`STRUCT_HAND_COUNT` 白模阶段机器不可测，仍为目视代证，绑骨后须补 `run.py raw finger_count -- <绑定.blend> --side both` 复核",
+    "`常服` 其余三版未签：`v4` 原版（1 处真扎入 20.4mm + 4 处外凸）、`v1` 原版（4 处真扎入 26.5mm + 6 处外凸）、`v2` 原版（3 处外凸 38.7mm）结构三项虽放行但几何层仍 BLOCKED；`v3` 原版为 6 处簇状真扎入，按「簇状修不掉」判据不烧配额",
+    "`常服` v4-腰裙带重试的代价：绕向反常 92→173、可疑件 6→8、5–20mm 中档 283→339（最深 15.9mm）、面 +13%；目检图见资产 `常服/缺陷图/v4-重试-可疑件.png/`（红边集中在裙摆荷叶边与发片，薄壳常态）"
   ],
   "geometry": {
     "vertices": 26919,
@@ -129,13 +142,29 @@
         "components": 91,
         "nonmanifold_edges": 953,
         "note": "第三签件，不作基准版"
+      },
+      "常服-v4-腰裙带重试": {
+        "verdict": "PASS_WITH_LIMITS",
+        "outfit": "常服",
+        "src_sha256": "a2fa820a71b3468e",
+        "report": "_rigcheck/reports/g1gate/永不枯萎的世界与终焉之花-雪菜/雪菜-常服-v4-重试_签收_g1gate.json",
+        "pen_ge20mm": 0,
+        "out_ge20mm": 0,
+        "mid_5_20mm": 339,
+        "deepest_mid_mm": 15.9,
+        "buried_sheet": "5 对（显著 3）",
+        "components": 67,
+        "max_part_pct": 59.3,
+        "nonmanifold_edges": 881,
+        "note": "`常服` 基准版（已签收）；对照：v4 原版 1 处真扎入 + 4 处外凸、v1 原版 4 处真扎入 + 6 处外凸，均 BLOCKED"
       }
     }
   },
   "status": "PASS_WITH_LIMITS",
   "reasons": [
     "`休闲裙` G1 白模几何层过闸（≥20mm 真穿透 0 处）且结构层三项经人工签字放行，可进 G2 分支（A 整模 UV / B 拆分补全）",
-    "其余三套服装（`常服` / `蛋糕店员` / `睡衣`）G1 尚未过闸与签收"
+    "`常服` G1 白模几何层过闸（v4-腰裙带重试，≥20mm 双向 0 处、最大件 59.3% 过线）且结构层三项经人工签字放行，可进 G2 分支",
+    "`蛋糕店员` / `睡衣` 两套服装 G1 尚未过闸与签收"
   ],
   "refs": {
     "character_art": "休闲裙/参考图/权威源立绘/雪菜-休闲裙.png",
