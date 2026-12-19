@@ -33,9 +33,9 @@
       },
       "常服": {
         "gen_outfit": "常服",
-        "gen_version": "v4-腰裙带重试",
-        "gen_fbx": "常服/生成源（tripo3d-p2）/智能网格/常服-局部重试/永不枯萎的世界-雪菜-常服-v4-重试-v1.fbx",
-        "gen_obj": "常服/生成源（tripo3d-p2）/智能网格/常服-局部重试/永不枯萎的世界-雪菜-常服-v4-重试-v1.obj",
+        "gen_version": "v3-重试2",
+        "gen_fbx": "常服/生成源（tripo3d-p2）/智能网格/常服-局部重试/永不枯萎的世界-雪菜-常服-v3-重试2-v1.fbx",
+        "gen_obj": "常服/生成源（tripo3d-p2）/智能网格/常服-局部重试/永不枯萎的世界-雪菜-常服-v3-重试2-v1.obj",
         "stage": "G1",
         "bind": "-",
         "status": "PASS_WITH_LIMITS"
@@ -53,10 +53,11 @@
     "零 UV 白模（`uv_vt`=0）：G2 必须走分支 A（整模 UV）或分支 B（拆分补全）",
     "v1 两件局部重试件（腰裙带 / 裙摆带）几何层已回归（14 处 / 54 处 ≥20mm），且 v1 原版有 `WELD_STUCK`（103 连通块焊不动）：v1 局部重试治不了，如需保留 v1 只能回生成端降件数重出（付费步，需人点头）或手工桥接",
     "`蛋糕店员` / `睡衣` 两套服装的 G1 白模尚未过闸与签收；`常服` 已于 2026-12-19 过闸并签收",
-    "`常服` 基准版＝**v4-腰裙带重试**（局部重试第 1 次，选区 world y0.48–0.60 腰裙带）：`g1gate --require-structure --accept-struct` 判 PASS_WITH_LIMITS，几何层 ≥20mm 双向清零（真扎入 1→0、外凸 4→0），最大件占比 59.3% 过 60% 硬线。基准版＝当前批次加工起点，非最终版、非最优版（docs/717 / docs/148）",
-    "`常服` 签收代证：`STRUCT_PARTS_PRESENT`（双眼带虹膜+张口+鼻块面、发夹、胸前蝴蝶结、荷叶领上衣+纽扣、裙+荷叶边、白袜+鞋）、`STRUCT_HAND_SPLIT`（L/R 掌心 5 指分离清晰）按人工签字放行；`STRUCT_HAND_COUNT` 白模阶段机器不可测，仍为目视代证，绑骨后须补 `run.py raw finger_count -- <绑定.blend> --side both` 复核",
-    "`常服` 其余三版未签：`v4` 原版（1 处真扎入 20.4mm + 4 处外凸）、`v1` 原版（4 处真扎入 26.5mm + 6 处外凸）、`v2` 原版（3 处外凸 38.7mm）结构三项虽放行但几何层仍 BLOCKED；`v3` 原版为 6 处簇状真扎入，按「簇状修不掉」判据不烧配额",
-    "`常服` v4-腰裙带重试的代价：绕向反常 92→173、可疑件 6→8、5–20mm 中档 283→339（最深 15.9mm）、面 +13%；目检图见资产 `常服/缺陷图/v4-重试-可疑件.png/`（红边集中在裙摆荷叶边与发片，薄壳常态）"
+    "`常服` 基准版＝**v3-重试2**（v3 原版第 2 次局部重试，选区 world y0.74–0.86 肩胸带）：`g1gate --require-structure --accept-struct` 判 PASS_WITH_LIMITS，几何层 ≥20mm 双向 0 处（真扎入 6→0、外凸 0）、最大件占比 27.3% 过 60% 硬线、埋入薄片 0 对。基准版＝当前批次加工起点，非最终版、非最优版（docs/717 / docs/148）",
+    "`常服` 签收代证：`STRUCT_PARTS_PRESENT`（双眼带虹膜+张口、发夹、双马尾结、荷叶领上衣+胸前系带、裙+荷叶边、白袜+运动鞋）、`STRUCT_HAND_SPLIT`（L/R 掌心 5 指分离清晰）按人工签字放行；`STRUCT_HAND_COUNT` 白模阶段机器不可测，仍为目视代证，绑骨后须补 `run.py raw finger_count -- <绑定.blend> --side both` 复核",
+    "`常服` v3 三枪连掷结论：第 1 枪清掉 6 处簇状真扎入（留 1 对埋入薄片）、第 2 枪埋入薄片清零且非流形 165→124（当前基准版）、**第 3 枪为负结果**（碎件 61→80、非流形 124→569、绕向 45→248、面数 +8.7%）。同一带连掷上限按 2 枪算",
+    "`常服` 原版与 v4 原版 / v1 原版 / v2 原版均未签：`v3` 原版为 6 处簇状真扎入（26.1mm，y0.781–0.794，已由窄带重掷修掉）、`v4` 原版（1 处真扎入 20.4mm + 4 处外凸）、`v1` 原版（4 处真扎入 26.5mm + 6 处外凸）、`v2` 原版（3 处外凸 38.7mm）几何层仍 BLOCKED",
+    "`常服` 旧基准版 `v4-腰裙带重试` 降为备选（几何层同为 ≥20mm 双向 0，但最大件 59.3%、中档 339、绕向 173、非流形 881、埋入 5 对显著 3，各线均劣于 v3-重试2；仅边界边 4,711 优于 5,326）"
   ],
   "geometry": {
     "vertices": 26919,
@@ -157,13 +158,67 @@
         "max_part_pct": 59.3,
         "nonmanifold_edges": 881,
         "note": "`常服` 基准版（已签收）；对照：v4 原版 1 处真扎入 + 4 处外凸、v1 原版 4 处真扎入 + 6 处外凸，均 BLOCKED"
+      },
+      "常服-v3-重试2": {
+        "verdict": "PASS_WITH_LIMITS",
+        "outfit": "常服",
+        "src_sha256": "36613fe706b609c1",
+        "report": "_rigcheck/reports/g1gate/永不枯萎的世界与终焉之花-雪菜/雪菜-常服-v3-重试2_签收_g1gate.json",
+        "pen_ge20mm": 0,
+        "out_ge20mm": 0,
+        "mid_5_20mm": 123,
+        "deepest_mid_mm": 16.9,
+        "buried_sheet": "0 对",
+        "components": 61,
+        "nonmanifold_edges": 124,
+        "flip_edges": 45,
+        "boundary_edges": 5326,
+        "suspect": 5,
+        "max_part_pct": 27.3,
+        "note": "常服新基准版（v3 三枪连掷的第 2 枪）；结构三项人工签字放行；绑骨后须补 finger_count"
+      },
+      "常服-v3-重试": {
+        "verdict": "PASS_WITH_LIMITS",
+        "outfit": "常服",
+        "src_sha256": "c0ca2f32ee1f45ba",
+        "report": "_rigcheck/reports/g1gate/永不枯萎的世界与终焉之花-雪菜/雪菜-常服-v3-重试_签收_g1gate.json",
+        "pen_ge20mm": 0,
+        "out_ge20mm": 0,
+        "mid_5_20mm": 115,
+        "deepest_mid_mm": 16.1,
+        "buried_sheet": "1 对（显著 0）",
+        "components": 66,
+        "nonmanifold_edges": 165,
+        "flip_edges": 48,
+        "boundary_edges": 5327,
+        "suspect": 6,
+        "max_part_pct": 29.2,
+        "note": "常服 v3 第 1 枪；簇状真扎入 6→0，但留 1 对埋入薄片；备选"
+      },
+      "常服-v3-重试3": {
+        "verdict": "几何层 PASS_WITH_LIMITS；整体 BLOCKED（结构三项未签字）",
+        "outfit": "常服",
+        "src_sha256": "9264f8d887e1965c",
+        "report": "_rigcheck/reports/g1gate/永不枯萎的世界与终焉之花-雪菜/雪菜-常服-v3-重试3_g1gate.json",
+        "pen_ge20mm": 0,
+        "out_ge20mm": 0,
+        "mid_5_20mm": 152,
+        "deepest_mid_mm": 17.3,
+        "buried_sheet": "1 对（显著 0）",
+        "components": 80,
+        "nonmanifold_edges": 569,
+        "flip_edges": 248,
+        "boundary_edges": 3401,
+        "suspect": 9,
+        "max_part_pct": 16.2,
+        "note": "负结果：同一带连掷第 3 枪，碎件 61→80、非流形 124→569、绕向 45→248、面数 +8.7%；不作候选"
       }
     }
   },
   "status": "PASS_WITH_LIMITS",
   "reasons": [
     "`休闲裙` G1 白模几何层过闸（≥20mm 真穿透 0 处）且结构层三项经人工签字放行，可进 G2 分支（A 整模 UV / B 拆分补全）",
-    "`常服` G1 白模几何层过闸（v4-腰裙带重试，≥20mm 双向 0 处、最大件 59.3% 过线）且结构层三项经人工签字放行，可进 G2 分支",
+    "`常服` G1 白模几何层过闸（v3-重试2，≥20mm 双向 0 处、最大件 27.3% 过线、埋入薄片 0 对）且结构层三项经人工签字放行，可进 G2 分支",
     "`蛋糕店员` / `睡衣` 两套服装 G1 尚未过闸与签收"
   ],
   "refs": {
