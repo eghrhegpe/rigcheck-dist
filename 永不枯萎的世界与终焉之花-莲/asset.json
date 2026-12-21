@@ -8,16 +8,16 @@
     "blend": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.blend",
     "glb": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.glb",
     "blend_mb": 3.6,
-    "glb_mb": 9.8,
+    "glb_mb": 10.3,
     "vrm": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.vrm.glb",
     "vrm_mb": 9.8,
     "vrm_sha": "900a1714964bfbc6ee137a111ae0578d3798a82c77068b42255724a79f4543d1",
-    "sha_stamped": "2026-12-12T08:21:17+08:00",
+    "sha_stamped": "2026-12-20T02:11:40+08:00",
     "stage": "S4",
     "use_tier": "fixed_outfit",
     "blend_sha": "c4aabfdac5d6d3d87f4b78e9d48d31bbe2a880ebcb71c571df2a47d0ae82df0c",
     "glb_sha": "4a5634eb1a34a369befee04735e736da0f7e201d26c77c2412c0762e54118747",
-    "sha_src": "freeze",
+    "sha_src": "relink",
     "primary_outfit": "常服",
     "outfits": {
       "常服": {
@@ -2336,5 +2336,219 @@
       "拆件现测 SPLIT_FAIL_REGEN：基准件为单体网格；zone_split 试拆 8 件（head 28152 / body 5779 / leg 4575+4444 / hip 3789 / other 4380 / arm 2158+2173）仍卡 G2（head 51%）与 G3（UV 62883 格跨件，单图集）",
       "六条 clip（v20）：walk p99 1.224 GATE（软膝 52°）、run 1.295 GATE（78°）、idle 1.045、turn smax 1.75/p99 1.188、jump 1.88/1.248、stance 1.57/1.178，全部 ik_fail=0"
     ]
+  },
+  "pose_evidences": {
+    "ren_uniform": {
+      "schema": "pose_evidence_v1",
+      "tool_rev": 2,
+      "generated_at": "2026-12-21T13:06:49",
+      "asset": {
+        "id": "ren_uniform",
+        "label": "莲-常服v24",
+        "dir": "永不枯萎的世界与终焉之花-莲",
+        "version": {
+          "source_file": "莲-常服-绑定基线v24.blend",
+          "source_sha256": "c4aabfdac5d6d3d87f4b78e9d48d31bbe2a880ebcb71c571df2a47d0ae82df0c",
+          "source_kind": "blend",
+          "geo_hash": "66bf2c4b2335518a"
+        }
+      },
+      "formal": {
+        "verdict": "OK",
+        "raw": "OK",
+        "is_formal_authority": true,
+        "worst": {
+          "skin": null,
+          "hair": null,
+          "cloth": {
+            "p999": 1.54,
+            "max": 1.818,
+            "part": "tripo_part_0"
+          }
+        }
+      },
+      "shadow": {
+        "enabled": true,
+        "observation_only": true,
+        "mode": "risk",
+        "verdict_shadow": "OK",
+        "new_class_fail": [],
+        "delta_p999": {
+          "skin": null,
+          "hair": null,
+          "cloth": 0.0
+        },
+        "extra_poses": 12,
+        "extra_cells": 12,
+        "poses_scanned": 60,
+        "elapsed_s": 1.472,
+        "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+      },
+      "localization": [
+        {
+          "part": "tripo_part_0",
+          "class": "cloth",
+          "p999": 1.54,
+          "spike_rate": 0.0,
+          "bone": "DEF-thigh.L",
+          "deg": 60.0,
+          "deg_z": 60,
+          "target": {
+            "schema": "pose_localization_v1",
+            "space": "gltf_yup_world",
+            "mesh_id": "tripo_part_0",
+            "mesh_source_hash": "ad667bbcd8c643733689638226977d6eb5e9483a47cbf869770250f71889addd",
+            "mesh_scope_source_hash": "374218319f052c6ff80c588c860b56ee7d03b06cd73a79ce9b22e8a58fe3cd81",
+            "face_order_hash": "e4b45a7250ac5f5b0fae4d0feed2dab0fcd3648ec041718be0e097ff01a4e871",
+            "vertex_offset": 0,
+            "vertex_count": 77462,
+            "vertex_ids": [
+              36186,
+              36192
+            ],
+            "face_ids": [
+              38767,
+              38769
+            ],
+            "bone": "DEF-thigh.L",
+            "pose_deg": 60.0,
+            "mesh_part": "clothing",
+            "class": "cloth"
+          }
+        }
+      ],
+      "localization_target_coverage": {
+        "rows": 1,
+        "with_target": 1,
+        "rate": 1.0
+      },
+      "shadow_localization": [
+        {
+          "part": "tripo_part_0",
+          "class": "cloth",
+          "p999": 1.54,
+          "max": 1.818,
+          "bone": "DEF-thigh.L",
+          "x": 60.0,
+          "z": 60
+        }
+      ],
+      "isolation": {
+        "formal_equal_when_shadow_on": true,
+        "shadow_never_changes_formal_verdict": true,
+        "layers": [
+          "formal",
+          "shadow",
+          "localization",
+          "shadow_localization"
+        ]
+      }
+    }
+  },
+  "pose_evidence": {
+    "schema": "pose_evidence_v1",
+    "tool_rev": 2,
+    "generated_at": "2026-12-21T13:06:49",
+    "asset": {
+      "id": "ren_uniform",
+      "label": "莲-常服v24",
+      "dir": "永不枯萎的世界与终焉之花-莲",
+      "version": {
+        "source_file": "莲-常服-绑定基线v24.blend",
+        "source_sha256": "c4aabfdac5d6d3d87f4b78e9d48d31bbe2a880ebcb71c571df2a47d0ae82df0c",
+        "source_kind": "blend",
+        "geo_hash": "66bf2c4b2335518a"
+      }
+    },
+    "formal": {
+      "verdict": "OK",
+      "raw": "OK",
+      "is_formal_authority": true,
+      "worst": {
+        "skin": null,
+        "hair": null,
+        "cloth": {
+          "p999": 1.54,
+          "max": 1.818,
+          "part": "tripo_part_0"
+        }
+      }
+    },
+    "shadow": {
+      "enabled": true,
+      "observation_only": true,
+      "mode": "risk",
+      "verdict_shadow": "OK",
+      "new_class_fail": [],
+      "delta_p999": {
+        "skin": null,
+        "hair": null,
+        "cloth": 0.0
+      },
+      "extra_poses": 12,
+      "extra_cells": 12,
+      "poses_scanned": 60,
+      "elapsed_s": 1.472,
+      "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+    },
+    "localization": [
+      {
+        "part": "tripo_part_0",
+        "class": "cloth",
+        "p999": 1.54,
+        "spike_rate": 0.0,
+        "bone": "DEF-thigh.L",
+        "deg": 60.0,
+        "deg_z": 60,
+        "target": {
+          "schema": "pose_localization_v1",
+          "space": "gltf_yup_world",
+          "mesh_id": "tripo_part_0",
+          "mesh_source_hash": "ad667bbcd8c643733689638226977d6eb5e9483a47cbf869770250f71889addd",
+          "mesh_scope_source_hash": "374218319f052c6ff80c588c860b56ee7d03b06cd73a79ce9b22e8a58fe3cd81",
+          "face_order_hash": "e4b45a7250ac5f5b0fae4d0feed2dab0fcd3648ec041718be0e097ff01a4e871",
+          "vertex_offset": 0,
+          "vertex_count": 77462,
+          "vertex_ids": [
+            36186,
+            36192
+          ],
+          "face_ids": [
+            38767,
+            38769
+          ],
+          "bone": "DEF-thigh.L",
+          "pose_deg": 60.0,
+          "mesh_part": "clothing",
+          "class": "cloth"
+        }
+      }
+    ],
+    "localization_target_coverage": {
+      "rows": 1,
+      "with_target": 1,
+      "rate": 1.0
+    },
+    "shadow_localization": [
+      {
+        "part": "tripo_part_0",
+        "class": "cloth",
+        "p999": 1.54,
+        "max": 1.818,
+        "bone": "DEF-thigh.L",
+        "x": 60.0,
+        "z": 60
+      }
+    ],
+    "isolation": {
+      "formal_equal_when_shadow_on": true,
+      "shadow_never_changes_formal_verdict": true,
+      "layers": [
+        "formal",
+        "shadow",
+        "localization",
+        "shadow_localization"
+      ]
+    }
   }
 }

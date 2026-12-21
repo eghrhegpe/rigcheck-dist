@@ -972,5 +972,219 @@
     }
    }
   }
+ },
+ "pose_evidences": {
+  "moko_uniform": {
+   "schema": "pose_evidence_v1",
+   "tool_rev": 2,
+   "generated_at": "2026-12-21T15:34:34",
+   "asset": {
+    "id": "moko_uniform",
+    "label": "茉子-制服",
+    "dir": "千恋万花-常陆茉子",
+    "version": {
+     "source_file": "matsuri_tripo_animated.blend",
+     "source_sha256": "2db98d1e41997aee13776da0d0af46f96b50a4d2b57273769cc2b644ee6b6ea6",
+     "source_kind": "blend",
+     "geo_hash": "3b511ed1831ff546"
+    }
+   },
+   "formal": {
+    "verdict": "FAIL SKIN",
+    "raw": "FAIL SKIN",
+    "is_formal_authority": true,
+    "worst": {
+     "skin": {
+      "p999": 45.963,
+      "max": 80.805,
+      "part": "Matsuri_Tripo_Body"
+     },
+     "hair": null,
+     "cloth": null
+    }
+   },
+   "shadow": {
+    "enabled": true,
+    "observation_only": true,
+    "mode": "risk",
+    "verdict_shadow": "FAIL SKIN",
+    "new_class_fail": [],
+    "delta_p999": {
+     "skin": 0.0,
+     "hair": null,
+     "cloth": null
+    },
+    "extra_poses": 12,
+    "extra_cells": 12,
+    "poses_scanned": 72,
+    "elapsed_s": 1.255,
+    "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+   },
+   "localization": [
+    {
+     "part": "Matsuri_Tripo_Body",
+     "class": "skin",
+     "p999": 45.963,
+     "spike_rate": 0.01688,
+     "bone": "DEF-forearm.R",
+     "deg": -60.0,
+     "deg_z": -60,
+     "target": {
+      "schema": "pose_localization_v1",
+      "space": "gltf_yup_world",
+      "mesh_id": "Matsuri_Tripo_Body",
+      "mesh_source_hash": "b9a6430a88cbf704ead9310f2bf7731b38f1a98517026f0978060b834879358e",
+      "mesh_scope_source_hash": "60f24a7f488cb7c841ba2170fcd02d3d26fb1aee2052219cf6099b3db227c018",
+      "face_order_hash": "fa5c1f25d3f192e6a9c13e63f1cecbf182df70da4aa98993f17848f71c66aa3a",
+      "vertex_offset": 0,
+      "vertex_count": 25817,
+      "vertex_ids": [
+       20227,
+       20231
+      ],
+      "face_ids": [
+       22749,
+       45262
+      ],
+      "bone": "DEF-forearm.R",
+      "pose_deg": -60.0,
+      "mesh_part": "accessories",
+      "class": "skin"
+     }
+    }
+   ],
+   "localization_target_coverage": {
+    "rows": 1,
+    "with_target": 1,
+    "rate": 1.0
+   },
+   "shadow_localization": [
+    {
+     "part": "Matsuri_Tripo_Body",
+     "class": "skin",
+     "p999": 45.963,
+     "max": 80.805,
+     "bone": "DEF-forearm.R",
+     "x": -60.0,
+     "z": -60
+    }
+   ],
+   "isolation": {
+    "formal_equal_when_shadow_on": true,
+    "shadow_never_changes_formal_verdict": true,
+    "layers": [
+     "formal",
+     "shadow",
+     "localization",
+     "shadow_localization"
+    ]
+   }
+  }
+ },
+ "pose_evidence": {
+  "schema": "pose_evidence_v1",
+  "tool_rev": 2,
+  "generated_at": "2026-12-21T15:34:34",
+  "asset": {
+   "id": "moko_uniform",
+   "label": "茉子-制服",
+   "dir": "千恋万花-常陆茉子",
+   "version": {
+    "source_file": "matsuri_tripo_animated.blend",
+    "source_sha256": "2db98d1e41997aee13776da0d0af46f96b50a4d2b57273769cc2b644ee6b6ea6",
+    "source_kind": "blend",
+    "geo_hash": "3b511ed1831ff546"
+   }
+  },
+  "formal": {
+   "verdict": "FAIL SKIN",
+   "raw": "FAIL SKIN",
+   "is_formal_authority": true,
+   "worst": {
+    "skin": {
+     "p999": 45.963,
+     "max": 80.805,
+     "part": "Matsuri_Tripo_Body"
+    },
+    "hair": null,
+    "cloth": null
+   }
+  },
+  "shadow": {
+   "enabled": true,
+   "observation_only": true,
+   "mode": "risk",
+   "verdict_shadow": "FAIL SKIN",
+   "new_class_fail": [],
+   "delta_p999": {
+    "skin": 0.0,
+    "hair": null,
+    "cloth": null
+   },
+   "extra_poses": 12,
+   "extra_cells": 12,
+   "poses_scanned": 72,
+   "elapsed_s": 1.255,
+   "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+  },
+  "localization": [
+   {
+    "part": "Matsuri_Tripo_Body",
+    "class": "skin",
+    "p999": 45.963,
+    "spike_rate": 0.01688,
+    "bone": "DEF-forearm.R",
+    "deg": -60.0,
+    "deg_z": -60,
+    "target": {
+     "schema": "pose_localization_v1",
+     "space": "gltf_yup_world",
+     "mesh_id": "Matsuri_Tripo_Body",
+     "mesh_source_hash": "b9a6430a88cbf704ead9310f2bf7731b38f1a98517026f0978060b834879358e",
+     "mesh_scope_source_hash": "60f24a7f488cb7c841ba2170fcd02d3d26fb1aee2052219cf6099b3db227c018",
+     "face_order_hash": "fa5c1f25d3f192e6a9c13e63f1cecbf182df70da4aa98993f17848f71c66aa3a",
+     "vertex_offset": 0,
+     "vertex_count": 25817,
+     "vertex_ids": [
+      20227,
+      20231
+     ],
+     "face_ids": [
+      22749,
+      45262
+     ],
+     "bone": "DEF-forearm.R",
+     "pose_deg": -60.0,
+     "mesh_part": "accessories",
+     "class": "skin"
+    }
+   }
+  ],
+  "localization_target_coverage": {
+   "rows": 1,
+   "with_target": 1,
+   "rate": 1.0
+  },
+  "shadow_localization": [
+   {
+    "part": "Matsuri_Tripo_Body",
+    "class": "skin",
+    "p999": 45.963,
+    "max": 80.805,
+    "bone": "DEF-forearm.R",
+    "x": -60.0,
+    "z": -60
+   }
+  ],
+  "isolation": {
+   "formal_equal_when_shadow_on": true,
+   "shadow_never_changes_formal_verdict": true,
+   "layers": [
+    "formal",
+    "shadow",
+    "localization",
+    "shadow_localization"
+   ]
+  }
  }
 }

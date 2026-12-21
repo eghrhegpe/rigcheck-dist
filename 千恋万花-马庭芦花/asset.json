@@ -338,5 +338,219 @@
       ]
     }
   },
-  "status": "PASS_WITH_LIMITS"
+  "status": "PASS_WITH_LIMITS",
+  "pose_evidences": {
+    "luhua_private": {
+      "schema": "pose_evidence_v1",
+      "tool_rev": 2,
+      "generated_at": "2026-12-21T15:34:34",
+      "asset": {
+        "id": "luhua_private",
+        "label": "芦花-私服",
+        "dir": "千恋万花-马庭芦花",
+        "version": {
+          "source_file": "luhua_sym_animated.blend",
+          "source_sha256": "2d3e438c7ebb5750e39166325d0028d7fa0b20cbd9f576b9e74ef69bb2ed9230",
+          "source_kind": "blend",
+          "geo_hash": "a1654d00ec9c90fb"
+        }
+      },
+      "formal": {
+        "verdict": "FAIL SKIN",
+        "raw": "FAIL SKIN",
+        "is_formal_authority": true,
+        "worst": {
+          "skin": {
+            "p999": 3.208,
+            "max": 3.799,
+            "part": "Body"
+          },
+          "hair": null,
+          "cloth": null
+        }
+      },
+      "shadow": {
+        "enabled": true,
+        "observation_only": true,
+        "mode": "risk",
+        "verdict_shadow": "FAIL SKIN",
+        "new_class_fail": [],
+        "delta_p999": {
+          "skin": 0.0,
+          "hair": null,
+          "cloth": null
+        },
+        "extra_poses": 12,
+        "extra_cells": 12,
+        "poses_scanned": 72,
+        "elapsed_s": 1.537,
+        "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+      },
+      "localization": [
+        {
+          "part": "Body",
+          "class": "skin",
+          "p999": 3.208,
+          "spike_rate": 0.00168,
+          "bone": "DEF-spine.005",
+          "deg": -60.0,
+          "deg_z": 60,
+          "target": {
+            "schema": "pose_localization_v1",
+            "space": "gltf_yup_world",
+            "mesh_id": "Body",
+            "mesh_source_hash": "6ddb1d64921b3fbc16b63f45e3c8d98d524aec9a87373a0d373730861c1c4b20",
+            "mesh_scope_source_hash": "aa834ffd257d62c90fb652f1878a018c53af362a780e5bf0c1786e5360f27e48",
+            "face_order_hash": "01594b8d5a397b37b65f53ca76aa589672283f8511482974b113cf5178125b9b",
+            "vertex_offset": 0,
+            "vertex_count": 27196,
+            "vertex_ids": [
+              15779,
+              15780
+            ],
+            "face_ids": [
+              30081,
+              30082
+            ],
+            "bone": "DEF-spine.005",
+            "pose_deg": -60.0,
+            "mesh_part": "accessories",
+            "class": "skin"
+          }
+        }
+      ],
+      "localization_target_coverage": {
+        "rows": 1,
+        "with_target": 1,
+        "rate": 1.0
+      },
+      "shadow_localization": [
+        {
+          "part": "Body",
+          "class": "skin",
+          "p999": 3.208,
+          "max": 3.799,
+          "bone": "DEF-spine.005",
+          "x": -60.0,
+          "z": 60
+        }
+      ],
+      "isolation": {
+        "formal_equal_when_shadow_on": true,
+        "shadow_never_changes_formal_verdict": true,
+        "layers": [
+          "formal",
+          "shadow",
+          "localization",
+          "shadow_localization"
+        ]
+      }
+    }
+  },
+  "pose_evidence": {
+    "schema": "pose_evidence_v1",
+    "tool_rev": 2,
+    "generated_at": "2026-12-21T15:34:34",
+    "asset": {
+      "id": "luhua_private",
+      "label": "芦花-私服",
+      "dir": "千恋万花-马庭芦花",
+      "version": {
+        "source_file": "luhua_sym_animated.blend",
+        "source_sha256": "2d3e438c7ebb5750e39166325d0028d7fa0b20cbd9f576b9e74ef69bb2ed9230",
+        "source_kind": "blend",
+        "geo_hash": "a1654d00ec9c90fb"
+      }
+    },
+    "formal": {
+      "verdict": "FAIL SKIN",
+      "raw": "FAIL SKIN",
+      "is_formal_authority": true,
+      "worst": {
+        "skin": {
+          "p999": 3.208,
+          "max": 3.799,
+          "part": "Body"
+        },
+        "hair": null,
+        "cloth": null
+      }
+    },
+    "shadow": {
+      "enabled": true,
+      "observation_only": true,
+      "mode": "risk",
+      "verdict_shadow": "FAIL SKIN",
+      "new_class_fail": [],
+      "delta_p999": {
+        "skin": 0.0,
+        "hair": null,
+        "cloth": null
+      },
+      "extra_poses": 12,
+      "extra_cells": 12,
+      "poses_scanned": 72,
+      "elapsed_s": 1.537,
+      "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+    },
+    "localization": [
+      {
+        "part": "Body",
+        "class": "skin",
+        "p999": 3.208,
+        "spike_rate": 0.00168,
+        "bone": "DEF-spine.005",
+        "deg": -60.0,
+        "deg_z": 60,
+        "target": {
+          "schema": "pose_localization_v1",
+          "space": "gltf_yup_world",
+          "mesh_id": "Body",
+          "mesh_source_hash": "6ddb1d64921b3fbc16b63f45e3c8d98d524aec9a87373a0d373730861c1c4b20",
+          "mesh_scope_source_hash": "aa834ffd257d62c90fb652f1878a018c53af362a780e5bf0c1786e5360f27e48",
+          "face_order_hash": "01594b8d5a397b37b65f53ca76aa589672283f8511482974b113cf5178125b9b",
+          "vertex_offset": 0,
+          "vertex_count": 27196,
+          "vertex_ids": [
+            15779,
+            15780
+          ],
+          "face_ids": [
+            30081,
+            30082
+          ],
+          "bone": "DEF-spine.005",
+          "pose_deg": -60.0,
+          "mesh_part": "accessories",
+          "class": "skin"
+        }
+      }
+    ],
+    "localization_target_coverage": {
+      "rows": 1,
+      "with_target": 1,
+      "rate": 1.0
+    },
+    "shadow_localization": [
+      {
+        "part": "Body",
+        "class": "skin",
+        "p999": 3.208,
+        "max": 3.799,
+        "bone": "DEF-spine.005",
+        "x": -60.0,
+        "z": 60
+      }
+    ],
+    "isolation": {
+      "formal_equal_when_shadow_on": true,
+      "shadow_never_changes_formal_verdict": true,
+      "layers": [
+        "formal",
+        "shadow",
+        "localization",
+        "shadow_localization"
+      ]
+    }
+  }
 }

@@ -1365,5 +1365,219 @@
   "reasons": [
     "文件自带动作本身超线：walk_cycle 帧 36 达 23mm（gate 10.5mm）",
     "形变超线：152 个单骨姿态超 gate，明细见 checks.deform_probe"
-  ]
+  ],
+  "pose_evidences": {
+    "koharu_private": {
+      "schema": "pose_evidence_v1",
+      "tool_rev": 2,
+      "generated_at": "2026-12-21T15:34:34",
+      "asset": {
+        "id": "koharu_private",
+        "label": "小春-私服",
+        "dir": "千恋万花-鞍马小春",
+        "version": {
+          "source_file": "koharu_tripo_refit_final_anim.blend",
+          "source_sha256": "fd24430fc211ee0645c2e9db0fe0aeded93fe179913fd9432637cba729a21b39",
+          "source_kind": "blend",
+          "geo_hash": "aa58ef71d71e7f8d"
+        }
+      },
+      "formal": {
+        "verdict": "FAIL SKIN",
+        "raw": "FAIL SKIN",
+        "is_formal_authority": true,
+        "worst": {
+          "skin": {
+            "p999": 3.204,
+            "max": 11.597,
+            "part": "Koharu_Refit_Body"
+          },
+          "hair": null,
+          "cloth": null
+        }
+      },
+      "shadow": {
+        "enabled": true,
+        "observation_only": true,
+        "mode": "risk",
+        "verdict_shadow": "FAIL SKIN",
+        "new_class_fail": [],
+        "delta_p999": {
+          "skin": 0.0,
+          "hair": null,
+          "cloth": null
+        },
+        "extra_poses": 12,
+        "extra_cells": 12,
+        "poses_scanned": 72,
+        "elapsed_s": 1.237,
+        "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+      },
+      "localization": [
+        {
+          "part": "Koharu_Refit_Body",
+          "class": "skin",
+          "p999": 3.204,
+          "spike_rate": 0.00178,
+          "bone": "DEF-spine.005",
+          "deg": -60.0,
+          "deg_z": -60,
+          "target": {
+            "schema": "pose_localization_v1",
+            "space": "gltf_yup_world",
+            "mesh_id": "Koharu_Refit_Body",
+            "mesh_source_hash": "48483903ac4d47fb739cbfef028e1c7522e17439c15996fe8259d3b6e7acf953",
+            "mesh_scope_source_hash": "5840e444e9cc6151693977b16652b18b4f387df5462dbbb936d77269876065c3",
+            "face_order_hash": "3bad3710114f79fe5dfe4fe1325c911aa7bf039a456e3643a57bbefc53b42810",
+            "vertex_offset": 0,
+            "vertex_count": 29912,
+            "vertex_ids": [
+              17183,
+              17201
+            ],
+            "face_ids": [
+              26588,
+              27296
+            ],
+            "bone": "DEF-spine.005",
+            "pose_deg": -60.0,
+            "mesh_part": "body",
+            "class": "skin"
+          }
+        }
+      ],
+      "localization_target_coverage": {
+        "rows": 1,
+        "with_target": 1,
+        "rate": 1.0
+      },
+      "shadow_localization": [
+        {
+          "part": "Koharu_Refit_Body",
+          "class": "skin",
+          "p999": 3.204,
+          "max": 11.597,
+          "bone": "DEF-spine.005",
+          "x": -60.0,
+          "z": -60
+        }
+      ],
+      "isolation": {
+        "formal_equal_when_shadow_on": true,
+        "shadow_never_changes_formal_verdict": true,
+        "layers": [
+          "formal",
+          "shadow",
+          "localization",
+          "shadow_localization"
+        ]
+      }
+    }
+  },
+  "pose_evidence": {
+    "schema": "pose_evidence_v1",
+    "tool_rev": 2,
+    "generated_at": "2026-12-21T15:34:34",
+    "asset": {
+      "id": "koharu_private",
+      "label": "小春-私服",
+      "dir": "千恋万花-鞍马小春",
+      "version": {
+        "source_file": "koharu_tripo_refit_final_anim.blend",
+        "source_sha256": "fd24430fc211ee0645c2e9db0fe0aeded93fe179913fd9432637cba729a21b39",
+        "source_kind": "blend",
+        "geo_hash": "aa58ef71d71e7f8d"
+      }
+    },
+    "formal": {
+      "verdict": "FAIL SKIN",
+      "raw": "FAIL SKIN",
+      "is_formal_authority": true,
+      "worst": {
+        "skin": {
+          "p999": 3.204,
+          "max": 11.597,
+          "part": "Koharu_Refit_Body"
+        },
+        "hair": null,
+        "cloth": null
+      }
+    },
+    "shadow": {
+      "enabled": true,
+      "observation_only": true,
+      "mode": "risk",
+      "verdict_shadow": "FAIL SKIN",
+      "new_class_fail": [],
+      "delta_p999": {
+        "skin": 0.0,
+        "hair": null,
+        "cloth": null
+      },
+      "extra_poses": 12,
+      "extra_cells": 12,
+      "poses_scanned": 72,
+      "elapsed_s": 1.237,
+      "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+    },
+    "localization": [
+      {
+        "part": "Koharu_Refit_Body",
+        "class": "skin",
+        "p999": 3.204,
+        "spike_rate": 0.00178,
+        "bone": "DEF-spine.005",
+        "deg": -60.0,
+        "deg_z": -60,
+        "target": {
+          "schema": "pose_localization_v1",
+          "space": "gltf_yup_world",
+          "mesh_id": "Koharu_Refit_Body",
+          "mesh_source_hash": "48483903ac4d47fb739cbfef028e1c7522e17439c15996fe8259d3b6e7acf953",
+          "mesh_scope_source_hash": "5840e444e9cc6151693977b16652b18b4f387df5462dbbb936d77269876065c3",
+          "face_order_hash": "3bad3710114f79fe5dfe4fe1325c911aa7bf039a456e3643a57bbefc53b42810",
+          "vertex_offset": 0,
+          "vertex_count": 29912,
+          "vertex_ids": [
+            17183,
+            17201
+          ],
+          "face_ids": [
+            26588,
+            27296
+          ],
+          "bone": "DEF-spine.005",
+          "pose_deg": -60.0,
+          "mesh_part": "body",
+          "class": "skin"
+        }
+      }
+    ],
+    "localization_target_coverage": {
+      "rows": 1,
+      "with_target": 1,
+      "rate": 1.0
+    },
+    "shadow_localization": [
+      {
+        "part": "Koharu_Refit_Body",
+        "class": "skin",
+        "p999": 3.204,
+        "max": 11.597,
+        "bone": "DEF-spine.005",
+        "x": -60.0,
+        "z": -60
+      }
+    ],
+    "isolation": {
+      "formal_equal_when_shadow_on": true,
+      "shadow_never_changes_formal_verdict": true,
+      "layers": [
+        "formal",
+        "shadow",
+        "localization",
+        "shadow_localization"
+      ]
+    }
+  }
 }

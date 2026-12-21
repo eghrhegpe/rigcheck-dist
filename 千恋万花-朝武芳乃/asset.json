@@ -1037,5 +1037,219 @@
  "status": "PASS_WITH_LIMITS",
  "reasons": [
   "文件自带动作本身超线：angry_01_retarget 帧 53 达 21mm（gate 9.0mm）"
- ]
+ ],
+ "pose_evidences": {
+  "fangnai_school": {
+   "schema": "pose_evidence_v1",
+   "tool_rev": 2,
+   "generated_at": "2026-12-21T15:34:33",
+   "asset": {
+    "id": "fangnai_school",
+    "label": "芳乃-校服",
+    "dir": "千恋万花-朝武芳乃",
+    "version": {
+     "source_file": "fangnai_sym_animated.blend",
+     "source_sha256": "e82b9c21a0e5a279cf9e51f233bd842085eea69c01c508b9db4ac60205271076",
+     "source_kind": "blend",
+     "geo_hash": "bd5960358695eff1"
+    }
+   },
+   "formal": {
+    "verdict": "FAIL SKIN",
+    "raw": "FAIL SKIN",
+    "is_formal_authority": true,
+    "worst": {
+     "skin": {
+      "p999": 3.51,
+      "max": 4.366,
+      "part": "Fangnai_Sym_Body"
+     },
+     "hair": null,
+     "cloth": null
+    }
+   },
+   "shadow": {
+    "enabled": true,
+    "observation_only": true,
+    "mode": "risk",
+    "verdict_shadow": "FAIL SKIN",
+    "new_class_fail": [],
+    "delta_p999": {
+     "skin": 0.0,
+     "hair": null,
+     "cloth": null
+    },
+    "extra_poses": 12,
+    "extra_cells": 12,
+    "poses_scanned": 72,
+    "elapsed_s": 1.632,
+    "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+   },
+   "localization": [
+    {
+     "part": "Fangnai_Sym_Body",
+     "class": "skin",
+     "p999": 3.51,
+     "spike_rate": 0.00261,
+     "bone": "DEF-spine.005",
+     "deg": -60.0,
+     "deg_z": 60,
+     "target": {
+      "schema": "pose_localization_v1",
+      "space": "gltf_yup_world",
+      "mesh_id": "Fangnai_Sym_Body",
+      "mesh_source_hash": "8eb3b873f36c35b36dfd454113fe5d9560ec34293efe6ebf9b9b878c320864ac",
+      "mesh_scope_source_hash": "4b2f14e2bbe39b50cfcebb1629b985157a02a785e8ec8dc6ed23a0d8acacc955",
+      "face_order_hash": "5a2e53332ee89a6fbb70f1faa1332e576bf6763c5c3a3b3c3d50862da8da624a",
+      "vertex_offset": 0,
+      "vertex_count": 25966,
+      "vertex_ids": [
+       18889,
+       18891
+      ],
+      "face_ids": [
+       34811,
+       34812
+      ],
+      "bone": "DEF-spine.005",
+      "pose_deg": -60.0,
+      "mesh_part": "accessories",
+      "class": "skin"
+     }
+    }
+   ],
+   "localization_target_coverage": {
+    "rows": 1,
+    "with_target": 1,
+    "rate": 1.0
+   },
+   "shadow_localization": [
+    {
+     "part": "Fangnai_Sym_Body",
+     "class": "skin",
+     "p999": 3.51,
+     "max": 4.366,
+     "bone": "DEF-spine.005",
+     "x": -60.0,
+     "z": 60
+    }
+   ],
+   "isolation": {
+    "formal_equal_when_shadow_on": true,
+    "shadow_never_changes_formal_verdict": true,
+    "layers": [
+     "formal",
+     "shadow",
+     "localization",
+     "shadow_localization"
+    ]
+   }
+  }
+ },
+ "pose_evidence": {
+  "schema": "pose_evidence_v1",
+  "tool_rev": 2,
+  "generated_at": "2026-12-21T15:34:33",
+  "asset": {
+   "id": "fangnai_school",
+   "label": "芳乃-校服",
+   "dir": "千恋万花-朝武芳乃",
+   "version": {
+    "source_file": "fangnai_sym_animated.blend",
+    "source_sha256": "e82b9c21a0e5a279cf9e51f233bd842085eea69c01c508b9db4ac60205271076",
+    "source_kind": "blend",
+    "geo_hash": "bd5960358695eff1"
+   }
+  },
+  "formal": {
+   "verdict": "FAIL SKIN",
+   "raw": "FAIL SKIN",
+   "is_formal_authority": true,
+   "worst": {
+    "skin": {
+     "p999": 3.51,
+     "max": 4.366,
+     "part": "Fangnai_Sym_Body"
+    },
+    "hair": null,
+    "cloth": null
+   }
+  },
+  "shadow": {
+   "enabled": true,
+   "observation_only": true,
+   "mode": "risk",
+   "verdict_shadow": "FAIL SKIN",
+   "new_class_fail": [],
+   "delta_p999": {
+    "skin": 0.0,
+    "hair": null,
+    "cloth": null
+   },
+   "extra_poses": 12,
+   "extra_cells": 12,
+   "poses_scanned": 72,
+   "elapsed_s": 1.632,
+   "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+  },
+  "localization": [
+   {
+    "part": "Fangnai_Sym_Body",
+    "class": "skin",
+    "p999": 3.51,
+    "spike_rate": 0.00261,
+    "bone": "DEF-spine.005",
+    "deg": -60.0,
+    "deg_z": 60,
+    "target": {
+     "schema": "pose_localization_v1",
+     "space": "gltf_yup_world",
+     "mesh_id": "Fangnai_Sym_Body",
+     "mesh_source_hash": "8eb3b873f36c35b36dfd454113fe5d9560ec34293efe6ebf9b9b878c320864ac",
+     "mesh_scope_source_hash": "4b2f14e2bbe39b50cfcebb1629b985157a02a785e8ec8dc6ed23a0d8acacc955",
+     "face_order_hash": "5a2e53332ee89a6fbb70f1faa1332e576bf6763c5c3a3b3c3d50862da8da624a",
+     "vertex_offset": 0,
+     "vertex_count": 25966,
+     "vertex_ids": [
+      18889,
+      18891
+     ],
+     "face_ids": [
+      34811,
+      34812
+     ],
+     "bone": "DEF-spine.005",
+     "pose_deg": -60.0,
+     "mesh_part": "accessories",
+     "class": "skin"
+    }
+   }
+  ],
+  "localization_target_coverage": {
+   "rows": 1,
+   "with_target": 1,
+   "rate": 1.0
+  },
+  "shadow_localization": [
+   {
+    "part": "Fangnai_Sym_Body",
+    "class": "skin",
+    "p999": 3.51,
+    "max": 4.366,
+    "bone": "DEF-spine.005",
+    "x": -60.0,
+    "z": 60
+   }
+  ],
+  "isolation": {
+   "formal_equal_when_shadow_on": true,
+   "shadow_never_changes_formal_verdict": true,
+   "layers": [
+    "formal",
+    "shadow",
+    "localization",
+    "shadow_localization"
+   ]
+  }
+ }
 }
