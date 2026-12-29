@@ -227,41 +227,41 @@
       "常服": {
         "character_art": "常服/参考图/权威源立绘/雪菜-常服.png",
         "views": {
-          "front": "常服/参考图/三视图输入源/front.png",
-          "left": "常服/参考图/三视图输入源/left.png",
-          "right": "常服/参考图/三视图输入源/right.png",
-          "back": "常服/参考图/三视图输入源/back.png",
-          "tpose": "常服/参考图/三视图输入源/tpose.png"
+          "front": "常服/参考图/三视图输入源/front.jpg",
+          "left": "常服/参考图/三视图输入源/left.jpg",
+          "right": "常服/参考图/三视图输入源/right.jpg",
+          "back": "常服/参考图/三视图输入源/back.jpg",
+          "tpose": "常服/参考图/三视图输入源/tpose.jpg"
         }
       },
       "蛋糕店员": {
         "character_art": "蛋糕店员/参考图/权威源立绘/雪菜-蛋糕店员.png",
         "views": {
-          "front": "蛋糕店员/参考图/三视图输入源/front.png",
-          "left": "蛋糕店员/参考图/三视图输入源/left.png",
-          "right": "蛋糕店员/参考图/三视图输入源/right.png",
-          "back": "蛋糕店员/参考图/三视图输入源/back.png",
-          "tpose": "蛋糕店员/参考图/三视图输入源/tpose.png"
+          "front": "蛋糕店员/参考图/三视图输入源/front.jpg",
+          "left": "蛋糕店员/参考图/三视图输入源/left.jpg",
+          "right": "蛋糕店员/参考图/三视图输入源/right.jpg",
+          "back": "蛋糕店员/参考图/三视图输入源/back.jpg",
+          "tpose": "蛋糕店员/参考图/三视图输入源/tpose.jpg"
         }
       },
       "休闲裙": {
         "character_art": "休闲裙/参考图/权威源立绘/雪菜-休闲裙.png",
         "views": {
-          "front": "休闲裙/参考图/三视图输入源/front.png",
-          "left": "休闲裙/参考图/三视图输入源/left.png",
-          "right": "休闲裙/参考图/三视图输入源/right.png",
-          "back": "休闲裙/参考图/三视图输入源/back.png",
-          "tpose": "休闲裙/参考图/三视图输入源/tpose.png"
+          "front": "休闲裙/参考图/三视图输入源/front.jpg",
+          "left": "休闲裙/参考图/三视图输入源/left.jpg",
+          "right": "休闲裙/参考图/三视图输入源/right.jpg",
+          "back": "休闲裙/参考图/三视图输入源/back.jpg",
+          "tpose": "休闲裙/参考图/三视图输入源/tpose.jpg"
         }
       },
       "睡衣": {
         "character_art": "睡衣/参考图/权威源立绘/雪菜-睡衣.png",
         "views": {
-          "front": "睡衣/参考图/三视图输入源/front.png",
-          "left": "睡衣/参考图/三视图输入源/left.png",
-          "right": "睡衣/参考图/三视图输入源/right.png",
-          "back": "睡衣/参考图/三视图输入源/back.png",
-          "tpose": "睡衣/参考图/三视图输入源/tpose.png"
+          "front": "睡衣/参考图/三视图输入源/front.jpg",
+          "left": "睡衣/参考图/三视图输入源/left.jpg",
+          "right": "睡衣/参考图/三视图输入源/right.jpg",
+          "back": "睡衣/参考图/三视图输入源/back.jpg",
+          "tpose": "睡衣/参考图/三视图输入源/tpose.jpg"
         }
       }
     }

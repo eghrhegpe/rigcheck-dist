@@ -75,45 +75,45 @@
     "v21 的 UV 来自资源区 2Kpbr 原件：面序与 v20 不同、逐面 UV 0% 相同，按面内三点位置匹配（4dp 46957 / 2dp 1297 / 质心兜底 19）；四视图与 v20 像素差 0.21–0.32/255、变动像素 0.74–1.49% 全在边缘"
   ],
   "refs": {
-    "character_art": "常服/参考图/权威源立绘/莲-水手服.png",
+    "character_art": "常服/参考图/权威源立绘/莲-水手服.webp",
     "outfits": {
       "常服": {
-        "character_art": "常服/参考图/权威源立绘/莲-水手服.png",
+        "character_art": "常服/参考图/权威源立绘/莲-水手服.webp",
         "views": {
-          "front": "常服/参考图/三视图输入源/front.png",
-          "left": "常服/参考图/三视图输入源/left.png",
-          "back": "常服/参考图/三视图输入源/back.png",
-          "tpose": "常服/参考图/三视图输入源/tpose.png"
+          "front": "常服/参考图/三视图输入源/front.webp",
+          "left": "常服/参考图/三视图输入源/left.webp",
+          "back": "常服/参考图/三视图输入源/back.webp",
+          "tpose": "常服/参考图/三视图输入源/tpose.webp"
         }
       },
       "休闲裙": {
-        "character_art": "休闲裙/参考图/权威源立绘/莲-休闲裙.png",
+        "character_art": "休闲裙/参考图/权威源立绘/莲-休闲裙.webp",
         "views": {
-          "front": "休闲裙/参考图/三视图输入源/front.png",
-          "left": "休闲裙/参考图/三视图输入源/left.png",
-          "right": "休闲裙/参考图/三视图输入源/right.png",
-          "back": "休闲裙/参考图/三视图输入源/back.png",
-          "tpose": "休闲裙/参考图/三视图输入源/tpose.png"
+          "front": "休闲裙/参考图/三视图输入源/front.webp",
+          "left": "休闲裙/参考图/三视图输入源/left.webp",
+          "right": "休闲裙/参考图/三视图输入源/right.webp",
+          "back": "休闲裙/参考图/三视图输入源/back.webp",
+          "tpose": "休闲裙/参考图/三视图输入源/tpose.webp"
         }
       },
       "蛋糕店员": {
-        "character_art": "蛋糕店员/参考图/权威源立绘/莲-蛋糕店员.png",
+        "character_art": "蛋糕店员/参考图/权威源立绘/莲-蛋糕店员.webp",
         "views": {
-          "front": "蛋糕店员/参考图/三视图输入源/front.png",
-          "left": "蛋糕店员/参考图/三视图输入源/left.png",
-          "right": "蛋糕店员/参考图/三视图输入源/right.png",
-          "back": "蛋糕店员/参考图/三视图输入源/back.png",
-          "tpose": "蛋糕店员/参考图/三视图输入源/tpose.png"
+          "front": "蛋糕店员/参考图/三视图输入源/front.webp",
+          "left": "蛋糕店员/参考图/三视图输入源/left.webp",
+          "right": "蛋糕店员/参考图/三视图输入源/right.webp",
+          "back": "蛋糕店员/参考图/三视图输入源/back.webp",
+          "tpose": "蛋糕店员/参考图/三视图输入源/tpose.webp"
         }
       },
       "睡衣": {
-        "character_art": "睡衣/参考图/权威源立绘/莲-睡衣.png",
+        "character_art": "睡衣/参考图/权威源立绘/莲-睡衣.webp",
         "views": {
-          "front": "睡衣/参考图/三视图输入源/front.png",
-          "left": "睡衣/参考图/三视图输入源/left.png",
-          "right": "睡衣/参考图/三视图输入源/right.png",
-          "back": "睡衣/参考图/三视图输入源/back.png",
-          "tpose": "睡衣/参考图/三视图输入源/tpose.png"
+          "front": "睡衣/参考图/三视图输入源/front.webp",
+          "left": "睡衣/参考图/三视图输入源/left.webp",
+          "right": "睡衣/参考图/三视图输入源/right.webp",
+          "back": "睡衣/参考图/三视图输入源/back.webp",
+          "tpose": "睡衣/参考图/三视图输入源/tpose.webp"
         }
       }
     }
