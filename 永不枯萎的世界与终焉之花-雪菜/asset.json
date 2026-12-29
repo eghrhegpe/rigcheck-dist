@@ -19,13 +19,13 @@
     "use_tier": "fixed_outfit",
     "gen_outfit": "休闲裙",
     "gen_version": "v2-腰身带重试",
-    "gen_fbx": "休闲裙/生成源（tripo3d-p2）/智能网格/局部重试实验/v2-腰身带-01/永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1.fbx",
+    "gen_fbx": null,
     "gen_obj": "休闲裙/生成源（tripo3d-p2）/智能网格/局部重试实验/v2-腰身带-01/永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1.obj",
     "outfits": {
       "休闲裙": {
         "gen_outfit": "休闲裙",
         "gen_version": "v2-腰身带重试",
-        "gen_fbx": "休闲裙/生成源（tripo3d-p2）/智能网格/局部重试实验/v2-腰身带-01/永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1.fbx",
+        "gen_fbx": null,
         "gen_obj": "休闲裙/生成源（tripo3d-p2）/智能网格/局部重试实验/v2-腰身带-01/永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1.obj",
         "stage": "G1",
         "bind": "-",
@@ -34,7 +34,7 @@
       "常服": {
         "gen_outfit": "常服",
         "gen_version": "v3-重试2",
-        "gen_fbx": "常服/生成源（tripo3d-p2）/智能网格/常服-局部重试/永不枯萎的世界-雪菜-常服-v3-重试2-v1.fbx",
+        "gen_fbx": null,
         "gen_obj": "常服/生成源（tripo3d-p2）/智能网格/常服-局部重试/永不枯萎的世界-雪菜-常服-v3-重试2-v1.obj",
         "stage": "G1",
         "bind": "-",
