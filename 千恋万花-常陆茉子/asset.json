@@ -936,39 +936,39 @@
   "文件自带动作本身超线：afraid_retarget 帧 9 达 173mm（gate 8.9mm）"
  ],
  "refs": {
-  "character_art": "制服/参考图/权威源立绘/常陆茉子-原立绘.png",
+  "character_art": "制服/参考图/权威源立绘/常陆茉子-原立绘.webp",
   "outfits": {
    "私服2": {
-    "character_art": "私服2/参考图/权威源立绘/常陆茉子-私服2-原始立绘.png",
+    "character_art": "私服2/参考图/权威源立绘/常陆茉子-私服2-原始立绘.webp",
     "views": {
-     "back": "私服2/参考图/三视图输入源/back.png",
-     "front": "私服2/参考图/三视图输入源/front.png",
-     "right": "私服2/参考图/三视图输入源/right.png",
-     "tpose": "私服2/参考图/三视图输入源/tpose.png"
+     "back": "私服2/参考图/三视图输入源/back.webp",
+     "front": "私服2/参考图/三视图输入源/front.webp",
+     "right": "私服2/参考图/三视图输入源/right.webp",
+     "tpose": "私服2/参考图/三视图输入源/tpose.webp"
     }
    },
    "忍者服": {
-    "character_art": "忍者服/参考图/权威源立绘/常陆茉子-忍者服-原始立绘.png",
+    "character_art": "忍者服/参考图/权威源立绘/常陆茉子-忍者服-原始立绘.webp",
     "views": {
-     "back": "忍者服/参考图/三视图输入源/back.png",
-     "front": "忍者服/参考图/三视图输入源/front.png",
-     "right": "忍者服/参考图/三视图输入源/right.png",
-     "tpose": "忍者服/参考图/三视图输入源/tpose.png"
+     "back": "忍者服/参考图/三视图输入源/back.webp",
+     "front": "忍者服/参考图/三视图输入源/front.webp",
+     "right": "忍者服/参考图/三视图输入源/right.webp",
+     "tpose": "忍者服/参考图/三视图输入源/tpose.webp"
     }
    },
    "私服1": {
-    "character_art": "私服1/参考图/权威源立绘/常陆茉子-私服-原始立绘.png",
+    "character_art": "私服1/参考图/权威源立绘/常陆茉子-私服-原始立绘.webp",
     "views": {
-     "back": "私服1/参考图/三视图输入源/back.png",
-     "front": "私服1/参考图/三视图输入源/front.png",
-     "left": "私服1/参考图/三视图输入源/left.png"
+     "back": "私服1/参考图/三视图输入源/back.webp",
+     "front": "私服1/参考图/三视图输入源/front.webp",
+     "left": "私服1/参考图/三视图输入源/left.webp"
     }
    },
    "制服": {
     "views": {
-     "left": "制服/参考图/三视图输入源/left.png",
-     "front": "制服/参考图/三视图输入源/front.png",
-     "back": "制服/参考图/三视图输入源/back.png"
+     "left": "制服/参考图/三视图输入源/left.webp",
+     "front": "制服/参考图/三视图输入源/front.webp",
+     "back": "制服/参考图/三视图输入源/back.webp"
     }
    }
   }

@@ -1061,14 +1061,14 @@
     "私服 = donor/legacy: 移出交付判词集合,骨架与贴图原位保持可引用;它是 1 件整模,splitgate 判 SPLIT_FAIL_REGEN 且 deliver 口不设豁免,故顶层 BLOCKED 是当前政策的正确输出,不是陈旧读数,也不代表制服不合格"
   ],
   "refs": {
-    "character_art": "私服/参考图/权威源立绘/鞍马小春-原立绘.png",
+    "character_art": "私服/参考图/权威源立绘/鞍马小春-原立绘.webp",
     "outfits": {
       "私服": {
         "views": {
-          "left": "私服/参考图/三视图输入源/left.png",
-          "front": "私服/参考图/三视图输入源/front.png",
-          "back": "私服/参考图/三视图输入源/back.png",
-          "tpose": "私服/参考图/三视图输入源/tpose.png"
+          "left": "私服/参考图/三视图输入源/left.webp",
+          "front": "私服/参考图/三视图输入源/front.webp",
+          "back": "私服/参考图/三视图输入源/back.webp",
+          "tpose": "私服/参考图/三视图输入源/tpose.webp"
         }
       },
       "甜品店服": {
@@ -1077,11 +1077,11 @@
       "制服": {
         "character_art": "制服/参考图/权威源立绘/鞍马小春-制服-权威源立绘.webp",
         "views": {
-          "front": "制服/参考图/三视图输入源/front.png",
-          "left": "制服/参考图/三视图输入源/left.png",
-          "right": "制服/参考图/三视图输入源/right.png",
-          "back": "制服/参考图/三视图输入源/back.png",
-          "tpose": "制服/参考图/补充参考/鞍马小春-制服-tpose-4096.png"
+          "front": "制服/参考图/三视图输入源/front.webp",
+          "left": "制服/参考图/三视图输入源/left.webp",
+          "right": "制服/参考图/三视图输入源/right.webp",
+          "back": "制服/参考图/三视图输入源/back.webp",
+          "tpose": "制服/参考图/补充参考/鞍马小春-制服-tpose-4096.webp"
         }
       }
     }

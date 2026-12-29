@@ -701,32 +701,32 @@
   "骨架 .L 标签仍非canonical(.L 落在解剖右手侧，与全库 7/8 件同例)；本轮只保证 .L/.R 链内自洽、不跨中线(已修，旧件的 shin 左右同侧碰撞消失)"
  ],
  "refs": {
-  "character_art": "制服/参考图/权威源立绘/朝武芳乃-原始立绘.png",
+  "character_art": "制服/参考图/权威源立绘/朝武芳乃-原始立绘.webp",
   "outfits": {
    "私服": {
-    "character_art": "私服/参考图/权威源立绘/朝武芳乃-私服-原始立绘.png",
+    "character_art": "私服/参考图/权威源立绘/朝武芳乃-私服-原始立绘.webp",
     "views": {
-     "back": "私服/参考图/三视图输入源/back.png",
-     "front": "私服/参考图/三视图输入源/front.png",
-     "right": "私服/参考图/三视图输入源/right.png",
-     "tpose": "私服/参考图/三视图输入源/tpose.png"
+     "back": "私服/参考图/三视图输入源/back.webp",
+     "front": "私服/参考图/三视图输入源/front.webp",
+     "right": "私服/参考图/三视图输入源/right.webp",
+     "tpose": "私服/参考图/三视图输入源/tpose.webp"
     }
    },
    "寝衣装": {
-    "character_art": "寝衣装/参考图/权威源立绘/朝武芳乃-寝衣装-原始立绘.png",
+    "character_art": "寝衣装/参考图/权威源立绘/朝武芳乃-寝衣装-原始立绘.webp",
     "views": {
-     "back": "寝衣装/参考图/三视图输入源/back.png",
-     "front": "寝衣装/参考图/三视图输入源/front.png",
-     "right": "寝衣装/参考图/三视图输入源/right.png",
-     "tpose": "寝衣装/参考图/三视图输入源/tpose.png"
+     "back": "寝衣装/参考图/三视图输入源/back.webp",
+     "front": "寝衣装/参考图/三视图输入源/front.webp",
+     "right": "寝衣装/参考图/三视图输入源/right.webp",
+     "tpose": "寝衣装/参考图/三视图输入源/tpose.webp"
     }
    },
    "制服": {
-    "character_art": "制服/参考图/权威源立绘/朝武芳乃-原始立绘.png",
+    "character_art": "制服/参考图/权威源立绘/朝武芳乃-原始立绘.webp",
     "views": {
-     "back": "制服/参考图/三视图输入源/back.png",
-     "front": "制服/参考图/三视图输入源/front.png",
-     "left": "制服/参考图/三视图输入源/left.png"
+     "back": "制服/参考图/三视图输入源/back.webp",
+     "front": "制服/参考图/三视图输入源/front.webp",
+     "left": "制服/参考图/三视图输入源/left.webp"
     }
    }
   }

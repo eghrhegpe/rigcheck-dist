@@ -56,13 +56,13 @@
     "2026-11-29 ARP侧偏特征右臂崩+左肘崩→腕手尖镜像左+双肘几何量测z0.6493修（sym骨架，rest对称，idle 6.63mm真驱动）；sym骨架 DEF-upper_arm 单骨±45°最坏207mm 超线边几百条=商用同量级"
   ],
   "refs": {
-    "character_art": "私服/参考图/权威源立绘/马庭芦花立绘.png",
+    "character_art": "私服/参考图/权威源立绘/马庭芦花立绘.webp",
     "outfits": {
       "私服": {
         "views": {
-          "back": "私服/参考图/三视图输入源/back.png",
-          "front": "私服/参考图/三视图输入源/front.png",
-          "left": "私服/参考图/三视图输入源/left.png"
+          "back": "私服/参考图/三视图输入源/back.webp",
+          "front": "私服/参考图/三视图输入源/front.webp",
+          "left": "私服/参考图/三视图输入源/left.webp"
         }
       }
     }

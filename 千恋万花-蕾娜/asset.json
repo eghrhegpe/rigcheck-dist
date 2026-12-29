@@ -71,15 +71,15 @@
   },
   "status": "PASS",
   "refs": {
-    "character_art": "当地服饰/参考图/权威源立绘/蕾娜-原始立绘.png",
+    "character_art": "当地服饰/参考图/权威源立绘/蕾娜-原始立绘.webp",
     "outfits": {
       "当地服饰": {
-        "character_art": "当地服饰/参考图/权威源立绘/蕾娜-原始立绘.png",
+        "character_art": "当地服饰/参考图/权威源立绘/蕾娜-原始立绘.webp",
         "views": {
-          "back": "当地服饰/参考图/三视图输入源/back.png",
-          "front": "当地服饰/参考图/三视图输入源/front.png",
-          "left": "当地服饰/参考图/三视图输入源/left.png",
-          "tpose": "当地服饰/参考图/三视图输入源/tpose.png"
+          "back": "当地服饰/参考图/三视图输入源/back.webp",
+          "front": "当地服饰/参考图/三视图输入源/front.webp",
+          "left": "当地服饰/参考图/三视图输入源/left.webp",
+          "tpose": "当地服饰/参考图/三视图输入源/tpose.webp"
         }
       }
     }
