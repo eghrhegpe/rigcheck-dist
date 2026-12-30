@@ -44,13 +44,13 @@
   "交付件字节丢失：战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.glb 与 .blend （2026-12-03 清仓丢失，全盘复核无存件，2026-12-04 记账；sha 为交付时冻结指纹，重出须回 S2 重跑 deliver）"
  ],
  "refs": {
-  "character_art": "常服/参考图/权威源立绘/L_NORMAL_127.png",
+  "character_art": "常服/参考图/权威源立绘/L_NORMAL_127.webp",
   "outfits": {
    "常服": {
     "views": {
-     "back": "常服/参考图/三视图输入源/back.png",
-     "front": "常服/参考图/三视图输入源/front.png",
-     "left": "常服/参考图/三视图输入源/left.png"
+     "back": "常服/参考图/三视图输入源/back.webp",
+     "front": "常服/参考图/三视图输入源/front.webp",
+     "left": "常服/参考图/三视图输入源/left.webp"
     }
    }
   }

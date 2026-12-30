@@ -222,10 +222,10 @@
     "`蛋糕店员` / `睡衣` 两套服装 G1 尚未过闸与签收"
   ],
   "refs": {
-    "character_art": "休闲裙/参考图/权威源立绘/雪菜-休闲裙.png",
+    "character_art": "休闲裙/参考图/权威源立绘/雪菜-休闲裙.webp",
     "outfits": {
       "常服": {
-        "character_art": "常服/参考图/权威源立绘/雪菜-常服.png",
+        "character_art": "常服/参考图/权威源立绘/雪菜-常服.webp",
         "views": {
           "front": "常服/参考图/三视图输入源/front.jpg",
           "left": "常服/参考图/三视图输入源/left.jpg",
@@ -235,7 +235,7 @@
         }
       },
       "蛋糕店员": {
-        "character_art": "蛋糕店员/参考图/权威源立绘/雪菜-蛋糕店员.png",
+        "character_art": "蛋糕店员/参考图/权威源立绘/雪菜-蛋糕店员.webp",
         "views": {
           "front": "蛋糕店员/参考图/三视图输入源/front.jpg",
           "left": "蛋糕店员/参考图/三视图输入源/left.jpg",
@@ -245,7 +245,7 @@
         }
       },
       "休闲裙": {
-        "character_art": "休闲裙/参考图/权威源立绘/雪菜-休闲裙.png",
+        "character_art": "休闲裙/参考图/权威源立绘/雪菜-休闲裙.webp",
         "views": {
           "front": "休闲裙/参考图/三视图输入源/front.jpg",
           "left": "休闲裙/参考图/三视图输入源/left.jpg",
@@ -255,7 +255,7 @@
         }
       },
       "睡衣": {
-        "character_art": "睡衣/参考图/权威源立绘/雪菜-睡衣.png",
+        "character_art": "睡衣/参考图/权威源立绘/雪菜-睡衣.webp",
         "views": {
           "front": "睡衣/参考图/三视图输入源/front.jpg",
           "left": "睡衣/参考图/三视图输入源/left.jpg",

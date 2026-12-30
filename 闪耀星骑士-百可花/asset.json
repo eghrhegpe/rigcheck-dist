@@ -26,14 +26,14 @@
   ],
   "status": "PASS",
   "refs": {
-    "character_art": "和服/参考图/权威源立绘/百可花-原始立绘.png",
+    "character_art": "和服/参考图/权威源立绘/百可花-原始立绘.webp",
     "outfits": {
       "和服": {
-        "character_art": "和服/参考图/权威源立绘/百可花-原始立绘.png",
+        "character_art": "和服/参考图/权威源立绘/百可花-原始立绘.webp",
         "views": {
-          "back": "和服/参考图/三视图输入源/back.png",
-          "front": "和服/参考图/三视图输入源/front.png",
-          "left": "和服/参考图/三视图输入源/left.png"
+          "back": "和服/参考图/三视图输入源/back.webp",
+          "front": "和服/参考图/三视图输入源/front.webp",
+          "left": "和服/参考图/三视图输入源/left.webp"
         }
       }
     }

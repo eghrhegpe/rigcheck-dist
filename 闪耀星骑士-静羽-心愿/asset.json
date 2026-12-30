@@ -26,12 +26,12 @@
   ],
   "status": "PASS",
   "refs": {
-    "character_art": "魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png",
+    "character_art": "魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.webp",
     "outfits": {
       "魔法少女": {
-        "character_art": "魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png",
+        "character_art": "魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.webp",
         "views": {
-          "tpose": "魔法少女/参考图/三视图输入源/tpose.png"
+          "tpose": "魔法少女/参考图/三视图输入源/tpose.webp"
         }
       }
     }

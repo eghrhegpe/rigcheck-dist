@@ -82,10 +82,10 @@
       "常服": {
         "character_art": "常服/参考图/权威源立绘/所长1.jpeg",
         "views": {
-          "back": "常服/参考图/三视图输入源/back.png",
-          "front": "常服/参考图/三视图输入源/front.png",
-          "left": "常服/参考图/三视图输入源/left.png",
-          "tpose": "常服/参考图/三视图输入源/tpose.png"
+          "back": "常服/参考图/三视图输入源/back.webp",
+          "front": "常服/参考图/三视图输入源/front.webp",
+          "left": "常服/参考图/三视图输入源/left.webp",
+          "tpose": "常服/参考图/三视图输入源/tpose.webp"
         }
       }
     }
